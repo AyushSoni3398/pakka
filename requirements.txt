@@ -1,0 +1,10 @@
+transformers==4.57.6
+accelerate
+einops
+bitsandbytes
+datasets
+pillow
+numpy
+pandas
+matplotlib
+gradio
