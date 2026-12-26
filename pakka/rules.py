@@ -1,0 +1,70 @@
+import re
+from itertools import product
+
+from .schema import AMOUNTS, CORD, GST
+
+CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+GSTIN = re.compile(r"\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]")
+TOLERANCE = 1.0
+
+
+def gstin_check_char(first14):
+    total = 0
+    for i, ch in enumerate(first14):
+        value = CHARS.index(ch) * (1 if i % 2 == 0 else 2)
+        total += value // 36 + value % 36
+    return CHARS[(36 - total % 36) % 36]
+
+
+def gstin_ok(value):
+    return bool(value and GSTIN.fullmatch(value) and gstin_check_char(value[:14]) == value[14])
+
+
+def amounts_ok(values, doc_type):
+    if doc_type == GST:
+        taxable, total = values.get("taxable"), values.get("total")
+        cgst, sgst, igst = (values.get(k) for k in ("cgst", "sgst", "igst"))
+        if taxable is None or total is None:
+            return None
+        if (cgst is None) != (sgst is None):
+            return False
+        if cgst is None and igst is None:
+            return None
+        if cgst is not None and abs(cgst - sgst) > 0.02:
+            return False
+        return abs(taxable + (cgst or 0) + (sgst or 0) + (igst or 0) - total) <= TOLERANCE
+    if doc_type == CORD:
+        total, cash, change = (values.get(k) for k in ("total", "cash", "change"))
+        if None in (total, cash, change):
+            return None
+        return abs(cash - change - total) <= TOLERANCE
+    return None
+
+
+def checked_fields(values, doc_type):
+    if doc_type == GST:
+        return [f for f in AMOUNTS[GST] if values.get(f) is not None]
+    if doc_type == CORD:
+        return ["total", "cash", "change"]
+    return []
+
+
+def items_ok(items, taxable):
+    if not items or taxable is None:
+        return None
+    if any(abs(q * r - a) > TOLERANCE for q, r, a in items):
+        return False
+    return abs(sum(a for _, _, a in items) - taxable) <= TOLERANCE
+
+
+def consistent_choice(readings, doc_type):
+    fields = AMOUNTS[doc_type]
+    options = []
+    for f in fields:
+        seen = {r[f] for r in readings if r.get(f) is not None}
+        options.append(sorted(seen) or [None])
+    if all(len(o) == 1 for o in options):
+        return None
+    valid = [dict(zip(fields, combo)) for combo in product(*options)
+             if amounts_ok(dict(zip(fields, combo)), doc_type)]
+    return valid[0] if len(valid) == 1 else None

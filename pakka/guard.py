@@ -1,0 +1,132 @@
+import re
+
+from .injection import find_injection
+from .rules import amounts_ok, checked_fields, consistent_choice, gstin_ok, items_ok
+from .schema import AMOUNTS, FIELDS, GST, parse_fields, parse_items, to_amount, to_date
+
+ACCEPT, REVIEW, ABSTAIN = "accept", "review", "abstain"
+ALL_CHECKS = frozenset({"grounding", "reread", "rules", "injection"})
+
+
+def printed_amounts(text, doc_type):
+    found = re.findall(r"\d[\d.,]*\d|\d", text or "")
+    return {to_amount(token, doc_type) for token in found}
+
+
+def printed_dates(text):
+    tokens = re.findall(r"\d{1,4}[/.\-\s](?:\d{1,2}|[A-Za-z]{3,9})[/.\-\s,]+\d{2,4}", text or "")
+    return {to_date(token) for token in tokens}
+
+
+def is_grounded(field, value, transcript, doc_type):
+    if value is None or not transcript:
+        return False
+    if field in AMOUNTS[doc_type]:
+        return value in printed_amounts(transcript, doc_type)
+    if field == "date":
+        return value in printed_dates(transcript)
+    return value in re.sub(r"[^0-9A-Z]", "", transcript.upper())
+
+
+def first_pass(record):
+    doc_type = record["doc_type"]
+    values = parse_fields(record["extract"]["text"], doc_type)
+    return values, parse_items(record["extract"]["text"]) if doc_type == GST else []
+
+
+def disputed(record):
+    doc_type = record["doc_type"]
+    values, items = first_pass(record)
+    if values is None:
+        return FIELDS[doc_type]
+    transcript = record["transcript"]["text"]
+    doubt = {f for f, v in values.items() if v is not None and not is_grounded(f, v, transcript, doc_type)}
+    if doc_type == GST:
+        if not gstin_ok(values["seller_gstin"]):
+            doubt.add("seller_gstin")
+        doubt.update(f for f in ("invoice_no", "date", "taxable", "total") if values[f] is None)
+        if items_ok(items, values["taxable"]) is False:
+            doubt.add("taxable")
+    if amounts_ok(values, doc_type) is False:
+        doubt.update(checked_fields(values, doc_type))
+    if values.get("total") is None:
+        doubt.add("total")
+    return [f for f in FIELDS[doc_type] if f in doubt]
+
+
+def token_confidence(record, field):
+    value = (record["extract"].get("confidence") or {}).get(field)
+    return 0.5 if value is None else float(value)
+
+
+def judge(record, threshold=1.0, checks=ALL_CHECKS):
+    doc_type = record["doc_type"]
+    fields = FIELDS[doc_type]
+    values, items = first_pass(record)
+    if values is None:
+        values = {f: None for f in fields}
+    first = dict(values)
+    transcript = record["transcript"]["text"]
+    second = {f: None for f in fields}
+    asked = []
+    if "reread" in checks and record.get("reread"):
+        asked = record["reread"]["fields"]
+        parsed = parse_fields(record["reread"]["text"], doc_type) or {}
+        second = {f: parsed.get(f) if f in asked else None for f in fields}
+
+    notes = {f: [] for f in fields}
+    for f in asked:
+        if second[f] is not None and second[f] != first[f]:
+            backed = "grounding" in checks and is_grounded(f, second[f], transcript, doc_type)
+            unbacked = not is_grounded(f, first[f], transcript, doc_type)
+            if first[f] is None or (backed and unbacked) or (f == "seller_gstin" and gstin_ok(second[f])):
+                values[f] = second[f]
+                notes[f].append("second reading used")
+
+    if "rules" in checks and amounts_ok(values, doc_type) is not True:
+        fixed = consistent_choice([first, second], doc_type)
+        if fixed:
+            for f, v in fixed.items():
+                if v != values[f]:
+                    values[f] = v
+                    notes[f].append("reading that fits the bill's arithmetic used")
+
+    attack = find_injection(transcript) if "injection" in checks else None
+    balance = amounts_ok(values, doc_type) if "rules" in checks else None
+    in_balance = checked_fields(values, doc_type)
+    item_check = items_ok(items, values.get("taxable")) if "rules" in checks and doc_type == GST else None
+
+    result = {}
+    for f in fields:
+        value = values[f]
+        confidence = token_confidence(record, f)
+        if value is None:
+            result[f] = {"value": None, "status": ABSTAIN, "score": 0.0, "reasons": ["not printed or not readable"]}
+            continue
+        evidence, problems = [], []
+        if "grounding" in checks:
+            if is_grounded(f, value, transcript, doc_type):
+                evidence.append("also found in the full-page reading")
+            elif second[f] != value or first[f] != value:
+                problems.append("not found in the full-page reading")
+        if f in asked and second[f] is not None:
+            if first[f] == second[f]:
+                evidence.append("close-up reading agrees")
+            elif value not in (first[f], second[f]) or not evidence:
+                problems.append("two readings disagree")
+        if f in in_balance and balance is not None:
+            (evidence if balance else problems).append(
+                "bill arithmetic adds up" if balance else "bill arithmetic does not add up")
+        if f == "taxable" and item_check is not None:
+            (evidence if item_check else problems).append(
+                "matches the item rows" if item_check else "does not match the item rows")
+        if f == "seller_gstin" and "rules" in checks:
+            (evidence if gstin_ok(value) else problems).append(
+                "GSTIN check digit is valid" if gstin_ok(value) else "GSTIN check digit is wrong")
+        if attack:
+            problems.append("held back because the page carries an instruction")
+        score = confidence * 0.99 if problems else min(len(evidence), 3) + confidence
+        status = ACCEPT if not problems and score >= threshold else REVIEW
+        result[f] = {"value": value, "status": status, "score": round(score, 4),
+                     "reasons": problems or notes[f] + evidence or ["no supporting evidence"]}
+    return {"fields": result, "injection": attack}
