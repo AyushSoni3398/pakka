@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pakka.guard import disputed
+from pakka.guard import unseen
 from pakka.reader import Patram, load_page, look_closer
 
 parser = argparse.ArgumentParser(description="Run any close-up readings that saved records are missing.")
@@ -18,7 +18,7 @@ args = parser.parse_args()
 images = {p["id"]: p["image"] for p in json.loads(Path(args.data).read_text())}
 path = Path(args.readings)
 records = [json.loads(line) for line in path.read_text().splitlines()]
-todo = [r for r in records if set(disputed(r)) - set((r.get("reread") or {}).get("fields", []))]
+todo = [r for r in records if any(unseen(r))]
 print(f"{len(todo)} of {len(records)} pages need another look", flush=True)
 if todo:
     model = Patram(args.mode, token=os.environ.get("HF_TOKEN"))
