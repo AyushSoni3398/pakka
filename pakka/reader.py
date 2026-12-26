@@ -84,6 +84,19 @@ class Patram:
         return text, confidence
 
 
+def look_closer(model, image, record):
+    done = json.loads(record["reread"]["text"]) if record.get("reread") else {}
+    fields = [f for f in disputed(record) if f not in done]
+    for part, group in (("top", [f for f in fields if f in HEADER]),
+                        ("bottom", [f for f in fields if f not in HEADER])):
+        if group:
+            answer = first_json(model.ask(close_up(image, part), reread(group), limit=250)[0]) or {}
+            done.update({f: answer.get(f) for f in group})
+    if done:
+        record["reread"] = {"fields": list(done), "text": json.dumps(done)}
+    return record
+
+
 def read_page(model, path, doc_type, page_id=None):
     start = time.time()
     image = load_page(path)
@@ -92,14 +105,6 @@ def read_page(model, path, doc_type, page_id=None):
               "extract": {"text": text, "confidence": confidence}}
     record["extract_seconds"] = round(time.time() - start, 2)
     record["transcript"] = {"text": model.ask(image, TRANSCRIBE, limit=1200)[0]}
-    fields = disputed(record)
-    if fields:
-        merged = {}
-        for part, group in (("top", [f for f in fields if f in HEADER]),
-                            ("bottom", [f for f in fields if f not in HEADER])):
-            if group:
-                answer = first_json(model.ask(close_up(image, part), reread(group), limit=250)[0]) or {}
-                merged.update({f: answer.get(f) for f in group})
-        record["reread"] = {"fields": fields, "text": json.dumps(merged)}
+    look_closer(model, image, record)
     record["seconds"] = round(time.time() - start, 2)
     return record

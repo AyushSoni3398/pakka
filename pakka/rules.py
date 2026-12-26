@@ -20,6 +20,31 @@ def gstin_ok(value):
     return bool(value and GSTIN.fullmatch(value) and gstin_check_char(value[:14]) == value[14])
 
 
+TO_DIGIT = str.maketrans("OQDILZSB", "00011258")
+TO_LETTER = str.maketrans("01258", "OIZSB")
+
+
+def settle_gstin(value):
+    if not value or len(value) != 15 or gstin_ok(value):
+        return value
+    body = (value[:2].translate(TO_DIGIT) + value[2:7].translate(TO_LETTER) + value[7:11].translate(TO_DIGIT)
+            + value[11].translate(TO_LETTER) + value[12] + "Z")
+    if not re.fullmatch(r"[0-9A-Z]{14}", body):
+        return value
+    check = gstin_check_char(body)
+    same_shape = check == value[14] or {check, value[14]} in ({"0", "O"}, {"1", "I"}, {"5", "S"}, {"8", "B"}, {"2", "Z"})
+    fixed = body + check
+    return fixed if same_shape and gstin_ok(fixed) else value
+
+
+def one_kind_of_gst(values):
+    if None in (values.get("cgst"), values.get("sgst"), values.get("igst")):
+        return values
+    options = [values | {"igst": None}, values | {"cgst": None, "sgst": None}]
+    valid = [o for o in options if amounts_ok(o, GST)]
+    return valid[0] if len(valid) == 1 else values
+
+
 def amounts_ok(values, doc_type):
     if doc_type == GST:
         taxable, total = values.get("taxable"), values.get("total")

@@ -1,10 +1,12 @@
 import re
 
 from .injection import find_injection
-from .rules import amounts_ok, checked_fields, consistent_choice, gstin_ok, items_ok
+from .rules import amounts_ok, checked_fields, consistent_choice, gstin_ok, items_ok, one_kind_of_gst, settle_gstin
 from .schema import AMOUNTS, FIELDS, GST, parse_fields, parse_items, to_amount, to_date
 
 ACCEPT, REVIEW, ABSTAIN = "accept", "review", "abstain"
+DOUBT_BELOW = 0.98
+UNCHECKED = {"invoice_no", "date", "company"}
 ALL_CHECKS = frozenset({"grounding", "reread", "rules", "injection"})
 
 
@@ -25,7 +27,21 @@ def is_grounded(field, value, transcript, doc_type):
         return value in printed_amounts(transcript, doc_type)
     if field == "date":
         return value in printed_dates(transcript)
-    return value in re.sub(r"[^0-9A-Z]", "", transcript.upper())
+    letters = re.sub(r"[^0-9A-Z]", "", transcript.upper())
+    if field == "seller_gstin":
+        return any(settle_gstin(letters[i:i + 15]) == value for i in range(len(letters) - 14))
+    return value in letters
+
+
+def clean(values):
+    if values and "seller_gstin" in values:
+        values = values | {"seller_gstin": settle_gstin(values["seller_gstin"])}
+    return values
+
+
+def reading(text, doc_type):
+    values = clean(parse_fields(text, doc_type))
+    return one_kind_of_gst(values) if values and doc_type == GST else values
 
 
 def first_pass(record):
@@ -36,7 +52,7 @@ def first_pass(record):
 
 def disputed(record):
     doc_type = record["doc_type"]
-    values, items = first_pass(record)
+    values, items = reading(record["extract"]["text"], doc_type), first_pass(record)[1]
     if values is None:
         return FIELDS[doc_type]
     transcript = record["transcript"]["text"]
@@ -51,6 +67,8 @@ def disputed(record):
         doubt.update(checked_fields(values, doc_type))
     if values.get("total") is None:
         doubt.add("total")
+    doubt.update(f for f in UNCHECKED & values.keys()
+                 if values[f] is not None and token_confidence(record, f) < DOUBT_BELOW)
     return [f for f in FIELDS[doc_type] if f in doubt]
 
 
@@ -63,6 +81,8 @@ def judge(record, threshold=1.0, checks=ALL_CHECKS):
     doc_type = record["doc_type"]
     fields = FIELDS[doc_type]
     values, items = first_pass(record)
+    if "rules" in checks:
+        values = reading(record["extract"]["text"], doc_type)
     if values is None:
         values = {f: None for f in fields}
     first = dict(values)
@@ -72,6 +92,7 @@ def judge(record, threshold=1.0, checks=ALL_CHECKS):
     if "reread" in checks and record.get("reread"):
         asked = record["reread"]["fields"]
         parsed = parse_fields(record["reread"]["text"], doc_type) or {}
+        parsed = clean(parsed) if "rules" in checks else parsed
         second = {f: parsed.get(f) if f in asked else None for f in fields}
 
     notes = {f: [] for f in fields}
