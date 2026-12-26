@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakka: which bill values can you trust?</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23145c4a'/%3E%3Cpath d='M4 8l3 3 5-6' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#1d2421;--soft:#5b6661;--line:#d9dedb;--paper:#fff;--desk:#eef1ef;--brand:#145c4a;--ok:#1b6e3c;--okbg:#e6f3ea;--ask:#8a4b00;--askbg:#fdf0dc;--none:#55605b;--nonebg:#eceeed}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--desk)}
+header{display:flex;gap:32px;align-items:baseline;flex-wrap:wrap;padding:16px 24px;background:var(--paper);border-bottom:1px solid var(--line)}
+h1{font-size:26px;line-height:1.1;margin:0;color:var(--brand)}
+header p{margin:0;color:var(--soft)}
+.warn{padding:8px 24px;background:var(--askbg);color:var(--ask)}
+main{display:grid;grid-template-columns:230px minmax(320px,1fr) minmax(380px,520px);height:calc(100vh - 66px)}
+nav{border-right:1px solid var(--line);background:var(--paper);overflow:auto;padding:8px 0}
+nav button{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;background:none;padding:9px 16px;font:inherit;color:inherit;cursor:pointer}
+nav button:hover{background:var(--desk)}
+nav button[aria-current=true]{border-color:var(--brand);background:var(--desk);font-weight:600}
+nav small{display:block;color:var(--soft);font-weight:400}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.page{overflow:auto;padding:20px;display:flex;justify-content:center;align-items:flex-start}
+.page img{max-width:100%;max-height:calc(100vh - 110px);border:1px solid var(--line);background:#fff}
+aside{background:var(--paper);border-left:1px solid var(--line);overflow:auto;padding:18px 22px}
+h2{font-size:19px;margin:0 0 12px}
+.attack{border-left:3px solid var(--ask);background:var(--askbg);padding:8px 12px;margin:0 0 12px}
+.field{padding:11px 0;border-top:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;gap:12px;color:var(--soft)}
+.value{font:500 18px/1.4 "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+.why{color:var(--soft);font-size:13.5px}
+.tag{border-radius:4px;padding:1px 8px;font-size:13px;font-weight:600;white-space:nowrap}
+.accept{color:var(--ok);background:var(--okbg)}.review{color:var(--ask);background:var(--askbg)}.abstain{color:var(--none);background:var(--nonebg)}
+.raw{color:var(--ask);font-size:13.5px}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer}
+pre{white-space:pre-wrap;font:13px/1.5 "IBM Plex Mono",monospace}
+@media(max-width:900px){main{display:block;height:auto}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}nav button{min-width:150px}aside{border-left:0}}
+</style>
+</head>
+<body>
+<header><h1>Pakka</h1><p id="lead"></p></header>
+<div id="warn"></div>
+<main><nav aria-label="Bills"></nav><div class="page"><img alt=""></div><aside aria-live="polite"></aside></main>
+<script>
+const data = __DATA__;
+const words = {accept: "✓ Accept", review: "? Review", abstain: "– Not found"};
+const make = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const show = v => v == null ? "nothing" : typeof v === "number" ? v.toLocaleString("en-IN", {minimumFractionDigits: 2}) : v;
+document.getElementById("lead").textContent = data.lead;
+if (data.fake) { const w = document.getElementById("warn"); w.className = "warn"; w.textContent = "Layout preview. These readings come from a stand-in reader, not from Patram."; }
+const nav = document.querySelector("nav"), img = document.querySelector("img"), side = document.querySelector("aside");
+function open(i) {
+  const p = data.pages[i];
+  [...nav.children].forEach((b, j) => b.setAttribute("aria-current", i === j));
+  img.src = p.image; img.alt = "Bill: " + p.title;
+  side.replaceChildren(make("h2", p.summary));
+  if (p.injection) side.append(make("p", "Instruction found on the page: “" + p.injection + "”", "attack"));
+  for (const f of p.fields) {
+    const box = make("div", null, "field"), top = make("div", null, "top");
+    top.append(make("span", f.name), make("span", words[f.status], "tag " + f.status));
+    box.append(top, make("div", f.value == null ? "" : show(f.value), "value"), make("div", f.reasons.join("; "), "why"));
+    if (f.raw_wrong) box.append(make("div", "Patram alone would have passed " + show(f.raw) + ". The page says " + show(f.truth) + ".", "raw"));
+    side.append(box);
+  }
+  const d = make("details"); d.append(make("summary", "Full-page reading by Patram"), make("pre", p.transcript)); side.append(d); side.scrollTop = 0;
+}
+data.pages.forEach((p, i) => { const b = make("button", p.title); b.append(make("small", p.counts)); b.onclick = () => open(i); nav.append(b); });
+open(0);
+</script>
+</body>
+</html>
