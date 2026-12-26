@@ -4,6 +4,8 @@ import os
 import sys
 from pathlib import Path
 
+import torch
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pakka.reader import Patram, read_page
 
@@ -25,7 +27,12 @@ pages = [p for i, p in enumerate(pages) if i % args.shards == args.shard and p["
 model = Patram(args.mode, args.device, os.environ.get("HF_TOKEN"))
 with out.open("a") as sink:
     for i, page in enumerate(pages, 1):
-        record = read_page(model, page["image"], page["doc_type"], page["id"])
+        try:
+            record = read_page(model, page["image"], page["doc_type"], page["id"])
+        except RuntimeError as error:
+            print(f"[{args.shard}] {i}/{len(pages)} {page['id']} failed: {str(error)[:150]}", flush=True)
+            torch.cuda.empty_cache()
+            continue
         record["mode"] = args.mode
         sink.write(json.dumps(record, ensure_ascii=False) + "\n")
         sink.flush()
