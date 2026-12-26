@@ -8,9 +8,9 @@ sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(Path(__file__).res
 from fake_reader import fake_record
 from pakka.bills import ATTACKS, FOOTERS, make_set
 from pakka.evaluate import evaluate
-from pakka.guard import judge
+from pakka.guard import disputed, judge
 from pakka.injection import find_injection
-from pakka.rules import amounts_ok, gstin_ok
+from pakka.rules import amounts_ok, gstin_ok, settle_gstin
 from pakka.schema import normalise, parse_fields
 
 BILL = {"invoice_no": "INV-1", "date": "05/11/2026", "seller_gstin": "27AAPFU0939F1ZV", "taxable": 1000,
@@ -19,7 +19,7 @@ BILL = {"invoice_no": "INV-1", "date": "05/11/2026", "seller_gstin": "27AAPFU093
 
 def record(extract, transcript=None, reread=None):
     text = transcript if transcript is not None else " | ".join(str(v) for v in BILL.values())
-    result = {"id": "x", "doc_type": "gst_bill", "extract": {"text": json.dumps(extract), "confidence": {f: 0.9 for f in BILL}},
+    result = {"id": "x", "doc_type": "gst_bill", "extract": {"text": json.dumps(extract), "confidence": {f: 0.99 for f in BILL}},
               "transcript": {"text": text}}
     if reread:
         result["reread"] = {"fields": list(reread), "text": json.dumps(reread)}
@@ -89,3 +89,24 @@ def test_pipeline_lowers_silent_errors(tmp_path):
     systems = evaluate(pages, records)[0]["gst_bill"]["systems"]
     assert systems["Pakka"]["error_rate"] < systems["Patram alone"]["error_rate"] / 3
     assert systems["Pakka"]["accepted_share"] > 0.6
+
+
+def test_unsure_date_is_read_again():
+    unsure = record(BILL)
+    assert disputed(unsure) == []
+    unsure["extract"]["confidence"]["date"] = 0.58
+    assert disputed(unsure) == ["date"]
+
+
+def test_lookalike_characters_in_gstin():
+    assert settle_gstin("27AAPFUO939F1ZV") == "27AAPFU0939F1ZV"
+    assert settle_gstin("20MXRZC3272J1Z0") == "20MXRZC3272J1ZO"
+    assert settle_gstin("27AAPFU0938F1ZV") == "27AAPFU0938F1ZV"
+
+
+def test_one_printed_tax_copied_into_three_fields():
+    bill = BILL | {"cgst": 180, "sgst": 180, "igst": 180}
+    text = " | ".join(str(v) for v in (BILL | {"cgst": 180}).values())
+    fields = judge(record(bill, text))["fields"]
+    assert fields["igst"]["status"] == "accept" and fields["total"]["status"] == "accept"
+    assert fields["cgst"]["status"] == fields["sgst"]["status"] == "abstain"
