@@ -5,12 +5,11 @@ import time
 import torch
 from PIL import Image, ImageFilter, ImageOps
 
-from .guard import disputed
+from .guard import HEADER, unseen
 from .prompts import EXTRACT, TRANSCRIBE, reread
 from .schema import FIELDS, first_json
 
 MODEL_ID = "bharatgenai/Patram1.5-7B"
-HEADER = {"invoice_no", "date", "seller_gstin", "company"}
 
 
 def field_confidence(tokens, probs, fields):
@@ -85,15 +84,20 @@ class Patram:
 
 
 def look_closer(model, image, record):
-    done = json.loads(record["reread"]["text"]) if record.get("reread") else {}
-    fields = [f for f in disputed(record) if f not in done]
-    for part, group in (("top", [f for f in fields if f in HEADER]),
-                        ("bottom", [f for f in fields if f not in HEADER])):
+    done = first_json(record["reread"]["text"]) if record.get("reread") else {}
+    fields, _ = unseen(record)
+
+    def look(part, group):
         if group:
             answer = first_json(model.ask(close_up(image, part), reread(group), limit=250)[0]) or {}
             done.update({f: answer.get(f) for f in group})
+
+    look("top", [f for f in fields if f in HEADER])
+    look("bottom", [f for f in fields if f not in HEADER])
     if done:
         record["reread"] = {"fields": list(done), "text": json.dumps(done)}
+        look("bottom", unseen(record)[1])
+        record["reread"] = {"fields": list(done), "text": json.dumps(done), "both_parts": True}
     return record
 
 

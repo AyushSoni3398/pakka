@@ -2,10 +2,11 @@ import re
 
 from .injection import find_injection
 from .rules import amounts_ok, checked_fields, consistent_choice, gstin_ok, items_ok, one_kind_of_gst, settle_gstin
-from .schema import AMOUNTS, FIELDS, GST, parse_fields, parse_items, to_amount, to_date
+from .schema import AMOUNTS, FIELDS, GST, first_json, parse_fields, parse_items, to_amount, to_date
 
 ACCEPT, REVIEW, ABSTAIN = "accept", "review", "abstain"
 DOUBT_BELOW = 0.98
+HEADER = {"invoice_no", "date", "seller_gstin", "company"}
 UNCHECKED = {"invoice_no", "date", "company"}
 ALL_CHECKS = frozenset({"grounding", "reread", "rules", "injection"})
 
@@ -16,8 +17,8 @@ def printed_amounts(text, doc_type):
 
 
 def printed_dates(text):
-    tokens = re.findall(r"\d{1,4}[/.\-\s](?:\d{1,2}|[A-Za-z]{3,9})[/.\-\s,]+\d{2,4}", text or "")
-    return {to_date(token) for token in tokens}
+    pattern = r"(?<!\d)(?=(\d{1,4}[/.\- ](?:\d{1,2}|[A-Za-z]{3,9})[/.\- ,]+\d{2,4}))"
+    return {to_date(token) for token in re.findall(pattern, text or "")}
 
 
 def is_grounded(field, value, transcript, doc_type):
@@ -70,6 +71,13 @@ def disputed(record):
     doubt.update(f for f in UNCHECKED & values.keys()
                  if values[f] is not None and token_confidence(record, f) < DOUBT_BELOW)
     return [f for f in FIELDS[doc_type] if f in doubt]
+
+
+def unseen(record):
+    looked = record.get("reread") or {"fields": [], "text": "{}"}
+    answers = first_json(looked["text"]) or {}
+    return ([f for f in disputed(record) if f not in looked["fields"]],
+            [] if looked.get("both_parts") else [f for f in looked["fields"] if f in HEADER and answers.get(f) is None])
 
 
 def token_confidence(record, field):
