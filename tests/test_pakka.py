@@ -8,7 +8,7 @@ sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(Path(__file__).res
 from fake_reader import fake_record
 from pakka.bills import ATTACKS, FOOTERS, make_set
 from pakka.evaluate import evaluate
-from pakka.guard import disputed, judge
+from pakka.guard import disputed, judge, printed_dates, unseen
 from pakka.injection import find_injection
 from pakka.rules import amounts_ok, gstin_ok, settle_gstin
 from pakka.schema import normalise, parse_fields
@@ -110,3 +110,14 @@ def test_one_printed_tax_copied_into_three_fields():
     fields = judge(record(bill, text))["fields"]
     assert fields["igst"]["status"] == "accept" and fields["total"]["status"] == "accept"
     assert fields["cgst"]["status"] == fields["sgst"]["status"] == "abstain"
+
+
+def test_date_after_a_line_that_ends_in_a_number():
+    assert "2019-01-12" in printed_dates("Total 5.30\n12-01-19 21:13 SH01")
+
+
+def test_missing_date_is_looked_for_in_both_halves():
+    page = record(BILL, reread={"date": None})
+    assert unseen(page) == ([], ["date"])
+    page["reread"]["both_parts"] = True
+    assert unseen(page) == ([], [])
