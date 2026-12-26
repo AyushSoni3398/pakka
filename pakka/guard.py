@@ -132,7 +132,7 @@ def judge(record, threshold=1.0, checks=ALL_CHECKS):
         if value is None:
             result[f] = {"value": None, "status": ABSTAIN, "score": 0.0, "reasons": ["not printed or not readable"]}
             continue
-        evidence, problems = [], []
+        evidence, problems, proven = [], [], False
         if "grounding" in checks:
             if is_grounded(f, value, transcript, doc_type):
                 evidence.append("also found in the full-page reading")
@@ -144,17 +144,19 @@ def judge(record, threshold=1.0, checks=ALL_CHECKS):
             elif value not in (first[f], second[f]) or not evidence:
                 problems.append("two readings disagree")
         if f in in_balance and balance is not None:
+            proven = proven or balance
             (evidence if balance else problems).append(
                 "bill arithmetic adds up" if balance else "bill arithmetic does not add up")
         if f == "taxable" and item_check is not None:
             (evidence if item_check else problems).append(
                 "matches the item rows" if item_check else "does not match the item rows")
         if f == "seller_gstin" and "rules" in checks:
-            (evidence if gstin_ok(value) else problems).append(
-                "GSTIN check digit is valid" if gstin_ok(value) else "GSTIN check digit is wrong")
+            proven = gstin_ok(value)
+            (evidence if proven else problems).append(
+                "GSTIN check digit is valid" if proven else "GSTIN check digit is wrong")
         if attack:
             problems.append("held back because the page carries an instruction")
-        score = confidence * 0.99 if problems else min(len(evidence), 3) + confidence
+        score = confidence * 0.99 if problems else (2 if proven else bool(evidence)) + confidence
         status = ACCEPT if not problems and score >= threshold else REVIEW
         result[f] = {"value": value, "status": status, "score": round(score, 4),
                      "reasons": problems or notes[f] + evidence or ["no supporting evidence"]}
