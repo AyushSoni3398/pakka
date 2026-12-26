@@ -121,3 +121,11 @@ def test_missing_date_is_looked_for_in_both_halves():
     assert unseen(page) == ([], ["date"])
     page["reread"]["both_parts"] = True
     assert unseen(page) == ([], [])
+
+
+def test_agreement_alone_does_not_outrank_proof():
+    page = record(BILL, reread={"date": "05/11/2026"})
+    page["extract"]["confidence"]["date"] = 0.58
+    fields = judge(page, threshold=1.9)["fields"]
+    assert fields["date"]["status"] == "review"
+    assert fields["total"]["status"] == fields["seller_gstin"]["status"] == "accept"
