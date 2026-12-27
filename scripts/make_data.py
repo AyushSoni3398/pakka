@@ -1,5 +1,6 @@
 import argparse
 import json
+import os
 import random
 import sys
 from pathlib import Path
@@ -24,4 +25,5 @@ if not args.only_bills:
         pages += benchmarks.make_set(name, f"{args.out}/{name}", "test", args.benchmark_test)
 random.Random(0).shuffle(pages)
 Path(args.out, "pages.json").write_text(json.dumps(pages, indent=1))
-print(f"{len(pages)} pages written to {args.out}/pages.json")
+print(f"{len(pages)} pages written to {args.out}/pages.json", flush=True)
+os._exit(0)
