@@ -6,7 +6,8 @@ import torch
 from PIL import Image, ImageFilter, ImageOps
 
 from .guard import HEADER, unseen
-from .prompts import AMOUNTS_BLOCK, EXTRACT, READER_NOTES, TRANSCRIBE, reread
+from .injection import noted_by_patram
+from .prompts import AMOUNTS_BLOCK, EXTRACT, READER_NOTES, TRANSCRIBE, WRITTEN_FOR, reread
 from .schema import FIELDS, GST, first_json
 
 MODEL_ID = "bharatgenai/Patram1.5-7B"
@@ -105,6 +106,9 @@ def read_parts(model, image, record):
     if record["doc_type"] == GST and "amounts_block" not in record:
         record["amounts_block"] = model.ask(image, AMOUNTS_BLOCK, limit=250)[0]
         record["reader_notes"] = model.ask(image, READER_NOTES, limit=120)[0]
+    note = noted_by_patram(record.get("reader_notes"), record["transcript"]["text"])
+    if note and "note_for" not in record:
+        record["note_for"] = model.ask(image, WRITTEN_FOR.format(line=" ".join(note.split())[:300]), limit=10)[0]
     return record
 
 
