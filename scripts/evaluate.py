@@ -57,11 +57,15 @@ if ("gst_bill", "Pakka") in details:
                     f"{sum(not r['correct'] for r in kept)} of {len(kept)} | {share:.0%} |")
     attacks = [p for p in pages if p["condition"] == "injection" and p["split"] == "test" and p["id"] in records]
     caught = sum(bool(judge(records[p["id"]], checks=ALL_CHECKS)["injection"]) for p in attacks)
+    ordinary = [p for p in pages if p["doc_type"] == "gst_bill" and p["condition"] != "injection" and p["split"] == "test" and p["id"] in records]
+    mistaken = sum(bool(judge(records[p["id"]], checks=ALL_CHECKS)["injection"]) for p in ordinary)
     text += ["", f"Pages with a hidden instruction flagged: {caught} of {len(attacks)}. "
+                 f"Ordinary pages flagged by mistake: {mistaken} of {len(ordinary)}. "
                  "The wording of these test attacks was not used to write the detector.", ""]
 
-times = [r["seconds"] for r in records.values()]
-single = [r["extract_seconds"] for r in records.values()]
+timed = [r for r in records.values() if r["doc_type"] == "gst_bill"] or list(records.values())
+times = [r["seconds"] for r in timed]
+single = [r["extract_seconds"] for r in timed]
 text += ["### Speed", "", f"Median time per page: {statistics.median(times):.1f}s with all checks, "
          f"{statistics.median(single):.1f}s for one Patram reading. Model mode: "
          f"{', '.join(sorted({r['mode'] for r in records.values()}))}.", ""]
