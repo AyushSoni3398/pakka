@@ -17,7 +17,7 @@ add("markdown", """
 
 1. Choose **Runtime > Change runtime type > T4 GPU**.
 2. Accept the model terms at https://huggingface.co/bharatgenai/Patram1.5-7B and make a read token at https://huggingface.co/settings/tokens
-3. Run the cells in order. The first run downloads the 15 GB model, which takes a few minutes.
+3. Run the cells in order. If Colab asks for access to `HF_TOKEN`, choose **Grant access**, then run that cell again if it stopped. The first run downloads the 15 GB model, which takes a few minutes.
 
 Your bill stays in this Colab session. Use synthetic or public bills, or bills you are allowed to use.
 """)
@@ -71,6 +71,14 @@ for name in names:
 add("markdown", "Get the Excel sheet. Values that need a person stay empty and are marked.")
 add("code", """
 files.download(save_workbook(verdicts, "pakka_bills.xlsx"))
+""")
+add("markdown", "Optional: upload your GSTR-2B Excel file from the GST portal to see which bills match it. The sheet then has a second tab.")
+add("code", """
+from pakka.match import read_2b
+
+listed = list(files.upload())
+if listed:
+    files.download(save_workbook(verdicts, "pakka_bills_2b.xlsx", read_2b(listed[0])))
 """)
 notebook = {"cells": cells, "metadata": {"accelerator": "GPU", "colab": {"gpuType": "T4", "provenance": []},
                                          "kernelspec": {"display_name": "Python 3", "name": "python3"},

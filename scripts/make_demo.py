@@ -38,7 +38,7 @@ for p in pages:
 
 folder = Path(args.out, "bills")
 folder.mkdir(parents=True, exist_ok=True)
-shown = []
+shown, listed = [], []
 for _, p in chosen.values():
     record = records[p["id"]]
     verdict = judge(record, threshold)
@@ -49,6 +49,9 @@ for _, p in chosen.values():
         truth, first = normalise(f, p["truth"][f], "gst_bill"), raw.get(f)
         fields.append({"name": NAMES[f], **v, "raw": first, "truth": truth,
                        "raw_wrong": first is not None and not matches(f, first, truth)})
+    truth = {f: normalise(f, p["truth"][f], "gst_bill") for f in NAMES}
+    listed.append({"gstin": truth["seller_gstin"], "number": truth["invoice_no"], "Taxable value": truth["taxable"],
+                   "CGST": truth["cgst"], "SGST": truth["sgst"], "IGST": truth["igst"]})
     accepted = sum(f["status"] == "accept" for f in fields)
     waiting = sum(f["status"] == "review" for f in fields)
     shown.append({"title": p["condition"].replace("_", " ").capitalize(), "image": f"bills/{p['id']}.jpg",
@@ -59,7 +62,12 @@ systems = report["gst_bill"]["systems"]
 ours, alone = systems["Pakka"], systems["Patram alone"]
 lead = (f"On {report['gst_bill']['test_pages']} test bills, {ours['wrong_accepted']} of {ours['accepted']} accepted values were wrong. "
         f"Patram alone: {alone['wrong_accepted']} of {alone['accepted']}.")
-data = {"lead": lead, "fake": any(r["mode"] == "fake" for r in records.values()), "pages": shown}
+ready = [i for i, p in enumerate(shown) if all(f["status"] != "review" for f in p["fields"])]
+listed[ready[1]]["Taxable value"] = round(listed[ready[1]]["Taxable value"] / 10, 2)
+extra = listed[ready[2]] | {"number": "INV90412"}
+del listed[ready[2]]
+listed.append(extra)
+data = {"lead": lead, "fake": any(r["mode"] == "fake" for r in records.values()), "pages": shown, "listed": listed}
 template = Path(__file__).resolve().parents[1] / "demo" / "template.html"
 Path(args.out, "index.html").write_text(template.read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
 print(f"{len(shown)} bills written to {args.out}/index.html")
