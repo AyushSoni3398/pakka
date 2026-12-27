@@ -1,9 +1,11 @@
 import json
 import os
+import tempfile
 from pathlib import Path
 
 import gradio as gr
 
+from pakka.export import save_workbook
 from pakka.guard import judge
 from pakka.reader import Patram, read_page
 
@@ -29,6 +31,13 @@ def check(path, kind):
     return rows, f"{note} Read in {record['seconds']}s.", record["transcript"]["text"]
 
 
+def many(paths):
+    if not paths:
+        raise gr.Error("Upload one or more bills first.")
+    verdicts = [(Path(p).name, judge(read_page(model, p, "gst_bill"), thresholds.get("gst_bill", 1.0))) for p in paths]
+    return save_workbook(verdicts, os.path.join(tempfile.mkdtemp(), "pakka_bills.xlsx"))
+
+
 with gr.Blocks(title="Pakka") as demo:
     gr.Markdown("# Pakka\nReads a bill with Patram 1.5 and says which values are safe to use. Use synthetic or public bills only.")
     with gr.Row():
@@ -41,6 +50,11 @@ with gr.Blocks(title="Pakka") as demo:
             table = gr.Dataframe(headers=["Field", "Value", "Status", "Why"], wrap=True, interactive=False)
             with gr.Accordion("Full-page reading", open=False):
                 page = gr.Textbox(show_label=False, lines=14)
+    gr.Markdown("### Many GST bills to one Excel sheet\nAccepted values are filled in. Values that need a person stay empty and are marked.")
+    with gr.Row():
+        stack = gr.File(file_count="multiple", file_types=["image"], type="filepath", label="GST bills")
+        sheet = gr.File(label="Excel sheet")
+    gr.Button("Make the sheet").click(many, stack, sheet)
     button.click(check, [image, kind], [table, note, page])
 
 if __name__ == "__main__":
