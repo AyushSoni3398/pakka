@@ -31,7 +31,12 @@ h2{font-size:19px;margin:0 0 12px}
 .value{font:500 18px/1.4 "IBM Plex Mono",monospace;overflow-wrap:anywhere}
 .why{color:var(--soft);font-size:13.5px}
 .tag{border-radius:4px;padding:1px 8px;font-size:13px;font-weight:600;white-space:nowrap}
-.accept{color:var(--ok);background:var(--okbg)}.review{color:var(--ask);background:var(--askbg)}.abstain{color:var(--none);background:var(--nonebg)}
+.accept,.checked{color:var(--ok);background:var(--okbg)}.review{color:var(--ask);background:var(--askbg)}.abstain{color:var(--none);background:var(--nonebg)}
+.sheet{margin-left:auto;font:600 15px "IBM Plex Sans",sans-serif;color:#fff;background:var(--brand);border:0;border-radius:4px;padding:8px 14px;cursor:pointer}
+.sheet:hover{background:#0f4839}
+.fix{display:flex;gap:8px;margin-top:6px}.fix input{flex:1;min-width:0;font:500 16px "IBM Plex Mono",monospace;padding:5px 8px;border:1px solid var(--line);border-radius:4px;color:inherit}
+.fix button{font:600 14px "IBM Plex Sans",sans-serif;padding:5px 12px;border:1px solid var(--brand);border-radius:4px;background:var(--paper);color:var(--brand);cursor:pointer}.fix button:hover{background:var(--okbg)}
+.fix input:focus-visible{outline:2px solid var(--brand);outline-offset:-1px}
 .raw{color:var(--ask);font-size:13.5px}
 details{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer}
 pre{white-space:pre-wrap;font:13px/1.5 "IBM Plex Mono",monospace}
@@ -39,33 +44,60 @@ pre{white-space:pre-wrap;font:13px/1.5 "IBM Plex Mono",monospace}
 </style>
 </head>
 <body>
-<header><h1>Pakka</h1><p id="lead"></p></header>
+<header><h1>Pakka</h1><p id="lead"></p><button class="sheet" id="sheet">Download sheet</button></header>
 <div id="warn"></div>
 <main><nav aria-label="Bills"></nav><div class="page"><img alt=""></div><aside aria-live="polite"></aside></main>
 <script>
 const data = __DATA__;
-const words = {accept: "✓ Accept", review: "? Review", abstain: "– Not found"};
+const words = {accept: "✓ Accept", review: "? Review", abstain: "– Not found", checked: "✓ Checked"};
 const make = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
 const show = v => v == null ? "nothing" : typeof v === "number" ? v.toLocaleString("en-IN", {minimumFractionDigits: 2}) : v;
 document.getElementById("lead").textContent = data.lead;
 if (data.fake) { const w = document.getElementById("warn"); w.className = "warn"; w.textContent = "Layout preview. These readings come from a stand-in reader, not from Patram."; }
 const nav = document.querySelector("nav"), img = document.querySelector("img"), side = document.querySelector("aside");
+let now = 0;
 function open(i) {
   const p = data.pages[i];
   [...nav.children].forEach((b, j) => b.setAttribute("aria-current", i === j));
   img.src = p.image; img.alt = "Bill: " + p.title;
-  side.replaceChildren(make("h2", p.summary));
+  now = i;
+  const left = p.fields.filter(f => f.status === "review").length;
+  side.replaceChildren(make("h2", left ? `${left} of ${p.fields.length} fields need a person` : "Nothing needs a person"));
   if (p.injection) side.append(make("p", "Instruction found on the page: “" + p.injection + "”", "attack"));
   for (const f of p.fields) {
     const box = make("div", null, "field"), top = make("div", null, "top");
     top.append(make("span", f.name), make("span", words[f.status], "tag " + f.status));
-    box.append(top, make("div", f.value == null ? "" : show(f.value), "value"), make("div", f.reasons.join("; "), "why"));
+    box.append(top);
+    if (f.status === "review") {
+      const form = make("form", null, "fix"), entry = make("input"), done = make("button", "Confirm");
+      entry.value = f.value; entry.setAttribute("aria-label", f.name);
+      form.append(entry, done);
+      form.onsubmit = e => { e.preventDefault(); f.value = !entry.value.trim() ? null : typeof f.value === "number" && !isNaN(entry.value.replace(/,/g, "")) ? +entry.value.replace(/,/g, "") : entry.value.trim(); f.status = "checked"; f.raw_wrong = false; const at = side.scrollTop; list(); open(i); side.scrollTop = at; };
+      box.append(form);
+    } else box.append(make("div", f.value == null ? "" : show(f.value), "value"));
+    box.append(make("div", f.reasons.join("; "), "why"));
     if (f.raw_wrong) box.append(make("div", "Patram alone would have passed " + show(f.raw) + ". The page says " + show(f.truth) + ".", "raw"));
     side.append(box);
   }
   const d = make("details"); d.append(make("summary", "Full-page reading by Patram"), make("pre", p.transcript)); side.append(d); side.scrollTop = 0;
 }
-data.pages.forEach((p, i) => { const b = make("button", p.title); b.append(make("small", p.counts)); b.onclick = () => open(i); nav.append(b); });
+function list() {
+  nav.replaceChildren(...data.pages.map((p, i) => {
+    const left = p.fields.filter(f => f.status === "review").length, ready = p.fields.filter(f => f.status === "accept" || f.status === "checked").length;
+    const b = make("button", p.title); b.append(make("small", `${ready} ready, ${left} to review`)); b.setAttribute("aria-current", i === now); b.onclick = () => open(i); return b;
+  }));
+}
+document.getElementById("sheet").onclick = () => {
+  const cell = v => { v = v == null ? "" : String(v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+  const rows = [["Bill", ...data.pages[0].fields.map(f => f.name), "Status", "Values a person must check"]];
+  for (const p of data.pages) {
+    const left = p.fields.filter(f => f.status === "review");
+    rows.push([p.title, ...p.fields.map(f => f.status === "review" ? "" : f.value), left.length ? "Check " + left.length : "Ready", left.map(f => f.name + ": read as " + f.value).join("; ")]);
+  }
+  const link = make("a"); link.href = URL.createObjectURL(new Blob(["\ufeff" + rows.map(r => r.map(cell).join(",")).join("\r\n")], {type: "text/csv"}));
+  link.download = "pakka_bills.csv"; link.click(); setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+list();
 open(0);
 </script>
 </body>
