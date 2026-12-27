@@ -6,8 +6,8 @@ import torch
 from PIL import Image, ImageFilter, ImageOps
 
 from .guard import HEADER, unseen
-from .prompts import EXTRACT, TRANSCRIBE, reread
-from .schema import FIELDS, first_json
+from .prompts import AMOUNTS_BLOCK, EXTRACT, READER_NOTES, TRANSCRIBE, reread
+from .schema import FIELDS, GST, first_json
 
 MODEL_ID = "bharatgenai/Patram1.5-7B"
 
@@ -101,6 +101,13 @@ def look_closer(model, image, record):
     return record
 
 
+def read_parts(model, image, record):
+    if record["doc_type"] == GST and "amounts_block" not in record:
+        record["amounts_block"] = model.ask(image, AMOUNTS_BLOCK, limit=250)[0]
+        record["reader_notes"] = model.ask(image, READER_NOTES, limit=120)[0]
+    return record
+
+
 def read_page(model, path, doc_type, page_id=None):
     start = time.time()
     image = load_page(path)
@@ -109,6 +116,7 @@ def read_page(model, path, doc_type, page_id=None):
               "extract": {"text": text, "confidence": confidence}}
     record["extract_seconds"] = round(time.time() - start, 2)
     record["transcript"] = {"text": model.ask(image, TRANSCRIBE, limit=1200)[0]}
+    read_parts(model, image, record)
     look_closer(model, image, record)
     record["seconds"] = round(time.time() - start, 2)
     return record

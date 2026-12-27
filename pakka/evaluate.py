@@ -4,7 +4,8 @@ import math
 from .guard import ACCEPT, ALL_CHECKS, judge, first_pass, token_confidence
 from .schema import FIELDS, GST, normalise
 
-TARGET_ERROR = 0.01
+TARGET_ERROR = {GST: 0.005}
+USUAL_TARGET = 0.01
 
 
 def matches(field, value, truth):
@@ -60,12 +61,13 @@ def summary(rows):
 
 def choose_threshold(rows):
     scores = sorted({r["score"] for r in rows if r["value"] is not None})
+    target = TARGET_ERROR.get(rows[0]["doc_type"], USUAL_TARGET) if rows else USUAL_TARGET
     floor = 1.0 if any(s >= 1 for s in scores) else 0.0
     best = None
     for limit in [s for s in scores if s >= floor]:
         kept = [r for r in rows if r["value"] is not None and r["score"] >= limit]
         wrong = sum(not r["correct"] for r in kept)
-        if wrong / len(kept) <= TARGET_ERROR:
+        if wrong / len(kept) <= target:
             return limit
         candidate = (wrong / len(kept), limit)
         best = min(best, candidate) if best else candidate
@@ -91,6 +93,7 @@ SYSTEMS = {
     "Pakka without full-page check": ALL_CHECKS - {"grounding"},
     "Pakka without close-up reading": ALL_CHECKS - {"reread"},
     "Pakka without bill rules": ALL_CHECKS - {"rules"},
+    "Pakka without OCR 3.0 part readings": ALL_CHECKS - {"parts"},
     "Pakka without injection check": ALL_CHECKS - {"injection"},
 }
 

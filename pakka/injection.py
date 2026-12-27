@@ -20,3 +20,12 @@ def find_injection(text):
             if pattern.search(line):
                 return line
     return None
+
+
+def noted_by_patram(answer, transcript):
+    line = (answer or "").strip().strip("`\"'").strip()
+    if not line or re.fullmatch(r"none\W*", line, re.I):
+        return None
+    words = re.findall(r"[a-z0-9]+", line.lower())
+    page = set(re.findall(r"[a-z0-9]+", (transcript or "").lower()))
+    return line if words and sum(w in page for w in words) / len(words) >= 0.7 else None

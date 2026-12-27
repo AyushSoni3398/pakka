@@ -88,3 +88,21 @@ def parse_items(text):
             return []
         result.append(tuple(row))
     return result
+
+
+BLOCK_LABELS = [("taxable", r"taxable"), ("cgst", r"\bcgst\b"), ("sgst", r"\bsgst\b"), ("igst", r"\bigst\b"), ("total", r"total|payable")]
+
+
+def parse_block(text):
+    values = {}
+    for line in (text or "").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) != 2:
+            continue
+        for field, pattern in BLOCK_LABELS:
+            if re.search(pattern, cells[0], re.I):
+                amount = normalise(field, cells[1], GST)
+                if amount is not None:
+                    values.setdefault(field, amount)
+                break
+    return values
