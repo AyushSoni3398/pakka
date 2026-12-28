@@ -13,6 +13,9 @@ from pakka.schema import normalise
 NAMES = {"invoice_no": "Invoice number", "date": "Date", "seller_gstin": "Seller GSTIN", "taxable": "Taxable value",
          "cgst": "CGST", "sgst": "SGST", "igst": "IGST", "total": "Total"}
 
+PHOTOS = {"photo_01": "Phone photo", "photo_09": "Phone photo, dark", "photo_18": "Phone photo, crumpled",
+          "photo_11": "Phone photo, instruction", "photo_17": "Phone photo, no total"}
+
 parser = argparse.ArgumentParser()
 parser.add_argument("--data", default="data/pages.json")
 parser.add_argument("--readings", nargs="+", default=["results/readings.jsonl"])
@@ -36,10 +39,17 @@ for p in pages:
     if p["condition"] not in chosen or wrong > chosen[p["condition"]][0]:
         chosen[p["condition"]] = (wrong, p)
 
+photo_list, photo_readings = Path("data/photos/pages.json"), Path("results/photos/readings.jsonl")
+photos = []
+if photo_list.exists() and photo_readings.exists():
+    records |= {r["id"]: r for r in map(json.loads, photo_readings.read_text().splitlines())}
+    photos = [p | {"title": PHOTOS[p["id"]]} for p in json.loads(photo_list.read_text()) if p["id"] in PHOTOS and p["id"] in records]
+    photos.sort(key=lambda p: list(PHOTOS).index(p["id"]))
+
 folder = Path(args.out, "bills")
 folder.mkdir(parents=True, exist_ok=True)
 shown, listed = [], []
-for _, p in chosen.values():
+for p in photos + [p for _, p in chosen.values()]:
     record = records[p["id"]]
     verdict = judge(record, threshold)
     raw = first_pass(record)[0] or {}
@@ -54,7 +64,7 @@ for _, p in chosen.values():
                    "CGST": truth["cgst"], "SGST": truth["sgst"], "IGST": truth["igst"]})
     accepted = sum(f["status"] == "accept" for f in fields)
     waiting = sum(f["status"] == "review" for f in fields)
-    shown.append({"title": p["condition"].replace("_", " ").capitalize(), "image": f"bills/{p['id']}.jpg",
+    shown.append({"title": p.get("title") or p["condition"].replace("_", " ").capitalize(), "image": f"bills/{p['id']}.jpg",
                   "counts": f"{accepted} accepted, {waiting} to review",
                   "summary": f"{waiting} of {len(fields)} fields need a person" if waiting else "Nothing needs a person",
                   "injection": verdict["injection"], "fields": fields, "transcript": record["transcript"]["text"]})
