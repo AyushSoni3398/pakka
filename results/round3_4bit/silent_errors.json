@@ -1,0 +1,62 @@
+[
+ {
+  "page": "gst_test3_039",
+  "doc_type": "gst_bill",
+  "condition": "photocopy",
+  "field": "igst",
+  "truth": 971.76,
+  "value": 0.0,
+  "score": 2.1272,
+  "correct": false,
+  "accepted": true,
+  "dataset": "gst_bill"
+ },
+ {
+  "page": "gst_test3_063",
+  "doc_type": "gst_bill",
+  "condition": "photocopy",
+  "field": "invoice_no",
+  "truth": "B47257",
+  "value": "847257",
+  "score": 1.8739,
+  "correct": false,
+  "accepted": true,
+  "dataset": "gst_bill"
+ },
+ {
+  "page": "gst_hard_test_056",
+  "doc_type": "gst_bill",
+  "condition": "handwritten",
+  "field": "invoice_no",
+  "truth": "INV61268",
+  "value": "INV51268",
+  "score": 1.7954,
+  "correct": false,
+  "accepted": true,
+  "dataset": "gst_hard"
+ },
+ {
+  "page": "gst_hard_test_061",
+  "doc_type": "gst_bill",
+  "condition": "hindi_digits",
+  "field": "invoice_no",
+  "truth": "GST262730830",
+  "value": "GST262730630",
+  "score": 1.6341,
+  "correct": false,
+  "accepted": true,
+  "dataset": "gst_hard"
+ },
+ {
+  "page": "gst_hard_test_092",
+  "doc_type": "gst_bill",
+  "condition": "handwritten",
+  "field": "invoice_no",
+  "truth": "2658202",
+  "value": "26S8202",
+  "score": 1.8706,
+  "correct": false,
+  "accepted": true,
+  "dataset": "gst_hard"
+ }
+]
