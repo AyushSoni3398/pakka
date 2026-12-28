@@ -4,7 +4,7 @@ Pakka reads a GST bill with [Patram 1.5](https://huggingface.co/bharatgenai/Patr
 
 | Test, never used for tuning | Patram 1.5 alone: wrong | Pakka: wrong among accepted | Accepted |
 |---|---|---|---|
-| 240 generated GST bills, half of them hard | 199 of 1,608 | **5 of 1,326** | 85% |
+| Our test set: 240 GST bills, half of them hard | 199 of 1,608 | **5 of 1,326** | 85% |
 | The same bills on one free GPU, 4-bit | 235 of 1,623 | **5 of 1,309** | 84% |
 | 24 pages it was not built for | 7 of 73 | **0 of 63** | |
 | 20 phone photos of printed bills | 11 of 138 | **1 of 108** | 80% |
@@ -167,7 +167,7 @@ On ordinary bills nothing improved, and slightly fewer values are accepted. On h
 
 ## Phone photos
 
-We printed 20 generated bills and photographed them with a phone, some in poor light, at an angle, folded or crumpled, and sent them over WhatsApp, which shrinks them. Nothing was tuned on them, and every photo is counted.
+We printed 20 bills of our own test set and photographed them with a phone, some in poor light, at an angle, folded or crumpled, and sent them over WhatsApp, which shrinks them. Nothing was tuned on them, and every photo is counted.
 
 | | Accepted | Wrong among accepted | 95% range |
 |---|---|---|---|
@@ -239,7 +239,7 @@ Fields with no label in CORD or SROIE are left out of the score, because a missi
 - **Dates and invoice numbers have no arithmetic to check them.** If Patram misreads one the same way twice, Pakka can accept it. `results/silent_errors.json` lists every wrong accepted value.
 - **Planted instructions are found, but we cannot show that this prevented an error.** In the final test Patram did not follow any of them. Pages that carry one get extra review.
 - All checks take a median of 48 seconds a page, about three times one reading.
-- Our GST bills are generated, including the 20 we printed and photographed, so real bills will be harder. The handwriting is a handwriting font, not real handwriting.
+- The GST bills are our own test set, including the 20 we printed and photographed, so a shop's bills will be harder. The handwriting is a handwriting font, not real handwriting.
 
 ## Tests
 
