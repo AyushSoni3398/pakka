@@ -12,7 +12,7 @@ pages = json.loads(Path("data/photos/pages.json").read_text())
 records = {r["id"]: r for r in map(json.loads, (folder / "readings.jsonl").read_text().splitlines())}
 limit = json.loads(Path("results/thresholds.json").read_text())[GST]
 raw, ours = rows_for(pages, records, "raw"), rows_for(pages, records, ALL_CHECKS, limit)
-lines = [f"{len(records)} of {len(pages)} phone photos of printed bills were read. The threshold is the one from the generated tuning pages.", "",
+lines = [f"{len(records)} of {len(pages)} phone photos of printed bills were read. The threshold is the one from our own tuning pages.", "",
          "| System | Accepted without a person | Wrong among accepted | Error rate (95% range) |", "|---|---|---|---|"]
 for name, rows in (("Patram alone", raw), ("Pakka", ours)):
     s = summary(rows)
