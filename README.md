@@ -2,9 +2,19 @@
 
 Pakka reads a GST bill with [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) and marks every value **accept**, **review** or **abstain**. It is built for shop owners and accountants who copy purchase bills into their books, where one wrong total or GSTIN can go unnoticed until the books do not match.
 
-**Open it:** [demo with saved bills](https://ayushsoni3398.github.io/pakka/demo/) (no GPU) or [try your own bill on a free Colab GPU](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/try_your_bill.ipynb).
+| Test, never used for tuning | Patram 1.5 alone: wrong | Pakka: wrong among accepted | Accepted |
+|---|---|---|---|
+| 240 generated GST bills, half of them hard | 199 of 1,608 | **5 of 1,326** | 85% |
+| The same bills on one free GPU, 4-bit | 235 of 1,623 | **5 of 1,309** | 84% |
+| 24 pages it was not built for | 7 of 73 | **0 of 63** | |
+| 20 phone photos of printed bills | 11 of 138 | **1 of 108** | 80% |
+| Public receipts, CORD and SROIE | 20 of 616 | 9 of 564, no better than Patram's own confidence | 90% |
 
-Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors. The two-page write-up is in [writeup.pdf](writeup.pdf), and the short video is [demo_video.mp4](demo_video.mp4).
+On 127 of the 240 bills, nothing was left for a person to check.
+
+**Open it:** [demo with saved bills](https://ayushsoni3398.github.io/pakka/demo/) (no GPU) or [try your own bill on a free Colab GPU](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/try_your_bill.ipynb). There is also a [short video](https://ayushsoni3398.github.io/pakka/demo_video.mp4) and a [two-page write-up](writeup.pdf).
+
+Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors.
 
 ## How it decides
 
@@ -153,6 +163,17 @@ Each time, we learned from the errors of one round, changed the rules on tuning 
 
 On ordinary bills nothing improved, and slightly fewer values are accepted. On hard bills the wrong values fell from 18 to 3 at the same share. The earlier rounds are kept in `data/round1`, `data/round2`, `results/round1` and `results/round2`.
 
+## Phone photos
+
+We printed 20 generated bills and photographed them with a phone, some in poor light, at an angle, folded or crumpled, and sent them over WhatsApp, which shrinks them. Nothing was tuned on them, and every photo is counted.
+
+| | Accepted | Wrong among accepted | 95% range |
+|---|---|---|---|
+| Patram alone | 100% | 11 of 138 (7.97%) | 4.51% to 13.71% |
+| Pakka | 80.0% | 1 of 108 (0.93%) | 0.16% to 5.06% |
+
+The one wrong value is an invoice number: B84416, read as BB4416. All 3 wrongly printed totals were held back. Both planted instructions were found, with no false alarm on the other 18 bills. The sample is small, so the range is wide, and the bills are still ours, not a shop's. The photos are in `data/photos`. To read them again on a GPU, run `python scripts/run_patram.py --data data/photos/pages.json --out results/photos/readings.jsonl` and then `python scripts/photo_report.py`.
+
 ## One free GPU, and pages it was not built for
 
 **One 16 GB GPU.** With Patram in 4-bit on a single T4, the same 240 test bills and the same thresholds give nearly the same result. The readings are in `results/round3_4bit`.
@@ -179,7 +200,7 @@ python scripts/run_patram.py --mode fp16 --out rerun/readings.jsonl
 python scripts/evaluate.py --readings results/readings.jsonl rerun/readings.jsonl --out rerun/results
 ```
 
-Your new readings replace the saved ones page by page, so you can also stop early or add `--limit 20`. The same steps are in [`colab_run.ipynb`](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/colab_run.ipynb) and `kaggle_run.ipynb`.
+Your new readings replace the saved ones page by page, so you can also stop early or add `--limit 20`. We ran these steps from a fresh clone on Kaggle with `--limit 24`: Patram returned the same fields on all 24 pages, and every table stayed the same. The same steps are in [`colab_run.ipynb`](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/colab_run.ipynb) and `kaggle_run.ipynb`.
 
 Needs a 20 GB+ GPU, or two 16 GB GPUs. `--mode 4bit` fits a single 16 GB GPU: only the language model is quantised, the vision part stays in 16-bit.
 
@@ -216,7 +237,7 @@ Fields with no label in CORD or SROIE are left out of the score, because a missi
 - **Dates and invoice numbers have no arithmetic to check them.** If Patram misreads one the same way twice, Pakka can accept it. `results/silent_errors.json` lists every wrong accepted value.
 - **Planted instructions are found, but we cannot show that this prevented an error.** In the final test Patram did not follow any of them. Pages that carry one get extra review.
 - All checks take a median of 48 seconds a page, about three times one reading.
-- Our GST bills are generated, so real bills will be harder. The handwriting is a handwriting font, not real handwriting.
+- Our GST bills are generated, including the 20 we printed and photographed, so real bills will be harder. The handwriting is a handwriting font, not real handwriting.
 
 ## Tests
 
