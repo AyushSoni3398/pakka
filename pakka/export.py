@@ -25,7 +25,7 @@ def sheet_rows(verdicts):
 
 
 def safe(value):
-    return "'" + value if isinstance(value, str) and value[:1] in "=+-@" else value
+    return "'" + value if isinstance(value, str) and value.startswith(("=", "+", "-", "@")) else value
 
 
 def save_workbook(verdicts, path, entries=None):
