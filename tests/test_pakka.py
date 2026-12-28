@@ -350,3 +350,12 @@ def test_two_readings_of_different_gstins_go_to_a_person():
     page = "Sharma Store GSTIN: 27AAPFU0939F1Z\nParty: Verma GSTIN: 20GHWZH7942A1ZR " + " | ".join(f"{f.upper()} {v}" for f, v in BILL.items() if f != "seller_gstin")
     field = judge(record(BILL | {"seller_gstin": "27AAPFU0939F12V"[:13] + "XX"}, page, {"seller_gstin": "20GHWZH7942A1ZR"}))["fields"]["seller_gstin"]
     assert field["status"] == "review"
+
+
+def test_empty_cells_stay_empty_and_formulas_do_not_run(tmp_path):
+    from openpyxl import load_workbook
+
+    path = save_workbook([("=1+1.jpg", judge(record(BILL)))], tmp_path / "x.xlsx", [])
+    book = load_workbook(path)
+    assert book["Purchase bills"].cell(2, 1).value == "'=1+1.jpg"
+    assert not [c.value for sheet in book for row in sheet.iter_rows() for c in row if c.value == "'"]
