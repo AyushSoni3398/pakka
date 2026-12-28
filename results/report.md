@@ -96,6 +96,10 @@ Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mis
 
 Ordinary pages flagged by mistake: 0 of 120.
 
+### Whole GST bills
+
+On 127 of 240 test bills Pakka sent nothing to a person, and 1 of these had a wrong value and 1 had a printed value marked as not found. On 75 more bills it asked for one value.
+
 ### Speed
 
 Median time per page: 48.0s with all checks, 14.5s for one Patram reading. Model mode: fp16.
