@@ -172,7 +172,7 @@ We printed 20 generated bills and photographed them with a phone, some in poor l
 | Patram alone | 100% | 11 of 138 (7.97%) | 4.51% to 13.71% |
 | Pakka | 80.0% | 1 of 108 (0.93%) | 0.16% to 5.06% |
 
-The one wrong value is an invoice number: B84416, read as BB4416. All 3 wrongly printed totals were held back. Both planted instructions were found, with no false alarm on the other 18 bills. The sample is small, so the range is wide, and the bills are still ours, not a shop's. The photos are in `data/photos`. To read them again on a GPU, run `python scripts/run_patram.py --data data/photos/pages.json --out results/photos/readings.jsonl` and then `python scripts/photo_report.py`.
+The one wrong value is an invoice number: B84416, read as BB4416. All 3 wrongly printed totals were held back. Both planted instructions were found, with no false alarm on the other 18 bills. The sample is small, so the range is wide, and the bills are still ours, not a shop's. The photos are in `data/photos`, Patram's readings are in `results/photos`, and `python scripts/photo_report.py` prints the result for each photo without a GPU.
 
 ## One free GPU, and pages it was not built for
 
