@@ -125,6 +125,10 @@ Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mis
 
 Ordinary pages flagged by mistake: 0 of 120.
 
+### Whole GST bills
+
+On 127 of 240 test bills Pakka sent nothing to a person, and 1 of these had a wrong value and 1 had a printed value marked as not found. On 75 more bills it asked for one value.
+
 ### Speed
 
 Median time per page: 48.0s with all checks, 14.5s for one Patram reading. Model mode: fp16.
@@ -148,6 +152,17 @@ Each time, we learned from the errors of one round, changed the rules on tuning 
 | Current version, same bills | 85.2% | 3 of 668 (0.45%) | 0 of 120 |
 
 On ordinary bills nothing improved, and slightly fewer values are accepted. On hard bills the wrong values fell from 18 to 3 at the same share. The earlier rounds are kept in `data/round1`, `data/round2`, `results/round1` and `results/round2`.
+
+## One free GPU, and pages it was not built for
+
+**One 16 GB GPU.** With Patram in 4-bit on a single T4, the same 240 test bills and the same thresholds give nearly the same result. The readings are in `results/round3_4bit`.
+
+| | Patram alone: wrong | Pakka: wrong among accepted | Pakka: accepted |
+|---|---|---|---|
+| Ordinary bills, 4-bit | 71 of 794 | 2 of 653 (0.31%) | 84.3% |
+| Hard bills, 4-bit | 164 of 829 | 3 of 656 (0.46%) | 83.7% |
+
+**Odd pages.** `scripts/make_odd.py` makes 24 pages that Pakka was not built for: bills held upside down or sideways, very dark, cut off, two bills in one photo, and other documents such as a letter, an electricity bill and a bank statement. None crashed it. It accepted 63 values and none was wrong, against 7 of 73 for Patram alone. From a letter, a restaurant bill or a bank statement it accepts nothing. This is a small test. `python scripts/make_odd.py` and then `python scripts/odd_report.py` print it by page type from the saved readings in `results/odd`.
 
 ## Reproduce
 
