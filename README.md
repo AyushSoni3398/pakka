@@ -12,6 +12,8 @@ Pakka reads a GST bill with [Patram 1.5](https://huggingface.co/bharatgenai/Patr
 
 On 127 of the 240 bills, nothing was left for a person to check.
 
+We showed the demo to one shop owner, Gopal Kumar Sahu of Gopal Bhandar on Ratu Road, Ranchi. The shop gets 500 to 600 purchase bills a month and enters them by hand. He said he would use Pakka because it would make his work easier, and asked for a phone app. That is one opinion of a demo, not a trial on his own bills.
+
 **Open it:** [demo with saved bills](https://ayushsoni3398.github.io/pakka/demo/) (no GPU) or [try your own bill on a free Colab GPU](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/try_your_bill.ipynb). There is also a [short video](https://ayushsoni3398.github.io/pakka/demo_video.mp4) and a [two-page write-up](writeup.pdf).
 
 Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors.
