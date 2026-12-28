@@ -1,0 +1,308 @@
+{
+ "gst_bill": {
+  "dev_pages": 84,
+  "test_pages": 120,
+  "systems": {
+   "Patram alone": {
+    "threshold": 0.0,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 786,
+    "wrong_accepted": 68,
+    "accepted_share": 1.0,
+    "error_rate": 0.08651399491094147,
+    "error_low": 0.06881661184350651,
+    "error_high": 0.10823357138310499,
+    "read_accuracy": 0.922879177377892
+   },
+   "Patram + its own confidence": {
+    "threshold": 1.0,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 28,
+    "wrong_accepted": 0,
+    "accepted_share": 0.03598971722365039,
+    "error_rate": 0.0,
+    "error_low": 0.0,
+    "error_high": 0.12064720365810762,
+    "read_accuracy": 0.922879177377892
+   },
+   "Pakka": {
+    "threshold": 1.5517,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 662,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8508997429305912,
+    "error_rate": 0.004531722054380665,
+    "error_low": 0.0015423381069058278,
+    "error_high": 0.013238354478237548,
+    "read_accuracy": 0.9395886889460154
+   },
+   "Pakka without full-page check": {
+    "threshold": 1.5517,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 512,
+    "wrong_accepted": 0,
+    "accepted_share": 0.6580976863753213,
+    "error_rate": 0.0,
+    "error_low": 0.0,
+    "error_high": 0.007447247372061501,
+    "read_accuracy": 0.9395886889460154
+   },
+   "Pakka without close-up reading": {
+    "threshold": 1.5517,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 655,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8419023136246787,
+    "error_rate": 0.004580152671755725,
+    "error_low": 0.0015588337844413096,
+    "error_high": 0.013378899352021231,
+    "read_accuracy": 0.9305912596401028
+   },
+   "Pakka without bill rules": {
+    "threshold": 1.9687,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 463,
+    "wrong_accepted": 1,
+    "accepted_share": 0.5938303341902313,
+    "error_rate": 0.0021598272138228943,
+    "error_low": 0.00038135452301382537,
+    "error_high": 0.012131669166391745,
+    "read_accuracy": 0.9331619537275064
+   },
+   "Pakka without OCR 3.0 part readings": {
+    "threshold": 1.5517,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 688,
+    "wrong_accepted": 4,
+    "accepted_share": 0.884318766066838,
+    "error_rate": 0.005813953488372093,
+    "error_low": 0.002263150502306393,
+    "error_high": 0.014852906121059418,
+    "read_accuracy": 0.9383033419023136
+   },
+   "Pakka without injection check": {
+    "threshold": 1.5517,
+    "fields": 960,
+    "printed": 778,
+    "accepted": 697,
+    "wrong_accepted": 4,
+    "accepted_share": 0.8958868894601543,
+    "error_rate": 0.005738880918220947,
+    "error_low": 0.002233898820271419,
+    "error_high": 0.01466235847952357,
+    "read_accuracy": 0.9395886889460154
+   }
+  }
+ },
+ "cord": {
+  "dev_pages": 30,
+  "test_pages": 100,
+  "systems": {
+   "Patram alone": {
+    "threshold": 0.0,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 317,
+    "wrong_accepted": 9,
+    "accepted_share": 0.9783950617283951,
+    "error_rate": 0.028391167192429023,
+    "error_low": 0.015007029969994843,
+    "error_high": 0.05306893025461443,
+    "read_accuracy": 0.9506172839506173
+   },
+   "Patram + its own confidence": {
+    "threshold": 0.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 313,
+    "wrong_accepted": 8,
+    "accepted_share": 0.9660493827160493,
+    "error_rate": 0.025559105431309903,
+    "error_low": 0.013006746826345159,
+    "error_high": 0.04961634307094105,
+    "read_accuracy": 0.9506172839506173
+   },
+   "Pakka": {
+    "threshold": 1.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 304,
+    "wrong_accepted": 6,
+    "accepted_share": 0.9382716049382716,
+    "error_rate": 0.019736842105263157,
+    "error_low": 0.009076074708468267,
+    "error_high": 0.042384156787210026,
+    "read_accuracy": 0.9537037037037037
+   },
+   "Pakka without full-page check": {
+    "threshold": 1.8753,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 178,
+    "wrong_accepted": 1,
+    "accepted_share": 0.5493827160493827,
+    "error_rate": 0.0056179775280898875,
+    "error_low": 0.0009923747839823364,
+    "error_high": 0.031132287559507824,
+    "read_accuracy": 0.9537037037037037
+   },
+   "Pakka without close-up reading": {
+    "threshold": 1.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 257,
+    "wrong_accepted": 4,
+    "accepted_share": 0.7932098765432098,
+    "error_rate": 0.01556420233463035,
+    "error_low": 0.006068729729755248,
+    "error_high": 0.03932893690010747,
+    "read_accuracy": 0.9506172839506173
+   },
+   "Pakka without bill rules": {
+    "threshold": 1.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 307,
+    "wrong_accepted": 7,
+    "accepted_share": 0.9475308641975309,
+    "error_rate": 0.02280130293159609,
+    "error_low": 0.011087770726966109,
+    "error_high": 0.04630995210035173,
+    "read_accuracy": 0.9506172839506173
+   },
+   "Pakka without OCR 3.0 part readings": {
+    "threshold": 1.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 304,
+    "wrong_accepted": 6,
+    "accepted_share": 0.9382716049382716,
+    "error_rate": 0.019736842105263157,
+    "error_low": 0.009076074708468267,
+    "error_high": 0.042384156787210026,
+    "read_accuracy": 0.9537037037037037
+   },
+   "Pakka without injection check": {
+    "threshold": 1.5332,
+    "fields": 324,
+    "printed": 324,
+    "accepted": 304,
+    "wrong_accepted": 6,
+    "accepted_share": 0.9382716049382716,
+    "error_rate": 0.019736842105263157,
+    "error_low": 0.009076074708468267,
+    "error_high": 0.042384156787210026,
+    "read_accuracy": 0.9537037037037037
+   }
+  }
+ },
+ "sroie": {
+  "dev_pages": 30,
+  "test_pages": 100,
+  "systems": {
+   "Patram alone": {
+    "threshold": 0.0,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 299,
+    "wrong_accepted": 11,
+    "accepted_share": 0.9966666666666667,
+    "error_rate": 0.03678929765886288,
+    "error_low": 0.020664381699564506,
+    "error_high": 0.06466603525768314,
+    "read_accuracy": 0.96
+   },
+   "Patram + its own confidence": {
+    "threshold": 0.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 260,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8666666666666667,
+    "error_rate": 0.011538461538461539,
+    "error_low": 0.003931661276428175,
+    "error_high": 0.03336950730350766,
+    "read_accuracy": 0.96
+   },
+   "Pakka": {
+    "threshold": 1.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 260,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8666666666666667,
+    "error_rate": 0.011538461538461539,
+    "error_low": 0.003931661276428175,
+    "error_high": 0.03336950730350766,
+    "read_accuracy": 0.9633333333333334
+   },
+   "Pakka without full-page check": {
+    "threshold": 1.7201,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 92,
+    "wrong_accepted": 1,
+    "accepted_share": 0.30666666666666664,
+    "error_rate": 0.010869565217391304,
+    "error_low": 0.0019212795763616508,
+    "error_high": 0.05902928886156091,
+    "read_accuracy": 0.96
+   },
+   "Pakka without close-up reading": {
+    "threshold": 1.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 257,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8566666666666667,
+    "error_rate": 0.011673151750972763,
+    "error_low": 0.003977646450290983,
+    "error_high": 0.033752531558124854,
+    "read_accuracy": 0.96
+   },
+   "Pakka without bill rules": {
+    "threshold": 1.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 260,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8666666666666667,
+    "error_rate": 0.011538461538461539,
+    "error_low": 0.003931661276428175,
+    "error_high": 0.03336950730350766,
+    "read_accuracy": 0.9633333333333334
+   },
+   "Pakka without OCR 3.0 part readings": {
+    "threshold": 1.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 260,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8666666666666667,
+    "error_rate": 0.011538461538461539,
+    "error_low": 0.003931661276428175,
+    "error_high": 0.03336950730350766,
+    "read_accuracy": 0.9633333333333334
+   },
+   "Pakka without injection check": {
+    "threshold": 1.6782,
+    "fields": 300,
+    "printed": 300,
+    "accepted": 260,
+    "wrong_accepted": 3,
+    "accepted_share": 0.8666666666666667,
+    "error_rate": 0.011538461538461539,
+    "error_low": 0.003931661276428175,
+    "error_high": 0.03336950730350766,
+    "read_accuracy": 0.9633333333333334
+   }
+  }
+ }
+}

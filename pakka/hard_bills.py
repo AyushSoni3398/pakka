@@ -224,6 +224,6 @@ def make_hard_set(folder, split, count, seed, name):
         img, last_row = draw_hard_bill(facts, kind, split)
         path = os.path.join(folder, f"{name}_{i:03d}.png")
         damage(img, look, rng, last_row).save(path)
-        pages.append({"id": f"{name}_{i:03d}", "doc_type": "gst_bill", "split": split, "image": path,
-                      "condition": kind, "layout": look, "truth": facts["truth"]})
+        pages.append({"id": f"{name}_{i:03d}", "doc_type": "gst_bill", "group": "gst_hard", "split": split,
+                      "image": path, "condition": kind, "layout": look, "truth": facts["truth"]})
     return pages

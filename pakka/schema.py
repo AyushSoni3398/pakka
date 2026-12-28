@@ -1,5 +1,6 @@
 import json
 import re
+import unicodedata
 from datetime import datetime
 
 GST = "gst_bill"
@@ -25,8 +26,13 @@ DATE_FORMATS = ["%d/%m/%Y", "%d/%m/%y", "%Y/%m/%d", "%d/%b/%Y", "%d/%b/%y", "%d/
                 "%b/%d/%Y", "%B/%d/%Y", "%m/%d/%Y"]
 
 
+def plain_digits(text):
+    """Digits of any Indian script become 0 to 9, so that १२५ and 125 are the same number."""
+    return re.sub(r"[^\W\D_0-9]", lambda m: str(unicodedata.decimal(m.group(), m.group())), text or "")
+
+
 def to_amount(value, doc_type):
-    text = str(value).strip()
+    text = plain_digits(str(value)).strip()
     if doc_type == CORD:
         text = re.sub(r"[.,]00$", "", text) if re.search(r"\d{1,3}(?:[.,]\d{3})+[.,]00$", text) else text
         digits = re.sub(r"\D", "", text)
@@ -37,7 +43,7 @@ def to_amount(value, doc_type):
 
 
 def to_date(value):
-    text = re.sub(r"\s+\d{1,2}:\d{2}.*$", "", str(value).strip())
+    text = re.sub(r"\s+\d{1,2}:\d{2}.*$", "", plain_digits(str(value)).strip())
     text = re.sub(r"[\s.,\-]+", "/", text).strip("/")
     for pattern in DATE_FORMATS:
         try:
@@ -54,7 +60,7 @@ def normalise(field, value, doc_type):
         return to_amount(value, doc_type)
     if field == "date":
         return to_date(value)
-    return re.sub(r"[^0-9A-Z]", "", str(value).upper()) or None
+    return re.sub(r"[^0-9A-Z]", "", plain_digits(str(value)).upper()) or None
 
 
 def first_json(text):
@@ -90,19 +96,43 @@ def parse_items(text):
     return result
 
 
-BLOCK_LABELS = [("taxable", r"taxable"), ("cgst", r"\bcgst\b"), ("sgst", r"\bsgst\b"), ("igst", r"\bigst\b"), ("total", r"total|payable")]
+BLOCK_LABELS = [("taxable", r"taxable|assessable|कर\s*योग्य"), ("cgst", r"\bcgst\b|central tax"), ("sgst", r"\bsgst\b|state tax"),
+                ("igst", r"\bigst\b|integrated tax"), ("round_off", r"round|पूर्णांक"), ("sub_total", r"sub\W{0,2}total|gross"),
+                ("total", r"total|payable|कुल|देय")]
+
+
+def block_rows(text):
+    """The printed lines of the amounts block, in order, as (field or None, label, signed amount)."""
+    rows = []
+    for line in plain_digits(text).splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) != 2 or not re.search(r"\d", cells[1]):
+            continue
+        amount = to_amount(cells[1], GST)
+        if amount is None:
+            continue
+        field = next((f for f, pattern in BLOCK_LABELS if re.search(pattern, cells[0], re.I)), None)
+        rows.append((field, cells[0], -amount if re.match(r"[(\s₹]*[-−–(]", cells[1]) else amount))
+    return rows
 
 
 def parse_block(text):
-    values = {}
-    for line in (text or "").splitlines():
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) != 2:
-            continue
-        for field, pattern in BLOCK_LABELS:
-            if re.search(pattern, cells[0], re.I):
-                amount = normalise(field, cells[1], GST)
-                if amount is not None:
-                    values.setdefault(field, amount)
-                break
+    values, rows = {}, block_rows(text)
+    for field in AMOUNTS[GST]:
+        found = [(label, amount) for f, label, amount in rows if f == field]
+        if field in ("cgst", "sgst", "igst") and len(found) > 1:
+            found = [row for row in found if re.search(r"total", row[0], re.I)]
+        if found:
+            values[field] = abs(found[0][1])
     return values
+
+
+def other_lines(text):
+    """Printed lines before the taxable value, and printed charges between the taxes and the total."""
+    rows = block_rows(text)
+    start = next((i for i, r in enumerate(rows) if r[0] == "taxable"), None)
+    taxes = [i for i, r in enumerate(rows) if r[0] in ("cgst", "sgst", "igst")]
+    end = next((i for i, r in enumerate(rows) if r[0] == "total" and taxes and i > taxes[-1]), None)
+    before = [a for _, _, a in rows[:start]] if start else []
+    after = [a for f, _, a in rows[taxes[-1] + 1:end] if f is None] if end else []
+    return before, after

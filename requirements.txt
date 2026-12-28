@@ -10,3 +10,5 @@ matplotlib
 gradio
 pytest
 openpyxl
+pypdfium2
+pillow-heif

@@ -98,17 +98,26 @@ SYSTEMS = {
 }
 
 
+GROUPS = ["gst_bill", "gst_hard", "cord", "sroie"]
+
+
+def group_of(page):
+    return page.get("group", page["doc_type"])
+
+
 def evaluate(pages, records):
+    """One threshold per document type, set on its tuning pages. Each group of test pages is scored on its own."""
+    pages = [p for p in pages if p["id"] in records]
     report, details = {}, {}
-    for doc_type in FIELDS:
-        dev = [p for p in pages if p["doc_type"] == doc_type and p["split"] == "dev" and p["id"] in records]
-        test = [p for p in pages if p["doc_type"] == doc_type and p["split"] == "test" and p["id"] in records]
+    for group in GROUPS:
+        test = [p for p in pages if group_of(p) == group and p["split"] == "test"]
         if not test:
             continue
-        report[doc_type] = {"dev_pages": len(dev), "test_pages": len(test), "systems": {}}
+        dev = [p for p in pages if p["doc_type"] == test[0]["doc_type"] and p["split"] == "dev"]
+        report[group] = {"doc_type": test[0]["doc_type"], "dev_pages": len(dev), "test_pages": len(test), "systems": {}}
         for name, system in SYSTEMS.items():
             limit = 0.0 if system == "raw" else choose_threshold(rows_for(dev, records, system)) if dev else 1.0
             rows = rows_for(test, records, system, limit)
-            report[doc_type]["systems"][name] = {"threshold": limit, **summary(rows)}
-            details[doc_type, name] = rows
+            report[group]["systems"][name] = {"threshold": limit, **summary(rows)}
+            details[group, name] = rows
     return report, details

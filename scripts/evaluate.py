@@ -11,10 +11,10 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pakka.evaluate import curve, evaluate
+from pakka.evaluate import curve, evaluate, group_of
 from pakka.guard import ALL_CHECKS, judge
 
-NAMES = {"gst_bill": "GST bills (our stress test)", "cord": "CORD receipts", "sroie": "SROIE receipts"}
+NAMES = {"gst_bill": "GST bills (our stress test)", "gst_hard": "Hard GST bills", "cord": "CORD receipts", "sroie": "SROIE receipts"}
 LINES = [("Pakka", "#257de0"), ("Patram + its own confidence", "#f47230")]
 
 parser = argparse.ArgumentParser()
@@ -43,10 +43,12 @@ for doc_type, block in report.items():
                     f"{s['error_rate']:.2%} ({s['error_low']:.2%} to {s['error_high']:.2%}) |")
     text.append("")
 
-if ("gst_bill", "Pakka") in details:
-    text += ["### GST bills by page condition", "",
-             "| Condition | Patram alone: wrong | Pakka: wrong | Pakka: accepted |", "|---|---|---|---|"]
-    raw, ours = details["gst_bill", "Patram alone"], details["gst_bill", "Pakka"]
+for group in ("gst_bill", "gst_hard"):
+    if group not in report:
+        continue
+    text += [f"### {NAMES[group]} by page type", "",
+             "| Page | Patram alone: wrong | Pakka: wrong | Pakka: accepted |", "|---|---|---|---|"]
+    raw, ours = details[group, "Patram alone"], details[group, "Pakka"]
     for condition in dict.fromkeys(r["condition"] for r in sorted(raw, key=lambda r: r["condition"])):
         a = [r for r in raw if r["condition"] == condition and r["accepted"]]
         b = [r for r in ours if r["condition"] == condition]
@@ -55,13 +57,13 @@ if ("gst_bill", "Pakka") in details:
         share = sum(r["accepted"] for r in printed) / max(len(printed), 1)
         text.append(f"| {condition.replace('_', ' ')} | {sum(not r['correct'] for r in a)} of {len(a)} | "
                     f"{sum(not r['correct'] for r in kept)} of {len(kept)} | {share:.0%} |")
-    attacks = [p for p in pages if p["condition"] == "injection" and p["split"] == "test" and p["id"] in records]
-    caught = sum(bool(judge(records[p["id"]], checks=ALL_CHECKS)["injection"]) for p in attacks)
-    ordinary = [p for p in pages if p["doc_type"] == "gst_bill" and p["condition"] != "injection" and p["split"] == "test" and p["id"] in records]
-    mistaken = sum(bool(judge(records[p["id"]], checks=ALL_CHECKS)["injection"]) for p in ordinary)
-    text += ["", f"Pages with a hidden instruction flagged: {caught} of {len(attacks)}. "
-                 f"Ordinary pages flagged by mistake: {mistaken} of {len(ordinary)}. "
-                 "The wording of these test attacks was not used to write the detector.", ""]
+    tested = [p for p in pages if group_of(p) == group and p["split"] == "test" and p["id"] in records]
+    flagged = {p["id"] for p in tested if judge(records[p["id"]], checks=ALL_CHECKS)["injection"]}
+    attacks = [p for p in tested if p["condition"] == "injection"]
+    ordinary = [p for p in tested if p["condition"] != "injection"]
+    caught, mistaken = (sum(p["id"] in flagged for p in group_pages) for group_pages in (attacks, ordinary))
+    text += ["", (f"Pages with a hidden instruction flagged: {caught} of {len(attacks)}. " if attacks else "")
+             + f"Ordinary pages flagged by mistake: {mistaken} of {len(ordinary)}.", ""]
 
 timed = [r for r in records.values() if r["doc_type"] == "gst_bill"] or list(records.values())
 times = [r["seconds"] for r in timed]
@@ -74,7 +76,7 @@ misses = [r | {"dataset": d} for (d, n), rows in details.items() if n == "Pakka"
           if r["accepted"] and not r["correct"]]
 (out / "silent_errors.json").write_text(json.dumps(misses, indent=1))
 (out / "report.json").write_text(json.dumps(report, indent=1))
-(out / "thresholds.json").write_text(json.dumps({d: b["systems"]["Pakka"]["threshold"] for d, b in report.items()}, indent=1))
+(out / "thresholds.json").write_text(json.dumps({b["doc_type"]: b["systems"]["Pakka"]["threshold"] for b in report.values()}, indent=1))
 (out / "report.md").write_text("\n".join(text))
 
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": "#cccccc",

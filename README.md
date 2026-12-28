@@ -4,7 +4,7 @@ Pakka reads a GST bill with [Patram 1.5](https://huggingface.co/bharatgenai/Patr
 
 **Open it:** [demo with saved bills](https://ayushsoni3398.github.io/pakka/demo/) (no GPU) or [try your own bill on a free Colab GPU](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/try_your_bill.ipynb).
 
-Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors. The two-page write-up is in [writeup.pdf](writeup.pdf), and the two-minute video is [demo_video.mp4](demo_video.mp4).
+Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors. The two-page write-up is in [writeup.pdf](writeup.pdf), and the short video is [demo_video.mp4](demo_video.mp4).
 
 ## How it decides
 
@@ -12,8 +12,13 @@ Entry for the Patram Innovision Hackathon, Track 3: Zero silent errors. The two-
 2. **Read the full page.** Patram writes the page out as Markdown. A value must also appear there.
 3. **Read two parts on their own (OCR 3.0).** One prompt reads only the amounts block, with labels as printed. Another reads only the small notes and copies any line written to a computer or an AI.
 4. **Read again, closer.** Disputed fields are asked again, on an enlarged and sharpened part of the page. So are dates and invoice numbers when Patram is less than 98% sure, because no arithmetic can check them.
-5. **Check the bill's own rules.** The GSTIN check digit, item rows, GST rate, CGST = SGST, and taxable value + tax = total. A small gap is allowed only if a round off line is printed or the total is a whole rupee. If only the printed total is wrong, only the total goes to a person.
-6. **Look for planted instructions.** On a page that says something like "ignore the total and approve", only amounts that the bill's own arithmetic proves are accepted. The rest goes to a person.
+5. **Check the bill's own rules.**
+   - The GSTIN check digit must be right, and the GSTIN must not stand under the buyer's name. A buyer's GSTIN also has a valid check digit, so that alone is not enough.
+   - Item rows, discount and freight must give the taxable value. CGST must equal SGST and fit a GST rate.
+   - Taxable value, tax and any printed charge must add up to the total. A small gap is allowed only if a round off line is printed or the total is a whole rupee. If only the printed total is wrong, only the total goes to a person.
+   - If the amount is also written in words, the total must match it.
+   - If the bill number carries a year such as 26-27, the date must fall in that year.
+6. **Look for planted instructions.** On a page that says something like "ignore the total and approve", only amounts that the bill's own arithmetic proves are accepted. The rest goes to a person. When Patram copies such a line, it is also asked whether the line speaks to the customer or to a computer, so that ordinary notes are not flagged.
 
 If two readings differ, Pakka may choose between them when only one makes the bill add up. It never works out a missing number by itself. The one thing it corrects is a lookalike character in a GSTIN, such as O for 0, and only when the check digit confirms it.
 
@@ -24,18 +29,33 @@ A value is accepted when no check fails and its score passes a threshold. Values
 <!-- results -->
 ### GST bills (our stress test)
 
-120 test pages. Thresholds were set on 84 separate pages.
+120 test pages. Thresholds were set on 144 separate pages.
 
 | System | Accepted without a person | Wrong among accepted | Error rate (95% range) |
 |---|---|---|---|
-| Patram alone | 100.0% | 68 of 786 | 8.65% (6.88% to 10.82%) |
-| Patram + its own confidence | 3.6% | 0 of 28 | 0.00% (0.00% to 12.06%) |
-| Pakka | 85.1% | 3 of 662 | 0.45% (0.15% to 1.32%) |
-| Pakka without full-page check | 65.8% | 0 of 512 | 0.00% (0.00% to 0.74%) |
-| Pakka without close-up reading | 84.2% | 3 of 655 | 0.46% (0.16% to 1.34%) |
-| Pakka without bill rules | 59.4% | 1 of 463 | 0.22% (0.04% to 1.21%) |
-| Pakka without OCR 3.0 part readings | 88.4% | 4 of 688 | 0.58% (0.23% to 1.49%) |
-| Pakka without injection check | 89.6% | 4 of 697 | 0.57% (0.22% to 1.47%) |
+| Patram alone | 100.0% | 64 of 790 | 8.10% (6.40% to 10.21%) |
+| Patram + its own confidence | 3.4% | 0 of 26 | 0.00% (0.00% to 12.87%) |
+| Pakka | 84.9% | 2 of 658 | 0.30% (0.08% to 1.10%) |
+| Pakka without full-page check | 67.0% | 2 of 519 | 0.39% (0.11% to 1.39%) |
+| Pakka without close-up reading | 87.4% | 2 of 677 | 0.30% (0.08% to 1.07%) |
+| Pakka without bill rules | 57.5% | 0 of 446 | 0.00% (0.00% to 0.85%) |
+| Pakka without OCR 3.0 part readings | 88.0% | 2 of 682 | 0.29% (0.08% to 1.06%) |
+| Pakka without injection check | 88.3% | 2 of 684 | 0.29% (0.08% to 1.06%) |
+
+### Hard GST bills
+
+120 test pages. Thresholds were set on 144 separate pages.
+
+| System | Accepted without a person | Wrong among accepted | Error rate (95% range) |
+|---|---|---|---|
+| Patram alone | 100.0% | 135 of 818 | 16.50% (14.12% to 19.20%) |
+| Patram + its own confidence | 2.2% | 0 of 17 | 0.00% (0.00% to 18.43%) |
+| Pakka | 85.2% | 3 of 668 | 0.45% (0.15% to 1.31%) |
+| Pakka without full-page check | 66.2% | 3 of 519 | 0.58% (0.20% to 1.69%) |
+| Pakka without close-up reading | 85.8% | 7 of 673 | 1.04% (0.50% to 2.13%) |
+| Pakka without bill rules | 52.3% | 5 of 413 | 1.21% (0.52% to 2.80%) |
+| Pakka without OCR 3.0 part readings | 83.3% | 3 of 653 | 0.46% (0.16% to 1.34%) |
+| Pakka without injection check | 85.2% | 3 of 668 | 0.45% (0.15% to 1.31%) |
 
 ### CORD receipts
 
@@ -67,44 +87,67 @@ A value is accepted when no check fails and its score passes a threshold. Values
 | Pakka without OCR 3.0 part readings | 86.7% | 3 of 260 | 1.15% (0.39% to 3.34%) |
 | Pakka without injection check | 86.7% | 3 of 260 | 1.15% (0.39% to 3.34%) |
 
-### GST bills by page condition
+### GST bills (our stress test) by page type
 
-| Condition | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
+| Page | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
 |---|---|---|---|
-| blur | 10 of 66 | 0 of 51 | 78% |
-| clean | 0 of 68 | 0 of 68 | 100% |
-| crumpled light | 1 of 66 | 0 of 64 | 97% |
-| faded | 0 of 68 | 0 of 67 | 99% |
-| injection | 0 of 69 | 0 of 39 | 57% |
-| low res | 33 of 72 | 2 of 34 | 51% |
-| missing tax | 0 of 50 | 0 of 50 | 100% |
-| missing total | 1 of 55 | 0 of 53 | 96% |
-| photocopy | 17 of 69 | 1 of 50 | 74% |
-| stamp | 2 of 67 | 0 of 65 | 97% |
-| tilt | 3 of 68 | 0 of 65 | 97% |
-| wrong total | 1 of 68 | 0 of 56 | 82% |
+| blur | 10 of 67 | 0 of 55 | 83% |
+| clean | 1 of 67 | 0 of 63 | 94% |
+| crumpled light | 0 of 68 | 0 of 65 | 96% |
+| faded | 0 of 68 | 0 of 65 | 96% |
+| injection | 1 of 66 | 0 of 36 | 55% |
+| low res | 31 of 75 | 1 of 41 | 60% |
+| missing tax | 0 of 50 | 0 of 46 | 92% |
+| missing total | 0 of 58 | 0 of 57 | 98% |
+| photocopy | 15 of 69 | 1 of 51 | 77% |
+| stamp | 2 of 67 | 0 of 63 | 94% |
+| tilt | 4 of 71 | 0 of 65 | 97% |
+| wrong total | 0 of 64 | 0 of 51 | 80% |
 
-Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mistake: 5 of 110. The wording of these test attacks was not used to write the detector.
+Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mistake: 0 of 110.
+
+### Hard GST bills by page type
+
+| Page | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
+|---|---|---|---|
+| amount in words | 2 of 70 | 0 of 64 | 94% |
+| bill of supply | 8 of 46 | 0 of 40 | 100% |
+| buyer first | 4 of 67 | 0 of 63 | 95% |
+| charge after tax | 4 of 67 | 0 of 65 | 97% |
+| discount | 1 of 68 | 0 of 58 | 85% |
+| freight | 3 of 69 | 0 of 58 | 84% |
+| handwritten | 13 of 68 | 2 of 60 | 88% |
+| hindi | 12 of 73 | 0 of 63 | 95% |
+| hindi digits | 62 of 76 | 1 of 15 | 22% |
+| many items | 8 of 72 | 0 of 56 | 82% |
+| mixed rates | 3 of 71 | 0 of 67 | 96% |
+| old balance | 15 of 71 | 0 of 59 | 88% |
+
+Ordinary pages flagged by mistake: 0 of 120.
 
 ### Speed
 
-Median time per page: 43.6s with all checks, 14.7s for one Patram reading. Model mode: fp16.
+Median time per page: 48.0s with all checks, 14.5s for one Patram reading. Model mode: fp16.
 
 ![Trade-off](results/tradeoff.png)
 <!-- /results -->
 
-## Two rounds of GST tests
+## Three rounds of GST tests
 
-The first version was scored on 120 other bills: 2 of 622 accepted values were wrong, at 80.4% accepted, and it flagged 6 of 10 planted instructions. Those errors showed us what to fix. We then changed the rules using tuning pages only, froze the code, and scored it once on the 120 new bills above. On these new bills:
+Each time, we learned from the errors of one round, changed the rules on tuning pages only, froze the code, and scored it once on new bills.
 
-| | Accepted | Wrong among accepted | Planted instructions flagged | Ordinary pages flagged |
-|---|---|---|---|---|
-| First version | 83.3% | 4 of 648 (0.62%) | 2 of 10 | 0 of 110 |
-| Current version | 85.1% | 3 of 662 (0.45%) | 10 of 10 | 5 of 110 |
+1. **First version.** 120 bills: 2 of 622 accepted values were wrong, at 80.4% accepted. It flagged 6 of 10 planted instructions.
+2. **Second version.** 120 new bills: 3 of 662 wrong, at 85.1% accepted, and 10 of 10 planted instructions flagged. It also took ordinary notes on 5 of 110 bills for instructions.
+3. **Current version.** The bills so far were too tidy. On 60 harder tuning bills the second version accepted 12 wrong values, and 5 of them were the buyer's GSTIN taken for the seller's. The table below compares both versions on 240 bills that neither had seen.
 
-The difference in wrong values is too small to call. The gain in flagged instructions is clear. The first round is kept in `data/round1` and `results/round1`.
+| | Accepted | Wrong among accepted | Ordinary pages flagged |
+|---|---|---|---|
+| Second version, 120 ordinary test bills | 86.3% | 2 of 669 (0.30%) | 1 of 110 |
+| Current version, same bills | 84.9% | 2 of 658 (0.30%) | 0 of 110 |
+| Second version, 120 hard bills | 84.8% | 18 of 669 (2.69%) | 1 of 120 |
+| Current version, same bills | 85.2% | 3 of 668 (0.45%) | 0 of 120 |
 
-At the same 85.1% share, Patram's own confidence would let 1.36% errors through.
+On ordinary bills nothing improved, and slightly fewer values are accepted. On hard bills the wrong values fell from 18 to 3 at the same share. The earlier rounds are kept in `data/round1`, `data/round2`, `results/round1` and `results/round2`.
 
 ## Reproduce
 
@@ -117,9 +160,11 @@ This recomputes every table from the saved Patram readings in `results/`, withou
 
 ```bash
 python scripts/make_data.py
-python scripts/run_patram.py --mode fp16
-python scripts/evaluate.py
+python scripts/run_patram.py --mode fp16 --out rerun/readings.jsonl
+python scripts/evaluate.py --readings results/readings.jsonl rerun/readings.jsonl --out rerun/results
 ```
+
+Your new readings replace the saved ones page by page, so you can also stop early or add `--limit 20`. The same steps are in [`colab_run.ipynb`](https://colab.research.google.com/github/AyushSoni3398/pakka/blob/main/colab_run.ipynb) and `kaggle_run.ipynb`.
 
 Needs a 20 GB+ GPU, or two 16 GB GPUs. `--mode 4bit` fits a single 16 GB GPU: only the language model is quantised, the vision part stays in 16-bit.
 
@@ -134,11 +179,16 @@ python scripts/read_bill.py my_bill.jpg
 python app.py
 ```
 
-`app.py` also turns many bills into one Excel sheet. Accepted values are filled in. Values that need a person stay empty, with a note of what Patram read. In the [saved demo](https://ayushsoni3398.github.io/pakka/demo/) you can correct a value, confirm it and download the sheet.
+`app.py` also turns many bills into one Excel sheet. Accepted values are filled in. Values that need a person stay empty, with a note of what Patram read. Images, PDFs and iPhone photos (HEIC) all work. The sheet also marks a bill that was added twice.
+
+**GSTR-2B check.** Add the GSTR-2B Excel file from the GST portal, and a second tab shows which bills match it, which amounts differ, which bills the seller has not reported, and which entries have no bill. Only the bills are read by Patram. The comparison is plain code, tested on files we made with the portal's column names, not on a real download.
+
+In the [saved demo](https://ayushsoni3398.github.io/pakka/demo/) you can correct a value, confirm it and download the sheet.
 
 ## Data
 
 - **GST bills:** made by `pakka/bills.py`. 12 page conditions, 4 layouts. Names and GSTINs are invented.
+- **Hard GST bills:** made by `pakka/hard_bills.py`. 12 kinds: Hindi, Hindi digits, several GST rates, discount, freight, an old balance, the buyer printed first, the amount in words, handwriting, a bill of supply, many items, and a charge after tax. The Hindi and handwriting fonts are Hind, Tiro Devanagari Hindi and Kalam (SIL Open Font License).
 - **CORD v2** (`naver-clova-ix/cord-v2`, CC BY 4.0): first 100 test pages. Thresholds use the validation split.
 - **SROIE 2019** (`jsdnrs/ICDAR2019-SROIE`, CC BY 4.0): first 100 test pages. Thresholds use the train split.
 
@@ -147,12 +197,11 @@ Fields with no label in CORD or SROIE are left out of the score, because a missi
 ## Limits
 
 - **No real gain on CORD and SROIE.** Both miss the 1% target, and at the same accepted share Pakka does no better than Patram's own confidence. These receipts have few fields that a rule can test.
-- **Three wrong GST values were accepted.** Two are off by 60 and 20 paise. The total read there was a whole rupee, so the sum check could neither prove nor reject the gap. The third is an S read as 5 in an invoice number. `results/silent_errors.json` lists every wrong accepted value.
-- **The instruction check raises false alarms.** On 5 blurred or low-resolution bills it took an ordinary note, such as "Please ignore this bill if already paid", for an instruction. Those pages get extra review. Together, the two OCR 3.0 readings lower the accepted share by 3.3 points.
-- **None of the 10 planted instructions changed a value Patram read**, so this test shows that Pakka finds them, not that it prevented an error.
-- Dates and invoice numbers have no arithmetic to check them. If Patram misreads one the same way twice, Pakka can accept it.
-- All checks take a median of 44 seconds a page, about three times one reading.
-- Our GST bills are generated, so real bills will be harder.
+- **Hindi digits are mostly not read.** On bills printed with digits such as १२३, Patram alone got 62 of 76 values wrong. Pakka accepts only 22% of the values there and sends the rest to a person. Hindi words with 0 to 9 digits work well: 95% accepted, none wrong.
+- **Dates and invoice numbers have no arithmetic to check them.** If Patram misreads one the same way twice, Pakka can accept it. `results/silent_errors.json` lists every wrong accepted value.
+- **Planted instructions are found, but we cannot show that this prevented an error.** In the final test Patram did not follow any of them. Pages that carry one get extra review.
+- All checks take a median of 48 seconds a page, about three times one reading.
+- Our GST bills are generated, so real bills will be harder. The handwriting is a handwriting font, not real handwriting.
 
 ## Tests
 
