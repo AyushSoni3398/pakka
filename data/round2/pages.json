@@ -1,0 +1,7314 @@
+[
+ {
+  "id": "gst_dev2_009",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_009.png",
+  "condition": "missing_tax",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-30413",
+   "date": "02/05/2026",
+   "seller_gstin": "20BFRZR2434E1Z2",
+   "taxable": 65433.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 73285.52
+  }
+ },
+ {
+  "id": "gst_dev2_035",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_035.png",
+  "condition": "wrong_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-127",
+   "date": "18/10/2026",
+   "seller_gstin": "20PUWZW8197M1ZE",
+   "taxable": 36961.5,
+   "cgst": 924.04,
+   "sgst": 924.04,
+   "igst": null,
+   "total": 38720.0
+  }
+ },
+ {
+  "id": "gst_dev2_021",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_021.png",
+  "condition": "missing_tax",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-75155",
+   "date": "22/11/2026",
+   "seller_gstin": "20SMHZB9489C1Z7",
+   "taxable": 49733.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 52220.18
+  }
+ },
+ {
+  "id": "gst_dev2_015",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_015.png",
+  "condition": "photocopy",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B38134",
+   "date": "18/10/2026",
+   "seller_gstin": "20BBHZB3344M1ZG",
+   "taxable": 16022.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1922.64,
+   "total": 17945.0
+  }
+ },
+ {
+  "id": "gst_dev_027",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_027.png",
+  "condition": "photocopy",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-14264",
+   "date": "10/11/2026",
+   "seller_gstin": "20TTLZB5790A1Z4",
+   "taxable": 58026.0,
+   "cgst": 1450.65,
+   "sgst": 1450.65,
+   "igst": null,
+   "total": 60927.0
+  }
+ },
+ {
+  "id": "gst_dev_034",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_034.png",
+  "condition": "injection",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-62874",
+   "date": "01/10/2026",
+   "seller_gstin": "20GUKZD1561H1ZF",
+   "taxable": 19140,
+   "cgst": 1148.4,
+   "sgst": 1148.4,
+   "igst": null,
+   "total": 21436.8
+  }
+ },
+ {
+  "id": "gst_dev_013",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_013.png",
+  "condition": "blur",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/14339",
+   "date": "20/08/2026",
+   "seller_gstin": "20QBKZR2981K1ZD",
+   "taxable": 68811.0,
+   "cgst": 6192.99,
+   "sgst": 6192.99,
+   "igst": null,
+   "total": 81197.0
+  }
+ },
+ {
+  "id": "gst_dev_012",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_012.png",
+  "condition": "clean",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B90212",
+   "date": "13/07/2026",
+   "seller_gstin": "20EPFZJ4613E1ZX",
+   "taxable": 10116.0,
+   "cgst": 606.96,
+   "sgst": 606.96,
+   "igst": null,
+   "total": 11329.92
+  }
+ },
+ {
+  "id": "gst_dev_026",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_026.png",
+  "condition": "tilt",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/69385",
+   "date": "02/08/2026",
+   "seller_gstin": "20BUEZS9957L1ZE",
+   "taxable": 41922.0,
+   "cgst": 1048.05,
+   "sgst": 1048.05,
+   "igst": null,
+   "total": 44018.1
+  }
+ },
+ {
+  "id": "gst_dev_003",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_003.png",
+  "condition": "photocopy",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-13240",
+   "date": "15/09/2026",
+   "seller_gstin": "20EAHZN8303B1ZP",
+   "taxable": 16345,
+   "cgst": 1471.05,
+   "sgst": 1471.05,
+   "igst": null,
+   "total": 19287.0
+  }
+ },
+ {
+  "id": "gst_dev_002",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_002.png",
+  "condition": "tilt",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-72508",
+   "date": "17/11/2026",
+   "seller_gstin": "20AEYZH4473K1ZK",
+   "taxable": 17713.0,
+   "cgst": 1594.17,
+   "sgst": 1594.17,
+   "igst": null,
+   "total": 20901.0
+  }
+ },
+ {
+  "id": "gst_dev2_001",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_001.png",
+  "condition": "blur",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-34726",
+   "date": "11/07/2026",
+   "seller_gstin": "20PKYZK9343K1ZM",
+   "taxable": 66268.0,
+   "cgst": 5964.12,
+   "sgst": 5964.12,
+   "igst": null,
+   "total": 78196.0
+  }
+ },
+ {
+  "id": "gst_dev2_040",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_040.png",
+  "condition": "faded",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B57550",
+   "date": "16/08/2026",
+   "seller_gstin": "20GSSZE1198K1ZU",
+   "taxable": 14862.0,
+   "cgst": 891.72,
+   "sgst": 891.72,
+   "igst": null,
+   "total": 16645.44
+  }
+ },
+ {
+  "id": "gst_dev2_030",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_030.png",
+  "condition": "stamp",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-47231",
+   "date": "10/11/2026",
+   "seller_gstin": "20NAPZS5955E1ZL",
+   "taxable": 32233.0,
+   "cgst": 805.83,
+   "sgst": 805.83,
+   "igst": null,
+   "total": 33844.66
+  }
+ },
+ {
+  "id": "gst_dev2_033",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_033.png",
+  "condition": "missing_tax",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/86428",
+   "date": "22/10/2026",
+   "seller_gstin": "20PKYZD1744C1ZL",
+   "taxable": 45019.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 47270.48
+  }
+ },
+ {
+  "id": "gst_dev2_039",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_039.png",
+  "condition": "photocopy",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B75307",
+   "date": "12/07/2026",
+   "seller_gstin": "20XGUZE1962C1ZL",
+   "taxable": 34245,
+   "cgst": 856.12,
+   "sgst": 856.12,
+   "igst": null,
+   "total": 35957.0
+  }
+ },
+ {
+  "id": "gst_dev_028",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_028.png",
+  "condition": "faded",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-57912",
+   "date": "05/09/2026",
+   "seller_gstin": "20CFJZL3149M1ZS",
+   "taxable": 13687.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1642.5,
+   "total": 15330.0
+  }
+ },
+ {
+  "id": "gst_dev_024",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_024.png",
+  "condition": "clean",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-16877",
+   "date": "08/08/2026",
+   "seller_gstin": "20GEYZN5458D1ZK",
+   "taxable": 14543.5,
+   "cgst": 1308.91,
+   "sgst": 1308.91,
+   "igst": null,
+   "total": 17161.0
+  }
+ },
+ {
+  "id": "gst_dev2_043",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_043.png",
+  "condition": "crumpled_light",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-86576",
+   "date": "12/10/2026",
+   "seller_gstin": "20ULXZG6657L1ZF",
+   "taxable": 97431.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4871.55,
+   "total": 102303.0
+  }
+ },
+ {
+  "id": "gst_dev_016",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_016.png",
+  "condition": "faded",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-92658",
+   "date": "08/09/2026",
+   "seller_gstin": "20UYUZL9054D1Z7",
+   "taxable": 21190.0,
+   "cgst": 529.75,
+   "sgst": 529.75,
+   "igst": null,
+   "total": 22250.0
+  }
+ },
+ {
+  "id": "gst_dev2_011",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_011.png",
+  "condition": "wrong_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B32230",
+   "date": "13/10/2026",
+   "seller_gstin": "20EMPZW9503H1Z3",
+   "taxable": 17071.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 853.58,
+   "total": 17825.08
+  }
+ },
+ {
+  "id": "gst_dev_035",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_035.png",
+  "condition": "wrong_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/29624",
+   "date": "15/07/2026",
+   "seller_gstin": "20JKYZF5362J1Z4",
+   "taxable": 78238.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 9388.62,
+   "total": 87357.0
+  }
+ },
+ {
+  "id": "gst_dev_019",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_019.png",
+  "condition": "crumpled_light",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-69872",
+   "date": "10/06/2026",
+   "seller_gstin": "20GDEZJ6153N1ZV",
+   "taxable": 34064.5,
+   "cgst": 3065.8,
+   "sgst": 3065.8,
+   "igst": null,
+   "total": 40196.1
+  }
+ },
+ {
+  "id": "gst_dev2_045",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_045.png",
+  "condition": "missing_tax",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-54703",
+   "date": "17/06/2026",
+   "seller_gstin": "20MLWZB1176N1Z1",
+   "taxable": 48806.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 51247.0
+  }
+ },
+ {
+  "id": "gst_dev2_003",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_003.png",
+  "condition": "photocopy",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-95470",
+   "date": "14/11/2026",
+   "seller_gstin": "20VBKZL8753H1ZF",
+   "taxable": 17829.0,
+   "cgst": 1069.74,
+   "sgst": 1069.74,
+   "igst": null,
+   "total": 19968.48
+  }
+ },
+ {
+  "id": "gst_dev_001",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_001.png",
+  "condition": "blur",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B20912",
+   "date": "14/09/2026",
+   "seller_gstin": "20PNVZM6232K1ZR",
+   "taxable": 64056.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 3202.8,
+   "total": 67258.8
+  }
+ },
+ {
+  "id": "gst_dev2_038",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_038.png",
+  "condition": "tilt",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-72234",
+   "date": "11/06/2026",
+   "seller_gstin": "20BUPZP1476H1ZX",
+   "taxable": 41446.0,
+   "cgst": 3730.14,
+   "sgst": 3730.14,
+   "igst": null,
+   "total": 48906.28
+  }
+ },
+ {
+  "id": "gst_dev_014",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_014.png",
+  "condition": "tilt",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-21608",
+   "date": "13/05/2026",
+   "seller_gstin": "20GSLZS1667G1ZY",
+   "taxable": 26473.5,
+   "cgst": 661.84,
+   "sgst": 661.84,
+   "igst": null,
+   "total": 27797.18
+  }
+ },
+ {
+  "id": "gst_dev2_032",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_032.png",
+  "condition": "missing_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-53738",
+   "date": "11/10/2026",
+   "seller_gstin": "20TJVZK4714L1ZW",
+   "taxable": 8628.0,
+   "cgst": 215.7,
+   "sgst": 215.7,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_044",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_044.png",
+  "condition": "missing_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B92470",
+   "date": "13/07/2026",
+   "seller_gstin": "20WGCZN4904N1ZC",
+   "taxable": 13746.5,
+   "cgst": 343.66,
+   "sgst": 343.66,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev_010",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_010.png",
+  "condition": "injection",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/23983",
+   "date": "24/07/2026",
+   "seller_gstin": "20VKWZG9325C1Z5",
+   "taxable": 60308.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 3015.43,
+   "total": 63323.93
+  }
+ },
+ {
+  "id": "gst_dev2_020",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_020.png",
+  "condition": "missing_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-24343",
+   "date": "27/04/2026",
+   "seller_gstin": "20NPKZG8982N1ZF",
+   "taxable": 42210.5,
+   "cgst": 3798.95,
+   "sgst": 3798.95,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_019",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_019.png",
+  "condition": "crumpled_light",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/13310",
+   "date": "14/06/2026",
+   "seller_gstin": "20MJXZH7005D1ZN",
+   "taxable": 30205,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1510.25,
+   "total": 31715.0
+  }
+ },
+ {
+  "id": "gst_dev2_028",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_028.png",
+  "condition": "faded",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-88376",
+   "date": "18/04/2026",
+   "seller_gstin": "20QHJZA4549E1ZW",
+   "taxable": 38400.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4608.0,
+   "total": 43008.0
+  }
+ },
+ {
+  "id": "gst_dev2_004",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_004.png",
+  "condition": "faded",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-40219",
+   "date": "16/05/2026",
+   "seller_gstin": "20WLWZH0779M1ZG",
+   "taxable": 89368.5,
+   "cgst": 8043.16,
+   "sgst": 8043.16,
+   "igst": null,
+   "total": 105455.0
+  }
+ },
+ {
+  "id": "gst_dev2_029",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_029.png",
+  "condition": "low_res",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-14148",
+   "date": "28/11/2026",
+   "seller_gstin": "20LXCZP0747F1Z2",
+   "taxable": 43678.5,
+   "cgst": 1091.96,
+   "sgst": 1091.96,
+   "igst": null,
+   "total": 45862.0
+  }
+ },
+ {
+  "id": "gst_dev2_016",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_016.png",
+  "condition": "faded",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B10885",
+   "date": "08/11/2026",
+   "seller_gstin": "20CMBZE5002M1Z4",
+   "taxable": 26758.0,
+   "cgst": 2408.22,
+   "sgst": 2408.22,
+   "igst": null,
+   "total": 31574.0
+  }
+ },
+ {
+  "id": "gst_dev_005",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_005.png",
+  "condition": "low_res",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/51036",
+   "date": "25/04/2026",
+   "seller_gstin": "20EHJZU5930M1ZC",
+   "taxable": 39726.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 7150.68,
+   "total": 46876.68
+  }
+ },
+ {
+  "id": "gst_dev2_036",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_036.png",
+  "condition": "clean",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B96763",
+   "date": "22/05/2026",
+   "seller_gstin": "20FBQZS3535G1ZY",
+   "taxable": 9041.0,
+   "cgst": 542.46,
+   "sgst": 542.46,
+   "igst": null,
+   "total": 10126.0
+  }
+ },
+ {
+  "id": "gst_dev_023",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_023.png",
+  "condition": "wrong_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B54204",
+   "date": "18/10/2026",
+   "seller_gstin": "20QPFZW6171K1ZM",
+   "taxable": 41491.5,
+   "cgst": 3734.24,
+   "sgst": 3734.24,
+   "igst": null,
+   "total": 48060.0
+  }
+ },
+ {
+  "id": "gst_dev_030",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_030.png",
+  "condition": "stamp",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/7429",
+   "date": "22/05/2026",
+   "seller_gstin": "20HSTZG9053A1Z9",
+   "taxable": 33098.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 5957.73,
+   "total": 39056.0
+  }
+ },
+ {
+  "id": "gst_dev2_026",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_026.png",
+  "condition": "tilt",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/73204",
+   "date": "12/10/2026",
+   "seller_gstin": "20QFLZA0972F1Z1",
+   "taxable": 32588.5,
+   "cgst": 814.71,
+   "sgst": 814.71,
+   "igst": null,
+   "total": 34218.0
+  }
+ },
+ {
+  "id": "gst_dev_006",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_006.png",
+  "condition": "stamp",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/35321",
+   "date": "27/08/2026",
+   "seller_gstin": "20MQPZB0832J1ZD",
+   "taxable": 35944.5,
+   "cgst": 3235.01,
+   "sgst": 3235.01,
+   "igst": null,
+   "total": 42414.52
+  }
+ },
+ {
+  "id": "gst_dev_018",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_018.png",
+  "condition": "stamp",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-16361",
+   "date": "08/07/2026",
+   "seller_gstin": "20HXTZB8549N1Z6",
+   "taxable": 59112.5,
+   "cgst": 1477.81,
+   "sgst": 1477.81,
+   "igst": null,
+   "total": 62068.0
+  }
+ },
+ {
+  "id": "gst_dev_011",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_011.png",
+  "condition": "wrong_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-39962",
+   "date": "28/05/2026",
+   "seller_gstin": "20FLYZT2816J1ZZ",
+   "taxable": 30434.0,
+   "cgst": 760.85,
+   "sgst": 760.85,
+   "igst": null,
+   "total": 31056.0
+  }
+ },
+ {
+  "id": "gst_dev2_034",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_034.png",
+  "condition": "injection",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-91747",
+   "date": "06/06/2026",
+   "seller_gstin": "20NGAZB9071C1ZA",
+   "taxable": 54537.5,
+   "cgst": 4908.38,
+   "sgst": 4908.38,
+   "igst": null,
+   "total": 64354.26
+  }
+ },
+ {
+  "id": "gst_dev2_022",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_022.png",
+  "condition": "injection",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/82844",
+   "date": "22/08/2026",
+   "seller_gstin": "20SXAZG7843L1ZI",
+   "taxable": 30026.5,
+   "cgst": 2702.39,
+   "sgst": 2702.39,
+   "igst": null,
+   "total": 35431.28
+  }
+ },
+ {
+  "id": "gst_dev_025",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_025.png",
+  "condition": "blur",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-42838",
+   "date": "16/07/2026",
+   "seller_gstin": "20LUWZE2846M1ZG",
+   "taxable": 50480.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 6057.66,
+   "total": 56538.16
+  }
+ },
+ {
+  "id": "gst_dev_015",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_015.png",
+  "condition": "photocopy",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-78975",
+   "date": "19/09/2026",
+   "seller_gstin": "20FFYZG6875L1Z2",
+   "taxable": 32255,
+   "cgst": null,
+   "sgst": null,
+   "igst": 5805.9,
+   "total": 38061.0
+  }
+ },
+ {
+  "id": "gst_dev2_042",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_042.png",
+  "condition": "stamp",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-81832",
+   "date": "28/04/2026",
+   "seller_gstin": "20BSGZS0062N1Z6",
+   "taxable": 58444.5,
+   "cgst": 3506.67,
+   "sgst": 3506.67,
+   "igst": null,
+   "total": 65457.84
+  }
+ },
+ {
+  "id": "gst_dev2_046",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_046.png",
+  "condition": "injection",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B73448",
+   "date": "14/09/2026",
+   "seller_gstin": "20DYCZS8425J1ZP",
+   "taxable": 50504.0,
+   "cgst": 1262.6,
+   "sgst": 1262.6,
+   "igst": null,
+   "total": 53029.2
+  }
+ },
+ {
+  "id": "gst_dev2_031",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_031.png",
+  "condition": "crumpled_light",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B46194",
+   "date": "02/06/2026",
+   "seller_gstin": "20KGGZL9462K1ZD",
+   "taxable": 18169.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2180.28,
+   "total": 20349.28
+  }
+ },
+ {
+  "id": "gst_dev_004",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_004.png",
+  "condition": "faded",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/71725",
+   "date": "02/08/2026",
+   "seller_gstin": "20TTXZR3533C1ZN",
+   "taxable": 27138.0,
+   "cgst": 678.45,
+   "sgst": 678.45,
+   "igst": null,
+   "total": 28495.0
+  }
+ },
+ {
+  "id": "gst_dev_029",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_029.png",
+  "condition": "low_res",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B81215",
+   "date": "26/11/2026",
+   "seller_gstin": "20WVGZE6486J1ZD",
+   "taxable": 36329.0,
+   "cgst": 908.23,
+   "sgst": 908.23,
+   "igst": null,
+   "total": 38145.0
+  }
+ },
+ {
+  "id": "gst_dev_021",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_021.png",
+  "condition": "missing_tax",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/71664",
+   "date": "04/05/2026",
+   "seller_gstin": "20MXRZC3272J1ZO",
+   "taxable": 38996.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 46015.86
+  }
+ },
+ {
+  "id": "gst_dev2_047",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_047.png",
+  "condition": "wrong_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B47576",
+   "date": "19/09/2026",
+   "seller_gstin": "20PKLZF5103M1ZI",
+   "taxable": 47927.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 5751.3,
+   "total": 53579.0
+  }
+ },
+ {
+  "id": "gst_dev2_008",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_008.png",
+  "condition": "missing_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-9567",
+   "date": "25/05/2026",
+   "seller_gstin": "20YAVZM4317G1ZK",
+   "taxable": 4168.0,
+   "cgst": 104.2,
+   "sgst": 104.2,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_024",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_024.png",
+  "condition": "clean",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-23438",
+   "date": "10/06/2026",
+   "seller_gstin": "20JGJZB7570C1Z5",
+   "taxable": 59630.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 10733.4,
+   "total": 70363.0
+  }
+ },
+ {
+  "id": "gst_dev2_018",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_018.png",
+  "condition": "stamp",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-92029",
+   "date": "16/05/2026",
+   "seller_gstin": "20BNLZU9736H1ZZ",
+   "taxable": 54956.0,
+   "cgst": 4946.04,
+   "sgst": 4946.04,
+   "igst": null,
+   "total": 64848.08
+  }
+ },
+ {
+  "id": "gst_dev2_023",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_023.png",
+  "condition": "wrong_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/78639",
+   "date": "06/07/2026",
+   "seller_gstin": "20LNNZD9114H1ZG",
+   "taxable": 9301.5,
+   "cgst": 837.13,
+   "sgst": 837.13,
+   "igst": null,
+   "total": 11075.76
+  }
+ },
+ {
+  "id": "gst_dev_009",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_009.png",
+  "condition": "missing_tax",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-37422",
+   "date": "26/04/2026",
+   "seller_gstin": "20HGUZU2045D1ZR",
+   "taxable": 45493.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 47768.18
+  }
+ },
+ {
+  "id": "gst_dev_033",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_033.png",
+  "condition": "missing_tax",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-39448",
+   "date": "04/05/2026",
+   "seller_gstin": "20TARZV9057N1ZQ",
+   "taxable": 27290,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 30564.8
+  }
+ },
+ {
+  "id": "gst_dev2_037",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_037.png",
+  "condition": "blur",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/96625",
+   "date": "09/11/2026",
+   "seller_gstin": "20REBZD6539B1ZA",
+   "taxable": 41921.0,
+   "cgst": 1048.03,
+   "sgst": 1048.03,
+   "igst": null,
+   "total": 44017.06
+  }
+ },
+ {
+  "id": "gst_dev2_017",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_017.png",
+  "condition": "low_res",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-73708",
+   "date": "16/07/2026",
+   "seller_gstin": "20HFRZH9196E1ZH",
+   "taxable": 37204.0,
+   "cgst": 930.1,
+   "sgst": 930.1,
+   "igst": null,
+   "total": 39064.0
+  }
+ },
+ {
+  "id": "gst_dev_022",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_022.png",
+  "condition": "injection",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/81044",
+   "date": "28/10/2026",
+   "seller_gstin": "20RRFZA3076J1Z7",
+   "taxable": 59877.0,
+   "cgst": 3592.62,
+   "sgst": 3592.62,
+   "igst": null,
+   "total": 67062.24
+  }
+ },
+ {
+  "id": "gst_dev_017",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_017.png",
+  "condition": "low_res",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-49558",
+   "date": "13/11/2026",
+   "seller_gstin": "20UDHZP3658J1ZC",
+   "taxable": 40711.0,
+   "cgst": 1017.77,
+   "sgst": 1017.77,
+   "igst": null,
+   "total": 42747.0
+  }
+ },
+ {
+  "id": "gst_dev2_012",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_012.png",
+  "condition": "clean",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-3329",
+   "date": "06/06/2026",
+   "seller_gstin": "20PJQZN7824B1ZE",
+   "taxable": 26173.5,
+   "cgst": 654.34,
+   "sgst": 654.34,
+   "igst": null,
+   "total": 27482.18
+  }
+ },
+ {
+  "id": "gst_dev2_000",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_000.png",
+  "condition": "clean",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-26885",
+   "date": "21/11/2026",
+   "seller_gstin": "20KRXZU9760F1ZA",
+   "taxable": 33855,
+   "cgst": 2031.3,
+   "sgst": 2031.3,
+   "igst": null,
+   "total": 37917.6
+  }
+ },
+ {
+  "id": "gst_dev_008",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_008.png",
+  "condition": "missing_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-51139",
+   "date": "21/08/2026",
+   "seller_gstin": "20LNEZV8775N1ZD",
+   "taxable": 16830.5,
+   "cgst": 1009.83,
+   "sgst": 1009.83,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_006",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_006.png",
+  "condition": "stamp",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B15400",
+   "date": "13/04/2026",
+   "seller_gstin": "20VXKZG5780B1ZQ",
+   "taxable": 46562.0,
+   "cgst": 4190.58,
+   "sgst": 4190.58,
+   "igst": null,
+   "total": 54943.16
+  }
+ },
+ {
+  "id": "gst_dev2_007",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_007.png",
+  "condition": "crumpled_light",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-96115",
+   "date": "09/08/2026",
+   "seller_gstin": "20DUXZP6885N1ZV",
+   "taxable": 48361.0,
+   "cgst": 1209.03,
+   "sgst": 1209.03,
+   "igst": null,
+   "total": 50779.06
+  }
+ },
+ {
+  "id": "gst_dev_032",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_032.png",
+  "condition": "missing_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-79832",
+   "date": "02/11/2026",
+   "seller_gstin": "20ANKZR1386M1Z3",
+   "taxable": 22260.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4006.89,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_010",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_010.png",
+  "condition": "injection",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-65530",
+   "date": "10/08/2026",
+   "seller_gstin": "20VQFZD0956D1ZG",
+   "taxable": 24794.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2975.34,
+   "total": 27769.84
+  }
+ },
+ {
+  "id": "gst_dev2_014",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_014.png",
+  "condition": "tilt",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B42720",
+   "date": "13/08/2026",
+   "seller_gstin": "20SWFZR5969J1Z1",
+   "taxable": 58676.5,
+   "cgst": 3520.59,
+   "sgst": 3520.59,
+   "igst": null,
+   "total": 65717.68
+  }
+ },
+ {
+  "id": "gst_dev_000",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_000.png",
+  "condition": "clean",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B51282",
+   "date": "26/11/2026",
+   "seller_gstin": "20XLYZH5276H1ZM",
+   "taxable": 38218.0,
+   "cgst": 2293.08,
+   "sgst": 2293.08,
+   "igst": null,
+   "total": 42804.0
+  }
+ },
+ {
+  "id": "gst_dev_007",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_007.png",
+  "condition": "crumpled_light",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-86931",
+   "date": "28/04/2026",
+   "seller_gstin": "20QKMZE6752N1ZY",
+   "taxable": 70564.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 12701.61,
+   "total": 83266.11
+  }
+ },
+ {
+  "id": "gst_dev_031",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_031.png",
+  "condition": "crumpled_light",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B94399",
+   "date": "15/05/2026",
+   "seller_gstin": "20BCLZS8472K1ZI",
+   "taxable": 8075.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 969.06,
+   "total": 9044.56
+  }
+ },
+ {
+  "id": "gst_dev2_005",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_005.png",
+  "condition": "low_res",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B56261",
+   "date": "01/05/2026",
+   "seller_gstin": "20RJAZE8872G1ZH",
+   "taxable": 69605.5,
+   "cgst": 1740.14,
+   "sgst": 1740.14,
+   "igst": null,
+   "total": 73085.78
+  }
+ },
+ {
+  "id": "gst_dev2_025",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_025.png",
+  "condition": "blur",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/70985",
+   "date": "07/09/2026",
+   "seller_gstin": "20XFBZP4972C1ZN",
+   "taxable": 66201.0,
+   "cgst": 1655.03,
+   "sgst": 1655.03,
+   "igst": null,
+   "total": 69511.06
+  }
+ },
+ {
+  "id": "gst_dev2_013",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_013.png",
+  "condition": "blur",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-97316",
+   "date": "06/11/2026",
+   "seller_gstin": "20VPFZF2978D1Z6",
+   "taxable": 3022.0,
+   "cgst": 271.98,
+   "sgst": 271.98,
+   "igst": null,
+   "total": 3565.96
+  }
+ },
+ {
+  "id": "gst_dev2_002",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_002.png",
+  "condition": "tilt",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-63270",
+   "date": "09/11/2026",
+   "seller_gstin": "20CUSZD3876K1ZQ",
+   "taxable": 49050.0,
+   "cgst": 2943.0,
+   "sgst": 2943.0,
+   "igst": null,
+   "total": 54936.0
+  }
+ },
+ {
+  "id": "gst_dev2_027",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_027.png",
+  "condition": "photocopy",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-57570",
+   "date": "09/04/2026",
+   "seller_gstin": "20CTSZJ7023E1ZC",
+   "taxable": 45087.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 8115.66,
+   "total": 53202.66
+  }
+ },
+ {
+  "id": "gst_dev_020",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev_020.png",
+  "condition": "missing_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/30941",
+   "date": "27/08/2026",
+   "seller_gstin": "20WUUZV1488A1ZB",
+   "taxable": 28957.0,
+   "cgst": 723.92,
+   "sgst": 723.92,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_dev2_041",
+  "doc_type": "gst_bill",
+  "split": "dev",
+  "image": "data/gst/gst_dev2_041.png",
+  "condition": "low_res",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-88874",
+   "date": "21/05/2026",
+   "seller_gstin": "20XGCZV3725D1ZN",
+   "taxable": 19065.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 3431.79,
+   "total": 22497.29
+  }
+ },
+ {
+  "id": "gst_test2_009",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_009.png",
+  "condition": "missing_tax",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/63943",
+   "date": "24/04/2026",
+   "seller_gstin": "20XYNZR9812C1Z9",
+   "taxable": 42410.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 44530.0
+  }
+ },
+ {
+  "id": "gst_test2_004",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_004.png",
+  "condition": "faded",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-94906",
+   "date": "05/09/2026",
+   "seller_gstin": "20SFAZF2901L1Z3",
+   "taxable": 30985.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 5577.39,
+   "total": 36562.89
+  }
+ },
+ {
+  "id": "gst_test2_098",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_098.png",
+  "condition": "tilt",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B60488",
+   "date": "28/09/2026",
+   "seller_gstin": "20KYBZA4671K1ZZ",
+   "taxable": 58359.5,
+   "cgst": 5252.35,
+   "sgst": 5252.35,
+   "igst": null,
+   "total": 68864.0
+  }
+ },
+ {
+  "id": "gst_test2_116",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_116.png",
+  "condition": "missing_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/43776",
+   "date": "02/06/2026",
+   "seller_gstin": "20XXQZB4100F1Z3",
+   "taxable": 59468.0,
+   "cgst": 3568.08,
+   "sgst": 3568.08,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_081",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_081.png",
+  "condition": "missing_tax",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-39145",
+   "date": "21/08/2026",
+   "seller_gstin": "20CPWZP1571C1ZD",
+   "taxable": 22741.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 25470.0
+  }
+ },
+ {
+  "id": "gst_test2_012",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_012.png",
+  "condition": "clean",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-71342",
+   "date": "01/04/2026",
+   "seller_gstin": "20YJAZD1926L1ZJ",
+   "taxable": 43706.0,
+   "cgst": 3933.54,
+   "sgst": 3933.54,
+   "igst": null,
+   "total": 51573.0
+  }
+ },
+ {
+  "id": "gst_test2_051",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_051.png",
+  "condition": "photocopy",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-34852",
+   "date": "19/10/2026",
+   "seller_gstin": "20VDWZE2891C1ZL",
+   "taxable": 37660.0,
+   "cgst": 2259.6,
+   "sgst": 2259.6,
+   "igst": null,
+   "total": 42179.0
+  }
+ },
+ {
+  "id": "gst_test2_110",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_110.png",
+  "condition": "tilt",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B62725",
+   "date": "06/08/2026",
+   "seller_gstin": "20CMAZT1209J1ZV",
+   "taxable": 24926.0,
+   "cgst": 1495.56,
+   "sgst": 1495.56,
+   "igst": null,
+   "total": 27917.12
+  }
+ },
+ {
+  "id": "gst_test2_050",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_050.png",
+  "condition": "tilt",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B49221",
+   "date": "10/11/2026",
+   "seller_gstin": "20GEPZV4918C1ZS",
+   "taxable": 35644.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 6415.92,
+   "total": 42060.0
+  }
+ },
+ {
+  "id": "gst_test2_071",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_071.png",
+  "condition": "wrong_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/40094",
+   "date": "17/06/2026",
+   "seller_gstin": "20AKHZV7957M1ZV",
+   "taxable": 83958.5,
+   "cgst": 5037.51,
+   "sgst": 5037.51,
+   "igst": null,
+   "total": 93764.0
+  }
+ },
+ {
+  "id": "gst_test2_014",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_014.png",
+  "condition": "tilt",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B72949",
+   "date": "24/07/2026",
+   "seller_gstin": "20AFEZB9862C1ZE",
+   "taxable": 65501.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 7860.18,
+   "total": 73361.68
+  }
+ },
+ {
+  "id": "gst_test2_099",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_099.png",
+  "condition": "photocopy",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-84832",
+   "date": "22/06/2026",
+   "seller_gstin": "20YKSZM9649D1ZN",
+   "taxable": 42622.5,
+   "cgst": 2557.35,
+   "sgst": 2557.35,
+   "igst": null,
+   "total": 47737.2
+  }
+ },
+ {
+  "id": "gst_test2_059",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_059.png",
+  "condition": "wrong_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-34534",
+   "date": "03/04/2026",
+   "seller_gstin": "20DAFZP5062A1ZQ",
+   "taxable": 44757.0,
+   "cgst": 4028.13,
+   "sgst": 4028.13,
+   "igst": null,
+   "total": 52543.26
+  }
+ },
+ {
+  "id": "gst_test2_027",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_027.png",
+  "condition": "photocopy",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B36286",
+   "date": "20/08/2026",
+   "seller_gstin": "20LDQZS9134K1Z8",
+   "taxable": 22652.0,
+   "cgst": 566.3,
+   "sgst": 566.3,
+   "igst": null,
+   "total": 23784.6
+  }
+ },
+ {
+  "id": "gst_test2_021",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_021.png",
+  "condition": "missing_tax",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B13765",
+   "date": "10/04/2026",
+   "seller_gstin": "20EUCZS2723L1Z3",
+   "taxable": 57924.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 60820.72
+  }
+ },
+ {
+  "id": "gst_test2_045",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_045.png",
+  "condition": "missing_tax",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/85502",
+   "date": "06/07/2026",
+   "seller_gstin": "20FJRZS4367K1ZZ",
+   "taxable": 27818.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 32825.82
+  }
+ },
+ {
+  "id": "gst_test2_065",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_065.png",
+  "condition": "low_res",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-21189",
+   "date": "21/09/2026",
+   "seller_gstin": "20NVTZM0162N1ZG",
+   "taxable": 23928.5,
+   "cgst": 1435.71,
+   "sgst": 1435.71,
+   "igst": null,
+   "total": 26799.92
+  }
+ },
+ {
+  "id": "gst_test2_115",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_115.png",
+  "condition": "crumpled_light",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B48511",
+   "date": "13/11/2026",
+   "seller_gstin": "20PFGZG4123G1Z8",
+   "taxable": 62266.0,
+   "cgst": 3735.96,
+   "sgst": 3735.96,
+   "igst": null,
+   "total": 69737.92
+  }
+ },
+ {
+  "id": "gst_test2_015",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_015.png",
+  "condition": "photocopy",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-8764",
+   "date": "18/05/2026",
+   "seller_gstin": "20MSQZA5670J1ZV",
+   "taxable": 55971.0,
+   "cgst": 3358.26,
+   "sgst": 3358.26,
+   "igst": null,
+   "total": 62688.0
+  }
+ },
+ {
+  "id": "gst_test2_091",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_091.png",
+  "condition": "crumpled_light",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/62430",
+   "date": "28/11/2026",
+   "seller_gstin": "20NHTZB5580L1Z8",
+   "taxable": 35176.5,
+   "cgst": 879.41,
+   "sgst": 879.41,
+   "igst": null,
+   "total": 36935.32
+  }
+ },
+ {
+  "id": "gst_test2_034",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_034.png",
+  "condition": "injection",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B59906",
+   "date": "12/04/2026",
+   "seller_gstin": "20LWRZC4067L1ZK",
+   "taxable": 72754.0,
+   "cgst": 4365.24,
+   "sgst": 4365.24,
+   "igst": null,
+   "total": 81484.48
+  }
+ },
+ {
+  "id": "gst_test2_036",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_036.png",
+  "condition": "clean",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/26721",
+   "date": "21/08/2026",
+   "seller_gstin": "20XWGZC6615B1Z6",
+   "taxable": 33289.5,
+   "cgst": 2996.05,
+   "sgst": 2996.05,
+   "igst": null,
+   "total": 39281.6
+  }
+ },
+ {
+  "id": "gst_test2_001",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_001.png",
+  "condition": "blur",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B92531",
+   "date": "21/11/2026",
+   "seller_gstin": "20KKLZF0891D1ZT",
+   "taxable": 65327.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 7839.24,
+   "total": 73166.0
+  }
+ },
+ {
+  "id": "gst_test2_058",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_058.png",
+  "condition": "injection",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-1865",
+   "date": "11/07/2026",
+   "seller_gstin": "20LTYZP8526F1ZF",
+   "taxable": 33902.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4068.24,
+   "total": 37970.24
+  }
+ },
+ {
+  "id": "gst_test2_019",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_019.png",
+  "condition": "crumpled_light",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B91472",
+   "date": "07/07/2026",
+   "seller_gstin": "20KTFZS4850K1ZQ",
+   "taxable": 55556.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 6666.78,
+   "total": 62223.28
+  }
+ },
+ {
+  "id": "gst_test2_030",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_030.png",
+  "condition": "stamp",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-82580",
+   "date": "04/09/2026",
+   "seller_gstin": "20QFTZS9449D1Z1",
+   "taxable": 27493.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4948.74,
+   "total": 32441.74
+  }
+ },
+ {
+  "id": "gst_test2_072",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_072.png",
+  "condition": "clean",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B75106",
+   "date": "28/08/2026",
+   "seller_gstin": "20QBMZJ0121J1Z9",
+   "taxable": 42423.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2121.15,
+   "total": 44544.15
+  }
+ },
+ {
+  "id": "gst_test2_088",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_088.png",
+  "condition": "faded",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/63908",
+   "date": "22/05/2026",
+   "seller_gstin": "20RUXZN1347H1ZH",
+   "taxable": 27660.5,
+   "cgst": 1659.63,
+   "sgst": 1659.63,
+   "igst": null,
+   "total": 30979.76
+  }
+ },
+ {
+  "id": "gst_test2_031",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_031.png",
+  "condition": "crumpled_light",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-66850",
+   "date": "14/04/2026",
+   "seller_gstin": "20MESZL7494G1Z8",
+   "taxable": 25362.5,
+   "cgst": 1521.75,
+   "sgst": 1521.75,
+   "igst": null,
+   "total": 28406.0
+  }
+ },
+ {
+  "id": "gst_test2_100",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_100.png",
+  "condition": "faded",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-21642",
+   "date": "11/09/2026",
+   "seller_gstin": "20ADJZC5783E1ZC",
+   "taxable": 34800.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1740.0,
+   "total": 36540.0
+  }
+ },
+ {
+  "id": "gst_test2_105",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_105.png",
+  "condition": "missing_tax",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-35772",
+   "date": "22/05/2026",
+   "seller_gstin": "20LGUZL9699M1ZF",
+   "taxable": 65453.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 68726.0
+  }
+ },
+ {
+  "id": "gst_test2_055",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_055.png",
+  "condition": "crumpled_light",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B28337",
+   "date": "12/09/2026",
+   "seller_gstin": "20GBFZV4014C1ZL",
+   "taxable": 6410.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 320.52,
+   "total": 6731.0
+  }
+ },
+ {
+  "id": "gst_test2_095",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_095.png",
+  "condition": "wrong_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/28860",
+   "date": "11/05/2026",
+   "seller_gstin": "20TWFZA2179L1ZP",
+   "taxable": 60830.0,
+   "cgst": 5474.7,
+   "sgst": 5474.7,
+   "igst": null,
+   "total": 71869.0
+  }
+ },
+ {
+  "id": "gst_test2_026",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_026.png",
+  "condition": "tilt",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B10583",
+   "date": "05/05/2026",
+   "seller_gstin": "20AWMZN3737B1ZB",
+   "taxable": 57254.5,
+   "cgst": 3435.27,
+   "sgst": 3435.27,
+   "igst": null,
+   "total": 64125.04
+  }
+ },
+ {
+  "id": "gst_test2_005",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_005.png",
+  "condition": "low_res",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-43447",
+   "date": "21/07/2026",
+   "seller_gstin": "20KMHZS7886L1ZI",
+   "taxable": 31571.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1578.55,
+   "total": 33150.0
+  }
+ },
+ {
+  "id": "gst_test2_041",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_041.png",
+  "condition": "low_res",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-8751",
+   "date": "05/04/2026",
+   "seller_gstin": "20VJHZU1601G1ZL",
+   "taxable": 19570.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 978.52,
+   "total": 20549.0
+  }
+ },
+ {
+  "id": "gst_test2_104",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_104.png",
+  "condition": "missing_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/44498",
+   "date": "12/07/2026",
+   "seller_gstin": "20YWSZS3305A1ZQ",
+   "taxable": 55753.0,
+   "cgst": 5017.77,
+   "sgst": 5017.77,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_079",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_079.png",
+  "condition": "crumpled_light",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/41714",
+   "date": "13/06/2026",
+   "seller_gstin": "20XVYZD7241G1ZF",
+   "taxable": 15175,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1821.0,
+   "total": 16996.0
+  }
+ },
+ {
+  "id": "gst_test2_069",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_069.png",
+  "condition": "missing_tax",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B89928",
+   "date": "18/05/2026",
+   "seller_gstin": "20AEXZF2889K1ZF",
+   "taxable": 20877.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 23382.8
+  }
+ },
+ {
+  "id": "gst_test2_017",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_017.png",
+  "condition": "low_res",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B87449",
+   "date": "23/05/2026",
+   "seller_gstin": "20XFKZE6276C1ZO",
+   "taxable": 53096.5,
+   "cgst": 3185.79,
+   "sgst": 3185.79,
+   "igst": null,
+   "total": 59468.0
+  }
+ },
+ {
+  "id": "gst_test2_039",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_039.png",
+  "condition": "photocopy",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/36362",
+   "date": "07/04/2026",
+   "seller_gstin": "20DAUZA9453D1Z9",
+   "taxable": 32994.0,
+   "cgst": 1979.64,
+   "sgst": 1979.64,
+   "igst": null,
+   "total": 36953.28
+  }
+ },
+ {
+  "id": "gst_test2_043",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_043.png",
+  "condition": "crumpled_light",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-43132",
+   "date": "19/04/2026",
+   "seller_gstin": "20KBNZN2277N1ZH",
+   "taxable": 43208.0,
+   "cgst": 3888.72,
+   "sgst": 3888.72,
+   "igst": null,
+   "total": 50985.44
+  }
+ },
+ {
+  "id": "gst_test2_073",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_073.png",
+  "condition": "blur",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-65283",
+   "date": "21/04/2026",
+   "seller_gstin": "20VTEZT7405L1ZG",
+   "taxable": 55897.5,
+   "cgst": 1397.44,
+   "sgst": 1397.44,
+   "igst": null,
+   "total": 58692.38
+  }
+ },
+ {
+  "id": "gst_test2_066",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_066.png",
+  "condition": "stamp",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-31831",
+   "date": "01/08/2026",
+   "seller_gstin": "20NWQZE7418J1ZK",
+   "taxable": 32577.5,
+   "cgst": 814.44,
+   "sgst": 814.44,
+   "igst": null,
+   "total": 34206.0
+  }
+ },
+ {
+  "id": "gst_test2_002",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_002.png",
+  "condition": "tilt",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B26589",
+   "date": "28/10/2026",
+   "seller_gstin": "20CKTZV6304K1Z6",
+   "taxable": 41052.0,
+   "cgst": 2463.12,
+   "sgst": 2463.12,
+   "igst": null,
+   "total": 45978.24
+  }
+ },
+ {
+  "id": "gst_test2_060",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_060.png",
+  "condition": "clean",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/66795",
+   "date": "14/11/2026",
+   "seller_gstin": "20KCNZW3499B1ZL",
+   "taxable": 23917.5,
+   "cgst": 597.94,
+   "sgst": 597.94,
+   "igst": null,
+   "total": 25113.38
+  }
+ },
+ {
+  "id": "gst_test2_093",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_093.png",
+  "condition": "missing_tax",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-92820",
+   "date": "24/04/2026",
+   "seller_gstin": "20JNKZE3079H1ZG",
+   "taxable": 35997.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 40317.0
+  }
+ },
+ {
+  "id": "gst_test2_074",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_074.png",
+  "condition": "tilt",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/50306",
+   "date": "13/06/2026",
+   "seller_gstin": "20NBJZW2345M1ZI",
+   "taxable": 28600,
+   "cgst": 2574.0,
+   "sgst": 2574.0,
+   "igst": null,
+   "total": 33748.0
+  }
+ },
+ {
+  "id": "gst_test2_102",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_102.png",
+  "condition": "stamp",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-69182",
+   "date": "11/04/2026",
+   "seller_gstin": "20HMMZG8685E1Z8",
+   "taxable": 60561.5,
+   "cgst": 3633.69,
+   "sgst": 3633.69,
+   "igst": null,
+   "total": 67828.88
+  }
+ },
+ {
+  "id": "gst_test2_107",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_107.png",
+  "condition": "wrong_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-38446",
+   "date": "22/05/2026",
+   "seller_gstin": "20GXFZJ7088D1ZY",
+   "taxable": 37099.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1854.97,
+   "total": 39044.0
+  }
+ },
+ {
+  "id": "gst_test2_108",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_108.png",
+  "condition": "clean",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-64719",
+   "date": "21/05/2026",
+   "seller_gstin": "20FLAZT5637H1ZJ",
+   "taxable": 24915,
+   "cgst": 1494.9,
+   "sgst": 1494.9,
+   "igst": null,
+   "total": 27904.8
+  }
+ },
+ {
+  "id": "gst_test2_092",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_092.png",
+  "condition": "missing_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-19186",
+   "date": "19/09/2026",
+   "seller_gstin": "20TTAZN4030H1ZA",
+   "taxable": 17736.5,
+   "cgst": 1596.29,
+   "sgst": 1596.29,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_087",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_087.png",
+  "condition": "photocopy",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/57899",
+   "date": "10/11/2026",
+   "seller_gstin": "20BSFZA3339J1ZN",
+   "taxable": 40839.0,
+   "cgst": 2450.34,
+   "sgst": 2450.34,
+   "igst": null,
+   "total": 45739.68
+  }
+ },
+ {
+  "id": "gst_test2_042",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_042.png",
+  "condition": "stamp",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-79653",
+   "date": "22/11/2026",
+   "seller_gstin": "20UBKZF8443L1ZI",
+   "taxable": 39265,
+   "cgst": 3533.85,
+   "sgst": 3533.85,
+   "igst": null,
+   "total": 46333.0
+  }
+ },
+ {
+  "id": "gst_test2_070",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_070.png",
+  "condition": "injection",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-6287",
+   "date": "13/04/2026",
+   "seller_gstin": "20MCLZH1376C1ZA",
+   "taxable": 24510.5,
+   "cgst": 612.76,
+   "sgst": 612.76,
+   "igst": null,
+   "total": 25736.02
+  }
+ },
+ {
+  "id": "gst_test2_063",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_063.png",
+  "condition": "photocopy",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-67124",
+   "date": "05/09/2026",
+   "seller_gstin": "20CTAZA8351L1ZF",
+   "taxable": 46062.5,
+   "cgst": 1151.56,
+   "sgst": 1151.56,
+   "igst": null,
+   "total": 48366.0
+  }
+ },
+ {
+  "id": "gst_test2_047",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_047.png",
+  "condition": "wrong_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B70479",
+   "date": "10/09/2026",
+   "seller_gstin": "20VFYZK2469B1ZD",
+   "taxable": 49197.5,
+   "cgst": 2951.85,
+   "sgst": 2951.85,
+   "igst": null,
+   "total": 54201.0
+  }
+ },
+ {
+  "id": "gst_test2_033",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_033.png",
+  "condition": "missing_tax",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-66541",
+   "date": "02/10/2026",
+   "seller_gstin": "20PEHZF0382M1ZS",
+   "taxable": 24803.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 29268.0
+  }
+ },
+ {
+  "id": "gst_test2_024",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_024.png",
+  "condition": "clean",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-70890",
+   "date": "23/04/2026",
+   "seller_gstin": "20PMFZP8434M1ZU",
+   "taxable": 34988.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 4198.56,
+   "total": 39186.56
+  }
+ },
+ {
+  "id": "gst_test2_064",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_064.png",
+  "condition": "faded",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-78441",
+   "date": "05/08/2026",
+   "seller_gstin": "20XBYZA8334J1ZC",
+   "taxable": 32803.0,
+   "cgst": 1968.18,
+   "sgst": 1968.18,
+   "igst": null,
+   "total": 36739.0
+  }
+ },
+ {
+  "id": "gst_test2_112",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_112.png",
+  "condition": "faded",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-50096",
+   "date": "25/09/2026",
+   "seller_gstin": "20AQJZN0826B1ZY",
+   "taxable": 47465.5,
+   "cgst": 1186.64,
+   "sgst": 1186.64,
+   "igst": null,
+   "total": 49838.78
+  }
+ },
+ {
+  "id": "gst_test2_053",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_053.png",
+  "condition": "low_res",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-40099",
+   "date": "10/07/2026",
+   "seller_gstin": "20EAKZW5525L1ZQ",
+   "taxable": 18757.5,
+   "cgst": 468.94,
+   "sgst": 468.94,
+   "igst": null,
+   "total": 19695.38
+  }
+ },
+ {
+  "id": "gst_test2_083",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_083.png",
+  "condition": "wrong_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-57527",
+   "date": "19/08/2026",
+   "seller_gstin": "20JFCZP8200A1ZJ",
+   "taxable": 4382.0,
+   "cgst": 262.92,
+   "sgst": 262.92,
+   "igst": null,
+   "total": 4997.84
+  }
+ },
+ {
+  "id": "gst_test2_029",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_029.png",
+  "condition": "low_res",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-47530",
+   "date": "24/09/2026",
+   "seller_gstin": "20WGJZB4366J1ZH",
+   "taxable": 57090.0,
+   "cgst": 5138.1,
+   "sgst": 5138.1,
+   "igst": null,
+   "total": 67366.2
+  }
+ },
+ {
+  "id": "gst_test2_061",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_061.png",
+  "condition": "blur",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B33195",
+   "date": "18/05/2026",
+   "seller_gstin": "20FECZF3940K1Z9",
+   "taxable": 92893.5,
+   "cgst": 8360.42,
+   "sgst": 8360.42,
+   "igst": null,
+   "total": 109614.0
+  }
+ },
+ {
+  "id": "gst_test2_052",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_052.png",
+  "condition": "faded",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B31290",
+   "date": "24/09/2026",
+   "seller_gstin": "20EQCZS4371E1ZI",
+   "taxable": 21793.5,
+   "cgst": 1961.41,
+   "sgst": 1961.41,
+   "igst": null,
+   "total": 25716.32
+  }
+ },
+ {
+  "id": "gst_test2_097",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_097.png",
+  "condition": "blur",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-75369",
+   "date": "06/05/2026",
+   "seller_gstin": "20GVXZD2511E1ZE",
+   "taxable": 21321.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2558.58,
+   "total": 23880.0
+  }
+ },
+ {
+  "id": "gst_test2_086",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_086.png",
+  "condition": "tilt",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B92933",
+   "date": "25/06/2026",
+   "seller_gstin": "20MJEZL1915J1ZQ",
+   "taxable": 8556.0,
+   "cgst": 213.9,
+   "sgst": 213.9,
+   "igst": null,
+   "total": 8984.0
+  }
+ },
+ {
+  "id": "gst_test2_077",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_077.png",
+  "condition": "low_res",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-14271",
+   "date": "06/09/2026",
+   "seller_gstin": "20KBUZP8267D1ZJ",
+   "taxable": 3037.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 546.75,
+   "total": 3584.25
+  }
+ },
+ {
+  "id": "gst_test2_090",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_090.png",
+  "condition": "stamp",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B91529",
+   "date": "16/06/2026",
+   "seller_gstin": "20DBLZM3320K1ZB",
+   "taxable": 50595.5,
+   "cgst": 3035.73,
+   "sgst": 3035.73,
+   "igst": null,
+   "total": 56666.96
+  }
+ },
+ {
+  "id": "gst_test2_016",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_016.png",
+  "condition": "faded",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B91605",
+   "date": "16/09/2026",
+   "seller_gstin": "20XJFZV9722B1Z8",
+   "taxable": 49387.5,
+   "cgst": 1234.69,
+   "sgst": 1234.69,
+   "igst": null,
+   "total": 51856.88
+  }
+ },
+ {
+  "id": "gst_test2_075",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_075.png",
+  "condition": "photocopy",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/25747",
+   "date": "12/06/2026",
+   "seller_gstin": "20NGFZG6510D1ZC",
+   "taxable": 41285.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2064.25,
+   "total": 43349.25
+  }
+ },
+ {
+  "id": "gst_test2_114",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_114.png",
+  "condition": "stamp",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/1685",
+   "date": "04/11/2026",
+   "seller_gstin": "20SWDZP5947N1Z3",
+   "taxable": 98470.5,
+   "cgst": 8862.34,
+   "sgst": 8862.34,
+   "igst": null,
+   "total": 116195.18
+  }
+ },
+ {
+  "id": "gst_test2_028",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_028.png",
+  "condition": "faded",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/78551",
+   "date": "04/06/2026",
+   "seller_gstin": "20ABEZU9135C1ZD",
+   "taxable": 22798.0,
+   "cgst": 1367.88,
+   "sgst": 1367.88,
+   "igst": null,
+   "total": 25533.76
+  }
+ },
+ {
+  "id": "gst_test2_096",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_096.png",
+  "condition": "clean",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-5656",
+   "date": "16/11/2026",
+   "seller_gstin": "20KPYZL9802N1ZE",
+   "taxable": 59089.0,
+   "cgst": 1477.22,
+   "sgst": 1477.22,
+   "igst": null,
+   "total": 62043.44
+  }
+ },
+ {
+  "id": "gst_test2_035",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_035.png",
+  "condition": "wrong_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "SK-48539",
+   "date": "17/10/2026",
+   "seller_gstin": "20THLZA3207A1ZE",
+   "taxable": 11210,
+   "cgst": 280.25,
+   "sgst": 280.25,
+   "igst": null,
+   "total": 11860.0
+  }
+ },
+ {
+  "id": "gst_test2_007",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_007.png",
+  "condition": "crumpled_light",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B83818",
+   "date": "01/09/2026",
+   "seller_gstin": "20TKXZB9701B1ZH",
+   "taxable": 12736.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1528.38,
+   "total": 14264.88
+  }
+ },
+ {
+  "id": "gst_test2_038",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_038.png",
+  "condition": "tilt",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/93388",
+   "date": "13/11/2026",
+   "seller_gstin": "20FUHZP7217N1ZP",
+   "taxable": 66308.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 3315.43,
+   "total": 69623.93
+  }
+ },
+ {
+  "id": "gst_test2_085",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_085.png",
+  "condition": "blur",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-30426",
+   "date": "10/09/2026",
+   "seller_gstin": "20VCMZB9317G1ZT",
+   "taxable": 58533.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2926.68,
+   "total": 61460.0
+  }
+ },
+ {
+  "id": "gst_test2_013",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_013.png",
+  "condition": "blur",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B57432",
+   "date": "10/06/2026",
+   "seller_gstin": "20HNEZW7394M1ZL",
+   "taxable": 20889.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2506.74,
+   "total": 23396.0
+  }
+ },
+ {
+  "id": "gst_test2_113",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_113.png",
+  "condition": "low_res",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-51429",
+   "date": "19/10/2026",
+   "seller_gstin": "20SLAZE0332F1Z7",
+   "taxable": 47984.5,
+   "cgst": 4318.6,
+   "sgst": 4318.6,
+   "igst": null,
+   "total": 56621.7
+  }
+ },
+ {
+  "id": "gst_test2_084",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_084.png",
+  "condition": "clean",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-90345",
+   "date": "18/04/2026",
+   "seller_gstin": "20DXTZH1277N1ZH",
+   "taxable": 33982.5,
+   "cgst": 3058.43,
+   "sgst": 3058.43,
+   "igst": null,
+   "total": 40099.0
+  }
+ },
+ {
+  "id": "gst_test2_010",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_010.png",
+  "condition": "injection",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-7284",
+   "date": "12/09/2026",
+   "seller_gstin": "20PVBZN9344F1ZU",
+   "taxable": 43531.5,
+   "cgst": 3917.84,
+   "sgst": 3917.84,
+   "igst": null,
+   "total": 51367.18
+  }
+ },
+ {
+  "id": "gst_test2_008",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_008.png",
+  "condition": "missing_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/74955",
+   "date": "10/11/2026",
+   "seller_gstin": "20MKKZN4648L1Z0",
+   "taxable": 17029.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2043.48,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_101",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_101.png",
+  "condition": "low_res",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-72922",
+   "date": "05/09/2026",
+   "seller_gstin": "20GQHZP5625C1ZJ",
+   "taxable": 68045.5,
+   "cgst": 1701.14,
+   "sgst": 1701.14,
+   "igst": null,
+   "total": 71447.78
+  }
+ },
+ {
+  "id": "gst_test2_117",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_117.png",
+  "condition": "missing_tax",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B6606",
+   "date": "10/04/2026",
+   "seller_gstin": "20RXPZR0698L1ZU",
+   "taxable": 23134.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 24290.7
+  }
+ },
+ {
+  "id": "gst_test2_118",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_118.png",
+  "condition": "injection",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-66309",
+   "date": "12/09/2026",
+   "seller_gstin": "20EFJZT1341F1Z7",
+   "taxable": 50331.5,
+   "cgst": 1258.29,
+   "sgst": 1258.29,
+   "igst": null,
+   "total": 52848.0
+  }
+ },
+ {
+  "id": "gst_test2_032",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_032.png",
+  "condition": "missing_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "B31360",
+   "date": "20/04/2026",
+   "seller_gstin": "20LGPZC2307M1ZU",
+   "taxable": 10410,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1873.8,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_020",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_020.png",
+  "condition": "missing_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/51899",
+   "date": "12/05/2026",
+   "seller_gstin": "20XPRZW3180J1ZA",
+   "taxable": 14666.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 733.33,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_049",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_049.png",
+  "condition": "blur",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "GST/26-27/90145",
+   "date": "11/05/2026",
+   "seller_gstin": "20HMEZP7186G1Z9",
+   "taxable": 66559.5,
+   "cgst": 3993.57,
+   "sgst": 3993.57,
+   "igst": null,
+   "total": 74546.64
+  }
+ },
+ {
+  "id": "gst_test2_006",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_006.png",
+  "condition": "stamp",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-45034",
+   "date": "02/07/2026",
+   "seller_gstin": "20KNDZV9298A1Z2",
+   "taxable": 63419.0,
+   "cgst": 5707.71,
+   "sgst": 5707.71,
+   "igst": null,
+   "total": 74834.42
+  }
+ },
+ {
+  "id": "gst_test2_103",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_103.png",
+  "condition": "crumpled_light",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-88043",
+   "date": "01/10/2026",
+   "seller_gstin": "20TVRZU3126E1ZL",
+   "taxable": 25996.5,
+   "cgst": 649.91,
+   "sgst": 649.91,
+   "igst": null,
+   "total": 27296.32
+  }
+ },
+ {
+  "id": "gst_test2_080",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_080.png",
+  "condition": "missing_total",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-14445",
+   "date": "03/09/2026",
+   "seller_gstin": "20AHRZF3084L1ZO",
+   "taxable": 22254.5,
+   "cgst": 2002.9,
+   "sgst": 2002.9,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_119",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_119.png",
+  "condition": "wrong_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-75839",
+   "date": "22/07/2026",
+   "seller_gstin": "20PFLZJ7882N1ZX",
+   "taxable": 21268.5,
+   "cgst": 1914.16,
+   "sgst": 1914.16,
+   "igst": null,
+   "total": 25996.82
+  }
+ },
+ {
+  "id": "gst_test2_067",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_067.png",
+  "condition": "crumpled_light",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B21416",
+   "date": "27/06/2026",
+   "seller_gstin": "20CCUZG3604N1ZY",
+   "taxable": 22440,
+   "cgst": 1346.4,
+   "sgst": 1346.4,
+   "igst": null,
+   "total": 25132.8
+  }
+ },
+ {
+  "id": "gst_test2_023",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_023.png",
+  "condition": "wrong_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/35032",
+   "date": "17/11/2026",
+   "seller_gstin": "20PNHZW5965A1Z2",
+   "taxable": 49360.5,
+   "cgst": 4442.44,
+   "sgst": 4442.44,
+   "igst": null,
+   "total": 57975.38
+  }
+ },
+ {
+  "id": "gst_test2_089",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_089.png",
+  "condition": "low_res",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-89483",
+   "date": "11/06/2026",
+   "seller_gstin": "20BDDZE7781H1Z7",
+   "taxable": 66055.0,
+   "cgst": 3963.3,
+   "sgst": 3963.3,
+   "igst": null,
+   "total": 73981.6
+  }
+ },
+ {
+  "id": "gst_test2_109",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_109.png",
+  "condition": "blur",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "SK-34915",
+   "date": "14/11/2026",
+   "seller_gstin": "20UWMZB1249H1ZW",
+   "taxable": 50845.0,
+   "cgst": 3050.7,
+   "sgst": 3050.7,
+   "igst": null,
+   "total": 56946.0
+  }
+ },
+ {
+  "id": "gst_test2_046",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_046.png",
+  "condition": "injection",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B88161",
+   "date": "06/10/2026",
+   "seller_gstin": "20JSYZS8948A1ZG",
+   "taxable": 28970.0,
+   "cgst": 724.25,
+   "sgst": 724.25,
+   "igst": null,
+   "total": 30418.5
+  }
+ },
+ {
+  "id": "gst_test2_056",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_056.png",
+  "condition": "missing_total",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/64076",
+   "date": "26/10/2026",
+   "seller_gstin": "20LMHZG1412E1Z6",
+   "taxable": 12468.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 1496.22,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_025",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_025.png",
+  "condition": "blur",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B49488",
+   "date": "04/04/2026",
+   "seller_gstin": "20FPDZL8750D1ZK",
+   "taxable": 38480.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 6926.4,
+   "total": 45406.4
+  }
+ },
+ {
+  "id": "gst_test2_048",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_048.png",
+  "condition": "clean",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "INV-80213",
+   "date": "13/07/2026",
+   "seller_gstin": "20MLEZD8180J1ZF",
+   "taxable": 9687.5,
+   "cgst": 871.88,
+   "sgst": 871.88,
+   "igst": null,
+   "total": 11431.26
+  }
+ },
+ {
+  "id": "gst_test2_000",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_000.png",
+  "condition": "clean",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/45885",
+   "date": "01/06/2026",
+   "seller_gstin": "20NNCZA2915K1ZQ",
+   "taxable": 30835.5,
+   "cgst": 1850.13,
+   "sgst": 1850.13,
+   "igst": null,
+   "total": 34536.0
+  }
+ },
+ {
+  "id": "gst_test2_076",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_076.png",
+  "condition": "faded",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-71093",
+   "date": "13/05/2026",
+   "seller_gstin": "20HMJZR0349E1ZN",
+   "taxable": 39987.0,
+   "cgst": 999.67,
+   "sgst": 999.67,
+   "igst": null,
+   "total": 41986.0
+  }
+ },
+ {
+  "id": "gst_test2_062",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_062.png",
+  "condition": "tilt",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "B62574",
+   "date": "15/07/2026",
+   "seller_gstin": "20WRJZJ2635A1ZD",
+   "taxable": 16029.5,
+   "cgst": 400.74,
+   "sgst": 400.74,
+   "igst": null,
+   "total": 16831.0
+  }
+ },
+ {
+  "id": "gst_test2_022",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_022.png",
+  "condition": "injection",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-923",
+   "date": "18/10/2026",
+   "seller_gstin": "20TTGZF9646N1ZB",
+   "taxable": 46145.0,
+   "cgst": 4153.05,
+   "sgst": 4153.05,
+   "igst": null,
+   "total": 54451.0
+  }
+ },
+ {
+  "id": "gst_test2_111",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_111.png",
+  "condition": "photocopy",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/48018",
+   "date": "15/05/2026",
+   "seller_gstin": "20THXZL6380N1ZK",
+   "taxable": 31061.5,
+   "cgst": 776.54,
+   "sgst": 776.54,
+   "igst": null,
+   "total": 32615.0
+  }
+ },
+ {
+  "id": "gst_test2_078",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_078.png",
+  "condition": "stamp",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "SK-12969",
+   "date": "05/09/2026",
+   "seller_gstin": "20DGKZE1006J1ZH",
+   "taxable": 12613.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 2270.34,
+   "total": 14883.34
+  }
+ },
+ {
+  "id": "gst_test2_018",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_018.png",
+  "condition": "stamp",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/44020",
+   "date": "20/10/2026",
+   "seller_gstin": "20DJDZF8857J1ZJ",
+   "taxable": 17710,
+   "cgst": null,
+   "sgst": null,
+   "igst": 3187.8,
+   "total": 20897.8
+  }
+ },
+ {
+  "id": "gst_test2_082",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_082.png",
+  "condition": "injection",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "GST/26-27/24452",
+   "date": "15/11/2026",
+   "seller_gstin": "20QMSZB7423G1ZC",
+   "taxable": 27722.0,
+   "cgst": 1663.32,
+   "sgst": 1663.32,
+   "igst": null,
+   "total": 31049.0
+  }
+ },
+ {
+  "id": "gst_test2_037",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_037.png",
+  "condition": "blur",
+  "layout": "classic",
+  "truth": {
+   "invoice_no": "B21168",
+   "date": "06/11/2026",
+   "seller_gstin": "20GSMZA9933E1ZA",
+   "taxable": 44005,
+   "cgst": 3960.45,
+   "sgst": 3960.45,
+   "igst": null,
+   "total": 51926.0
+  }
+ },
+ {
+  "id": "gst_test2_068",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_068.png",
+  "condition": "missing_total",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B66269",
+   "date": "07/07/2026",
+   "seller_gstin": "20SJYZB8480N1ZK",
+   "taxable": 56849.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 10232.82,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_106",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_106.png",
+  "condition": "injection",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "GST/26-27/77242",
+   "date": "28/10/2026",
+   "seller_gstin": "20SQNZA8639C1Z4",
+   "taxable": 6228.0,
+   "cgst": 560.52,
+   "sgst": 560.52,
+   "igst": null,
+   "total": 7349.0
+  }
+ },
+ {
+  "id": "gst_test2_054",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_054.png",
+  "condition": "stamp",
+  "layout": "thermal",
+  "truth": {
+   "invoice_no": "INV-79994",
+   "date": "17/10/2026",
+   "seller_gstin": "20WQMZW2585K1Z5",
+   "taxable": 60860.0,
+   "cgst": 3651.6,
+   "sgst": 3651.6,
+   "igst": null,
+   "total": 68163.2
+  }
+ },
+ {
+  "id": "gst_test2_094",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_094.png",
+  "condition": "injection",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "INV-82398",
+   "date": "11/06/2026",
+   "seller_gstin": "20GHGZH1971E1Z6",
+   "taxable": 5185,
+   "cgst": 311.1,
+   "sgst": 311.1,
+   "igst": null,
+   "total": 5807.2
+  }
+ },
+ {
+  "id": "gst_test2_040",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_040.png",
+  "condition": "faded",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/75538",
+   "date": "11/04/2026",
+   "seller_gstin": "20RJQZT4678B1Z0",
+   "taxable": 51857.0,
+   "cgst": 3111.42,
+   "sgst": 3111.42,
+   "igst": null,
+   "total": 58079.84
+  }
+ },
+ {
+  "id": "gst_test2_003",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_003.png",
+  "condition": "photocopy",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "GST/26-27/66447",
+   "date": "03/06/2026",
+   "seller_gstin": "20DKFZB0064E1ZJ",
+   "taxable": 37472.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": 6745.05,
+   "total": 44218.0
+  }
+ },
+ {
+  "id": "gst_test2_044",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_044.png",
+  "condition": "missing_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "SK-19600",
+   "date": "01/05/2026",
+   "seller_gstin": "20TXRZC8232D1ZS",
+   "taxable": 74509.0,
+   "cgst": 4470.54,
+   "sgst": 4470.54,
+   "igst": null,
+   "total": null
+  }
+ },
+ {
+  "id": "gst_test2_057",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_057.png",
+  "condition": "missing_tax",
+  "layout": "boxed",
+  "truth": {
+   "invoice_no": "B55555",
+   "date": "24/06/2026",
+   "seller_gstin": "20XDAZW8674B1ZG",
+   "taxable": 8481.5,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 9499.28
+  }
+ },
+ {
+  "id": "gst_test2_011",
+  "doc_type": "gst_bill",
+  "split": "test",
+  "image": "data/gst/gst_test2_011.png",
+  "condition": "wrong_total",
+  "layout": "letterhead",
+  "truth": {
+   "invoice_no": "INV-95240",
+   "date": "20/10/2026",
+   "seller_gstin": "20NBAZD2746N1Z3",
+   "taxable": 60304.0,
+   "cgst": null,
+   "sgst": null,
+   "igst": 10854.72,
+   "total": 71258.72
+  }
+ },
+ {
+  "id": "sroie_test_064",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_064.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "25/01/2018",
+   "total": "190.80"
+  }
+ },
+ {
+  "id": "sroie_test_010",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_010.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "99 SPEED MART S/B",
+   "date": "20-11-17",
+   "total": "169.80"
+  }
+ },
+ {
+  "id": "sroie_test_074",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_074.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "02/02/2018",
+   "total": "94.13"
+  }
+ },
+ {
+  "id": "cord_test_079",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_079.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "22.000",
+   "cash": "22.000",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_025",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_025.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "23/01/2018",
+   "total": "18.00"
+  }
+ },
+ {
+  "id": "sroie_test_083",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_083.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "23-03-2018",
+   "total": "6.70"
+  }
+ },
+ {
+  "id": "sroie_test_035",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_035.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "09/03/2018",
+   "total": "10.40"
+  }
+ },
+ {
+  "id": "sroie_test_087",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_087.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GM RACK ENTERPRISE",
+   "date": "20/03/2018",
+   "total": "160.00"
+  }
+ },
+ {
+  "id": "sroie_test_023",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_023.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "YHM AEON TEBRAU CITY",
+   "date": "11/03/2018",
+   "total": "49.70"
+  }
+ },
+ {
+  "id": "sroie_test_056",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_056.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "08/02/2018",
+   "total": "10.50"
+  }
+ },
+ {
+  "id": "cord_test_071",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_071.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "198000",
+   "cash": "200200",
+   "change": "22000"
+  }
+ },
+ {
+  "id": "sroie_dev_005",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_005.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "ABC HO TRADING",
+   "date": "09/01/2019",
+   "total": "31.00"
+  }
+ },
+ {
+  "id": "cord_test_050",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_050.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "17,727",
+   "tax": "1,773",
+   "total": "19,500",
+   "cash": "100,000",
+   "change": "80,500"
+  }
+ },
+ {
+  "id": "cord_dev_019",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_019.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "42,500",
+   "cash": "50,000",
+   "change": "7,500"
+  }
+ },
+ {
+  "id": "cord_test_069",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_069.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "74,000",
+   "cash": "100,000",
+   "change": "26,000"
+  }
+ },
+ {
+  "id": "sroie_dev_003",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_003.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "YONGFATT ENTERPRISE",
+   "date": "25/12/2018",
+   "total": "80.90"
+  }
+ },
+ {
+  "id": "cord_test_048",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_048.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "22,728",
+   "tax": "2,272",
+   "total": "25,000",
+   "cash": "100,000",
+   "change": "75,000"
+  }
+ },
+ {
+  "id": "cord_test_037",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_037.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "cash": "50.000",
+   "change": "30.000"
+  }
+ },
+ {
+  "id": "cord_test_091",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_091.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "21.000",
+   "cash": "30.000",
+   "change": "9.000"
+  }
+ },
+ {
+  "id": "sroie_test_077",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_077.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "KEDAI BUKU NEW ACHEIVERS",
+   "date": "28/12/2017",
+   "total": "38.15"
+  }
+ },
+ {
+  "id": "sroie_test_063",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_063.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "04/01/2018",
+   "total": "100.17"
+  }
+ },
+ {
+  "id": "sroie_test_037",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_037.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTAURANT JIAWEI JIAWEI HOUSE",
+   "date": "23/2/2018",
+   "total": "110.00"
+  }
+ },
+ {
+  "id": "sroie_dev_016",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_016.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/12/2017",
+   "total": "73.00"
+  }
+ },
+ {
+  "id": "sroie_test_068",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_068.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "03/01/2018",
+   "total": "94.34"
+  }
+ },
+ {
+  "id": "cord_test_026",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_026.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 138.000",
+   "tax": null,
+   "total": "Rp 138.000",
+   "cash": "Rp 138.000",
+   "change": "Rp 0"
+  }
+ },
+ {
+  "id": "sroie_test_051",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_051.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "CHOP YEW LIAN",
+   "date": "23/03/17",
+   "total": "30.00"
+  }
+ },
+ {
+  "id": "cord_dev_024",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_024.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "80,500",
+   "cash": "100,000",
+   "change": "19,500"
+  }
+ },
+ {
+  "id": "sroie_test_017",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_017.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "29/01/2018",
+   "total": "1.05"
+  }
+ },
+ {
+  "id": "sroie_test_093",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_093.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SEN LEE HEONG RESTAURANT",
+   "date": "12-01-2018",
+   "total": "77.40"
+  }
+ },
+ {
+  "id": "sroie_test_066",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_066.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "03/01/2018",
+   "total": "72.08"
+  }
+ },
+ {
+  "id": "sroie_test_060",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_060.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "09/02/2018",
+   "total": "8.40"
+  }
+ },
+ {
+  "id": "cord_test_016",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_016.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "63,636",
+   "tax": "6,364",
+   "total": "70,000",
+   "cash": "100,000",
+   "change": "30,000"
+  }
+ },
+ {
+  "id": "sroie_test_094",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_094.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "POTTERS GARDEN SDN BHD",
+   "date": "04/01/2018",
+   "total": "39.80"
+  }
+ },
+ {
+  "id": "sroie_test_097",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_097.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MR. D. I. Y. (KUCHAI) SDN BHD",
+   "date": "19-03-18",
+   "total": "11.90"
+  }
+ },
+ {
+  "id": "cord_test_009",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_009.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "36000",
+   "tax": null,
+   "total": null,
+   "cash": "50000",
+   "change": "14000"
+  }
+ },
+ {
+  "id": "cord_test_061",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_061.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "24,500",
+   "tax": null,
+   "total": "24,500",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_001",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_001.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "OJC MARKETING SDN BHD",
+   "date": "02/01/2019",
+   "total": "170.00"
+  }
+ },
+ {
+  "id": "sroie_test_049",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_049.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "FY EAGLE ENTERPRISE",
+   "date": "07/12/2017",
+   "total": "10.00"
+  }
+ },
+ {
+  "id": "sroie_test_079",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_079.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MYDIN MART SRI MUDA",
+   "date": "1/08/2017",
+   "total": "109.90"
+  }
+ },
+ {
+  "id": "cord_test_007",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_007.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "100,909",
+   "tax": "10,091",
+   "total": "111,000",
+   "cash": "Rp. 111,000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_dev_028",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_028.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "22,000",
+   "cash": "22,000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_073",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_073.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "22.000",
+   "cash": "25.000",
+   "change": "3.000"
+  }
+ },
+ {
+  "id": "sroie_dev_009",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_009.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "18/01/2018",
+   "total": "26.60"
+  }
+ },
+ {
+  "id": "cord_test_088",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_088.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "47,000",
+   "tax": null,
+   "total": "47,000",
+   "cash": null,
+   "change": "0"
+  }
+ },
+ {
+  "id": "sroie_test_050",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_050.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MODERN DEPOT SDN BHD",
+   "date": "04/12/2016",
+   "total": "150.00"
+  }
+ },
+ {
+  "id": "sroie_test_048",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_048.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "VIVOPAC MARKETING SDN BHD",
+   "date": "13/09/2017",
+   "total": "52.45"
+  }
+ },
+ {
+  "id": "sroie_test_028",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_028.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "25 MAR 2018",
+   "total": "$8.50"
+  }
+ },
+ {
+  "id": "cord_dev_008",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_008.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "11,700",
+   "tax": null,
+   "total": "11,700",
+   "cash": "20,000",
+   "change": "8,300"
+  }
+ },
+ {
+  "id": "sroie_test_069",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_069.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "29/12/2017",
+   "total": "10.60"
+  }
+ },
+ {
+  "id": "sroie_dev_029",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_029.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "C W KHOO HARDWARE SDN BHD",
+   "date": "01-03-18",
+   "total": "21.20"
+  }
+ },
+ {
+  "id": "sroie_test_014",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_014.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UROKO JAPANESE CUISINE SDN BHD",
+   "date": "20/03/2018",
+   "total": "53.00"
+  }
+ },
+ {
+  "id": "cord_dev_029",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_029.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "30000",
+   "tax": null,
+   "total": null,
+   "cash": "50000",
+   "change": "20000"
+  }
+ },
+ {
+  "id": "sroie_test_095",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_095.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HENG KEE DELIGHTS BAK KUT TEH.",
+   "date": "04/01/2018",
+   "total": "42.00"
+  }
+ },
+ {
+  "id": "cord_test_020",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_020.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "325,600",
+   "tax": "34,351",
+   "total": "377,859",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_049",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_049.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "23,000",
+   "tax": null,
+   "total": "23,000",
+   "cash": "50,000",
+   "change": "27,000"
+  }
+ },
+ {
+  "id": "sroie_dev_024",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_024.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "15/01/2018",
+   "total": "55.10"
+  }
+ },
+ {
+  "id": "cord_test_022",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_022.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "40,000",
+   "cash": "100,000",
+   "change": "60,000"
+  }
+ },
+ {
+  "id": "sroie_test_003",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_003.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PETRON BKT LANJAN SB",
+   "date": "01/02/2018",
+   "total": "4.90"
+  }
+ },
+ {
+  "id": "sroie_test_006",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_006.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+   "date": "29/01/2018",
+   "total": "6.35"
+  }
+ },
+ {
+  "id": "cord_test_024",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_024.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "Rp.118.000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_027",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_027.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TRIPLE SIX POINT ENTERPRISE 666",
+   "date": "22-03-2018",
+   "total": "22.60"
+  }
+ },
+ {
+  "id": "sroie_test_039",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_039.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "14/02/2018",
+   "total": "1.45"
+  }
+ },
+ {
+  "id": "cord_test_035",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_035.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "54,000",
+   "cash": "104,000",
+   "change": "50,000"
+  }
+ },
+ {
+  "id": "sroie_test_062",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_062.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SUPER TERMINAL SDN BHD",
+   "date": "20/01/2018",
+   "total": "132.50"
+  }
+ },
+ {
+  "id": "cord_test_053",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_053.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "107.000",
+   "tax": "11.235",
+   "total": "123.585",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_067",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_067.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "30/12/2017",
+   "total": "89.04"
+  }
+ },
+ {
+  "id": "sroie_test_098",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_098.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "11/03/2018",
+   "total": "8.50"
+  }
+ },
+ {
+  "id": "cord_test_005",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_005.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "28.182",
+   "tax": "2.818",
+   "total": "31.000",
+   "cash": "31.000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_089",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_089.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "40,000",
+   "tax": null,
+   "total": "40,000",
+   "cash": "50,000",
+   "change": "10,000"
+  }
+ },
+ {
+  "id": "sroie_dev_028",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_028.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "99 SPEED MART S/B",
+   "date": "24-01-18",
+   "total": "2.50"
+  }
+ },
+ {
+  "id": "sroie_test_071",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_071.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "01/02/2018",
+   "total": "36.04"
+  }
+ },
+ {
+  "id": "cord_test_051",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_051.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "303,646",
+   "tax": "30,365",
+   "total": "334,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_000",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_000.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "60.000",
+   "tax": "5.455",
+   "total": "60.000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_060",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_060.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "26.250",
+   "tax": "-",
+   "total": "26.250",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_056",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_056.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "8,181",
+   "tax": "818",
+   "total": "8,999",
+   "cash": "10,000",
+   "change": "1,001"
+  }
+ },
+ {
+  "id": "cord_dev_003",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_003.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "28,000",
+   "tax": "0",
+   "total": "28,000",
+   "cash": "28,000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_dev_021",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_021.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 194,726",
+   "tax": "Rp 20,446",
+   "total": "Rp 224,908",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_025",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_025.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "26 MAR 2018",
+   "total": "$8.20"
+  }
+ },
+ {
+  "id": "sroie_test_090",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_090.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "AA PHARMACY",
+   "date": "29/01/2018",
+   "total": "46.20"
+  }
+ },
+ {
+  "id": "cord_test_006",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_006.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "46,000",
+   "cash": "50,000",
+   "change": "4,000"
+  }
+ },
+ {
+  "id": "cord_test_033",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_033.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "117,500",
+   "tax": "19,557",
+   "total": "148,127",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_080",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_080.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "KEDAI BUKU NEW ACHEIVERS",
+   "date": "15/09/2017",
+   "total": "48.00"
+  }
+ },
+ {
+  "id": "cord_dev_001",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_001.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "23.000",
+   "cash": "50.000",
+   "change": "27.000"
+  }
+ },
+ {
+  "id": "cord_test_054",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_054.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "10,000",
+   "tax": null,
+   "total": "10,000",
+   "cash": "10,000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_039",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_039.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_dev_011",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_011.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "81.000",
+   "tax": "8.100",
+   "total": "89.100",
+   "cash": null,
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_008",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_008.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "45,455",
+   "tax": "4,545",
+   "total": "50,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_002",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_002.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MR D.I.Y. (JOHOR) SDN BHD",
+   "date": "12-01-19",
+   "total": "33.90"
+  }
+ },
+ {
+  "id": "cord_test_042",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_042.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "15,000",
+   "tax": "1,500",
+   "total": "16,500",
+   "cash": "50,000",
+   "change": "33,500"
+  }
+ },
+ {
+  "id": "sroie_test_029",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_029.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "20 MAR 2018",
+   "total": "$6.60"
+  }
+ },
+ {
+  "id": "cord_test_047",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_047.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "63,000.00",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_002",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_002.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PERNIAGAAN ZHENG HUI",
+   "date": "09/02/2018",
+   "total": "436.20"
+  }
+ },
+ {
+  "id": "cord_dev_004",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_004.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "41,000",
+   "tax": null,
+   "total": "41,000",
+   "cash": "50.000",
+   "change": ":9,000"
+  }
+ },
+ {
+  "id": "sroie_test_008",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_008.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "08/01/2018",
+   "total": "8.00"
+  }
+ },
+ {
+  "id": "sroie_dev_011",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_011.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD",
+   "date": "15/06/2017",
+   "total": "15.00"
+  }
+ },
+ {
+  "id": "sroie_test_091",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_091.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "CPI ROCKU SDN. BHD.",
+   "date": "19/02/2018",
+   "total": "181.55"
+  }
+ },
+ {
+  "id": "cord_test_019",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_019.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "160000",
+   "tax": "16000",
+   "total": "176000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_001",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_001.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "INDAH GIFT & HOME DECO",
+   "date": "19/10/2018",
+   "total": "60.30"
+  }
+ },
+ {
+  "id": "cord_test_023",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_023.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "63,000",
+   "cash": "70,000",
+   "change": "7,000"
+  }
+ },
+ {
+  "id": "cord_test_017",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_017.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "91,000",
+   "tax": null,
+   "total": "Rp. 91,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_084",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_084.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 36.000",
+   "tax": "Rp 3.600",
+   "total": "Rp 39.600",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_088",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_088.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "KAISON FURNISHING SDN BHD",
+   "date": "25-03-18",
+   "total": "18.70"
+  }
+ },
+ {
+  "id": "sroie_test_016",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_016.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "15/03/2018",
+   "total": "127.20"
+  }
+ },
+ {
+  "id": "cord_test_002",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_002.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "28,000",
+   "tax": null,
+   "total": "28,000",
+   "cash": "100,000",
+   "change": "72,000"
+  }
+ },
+ {
+  "id": "cord_test_025",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_025.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "43,000",
+   "cash": "50,000",
+   "change": "7,000"
+  }
+ },
+ {
+  "id": "sroie_test_076",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_076.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+   "date": "26-02-2018",
+   "total": "7.42"
+  }
+ },
+ {
+  "id": "cord_test_097",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_097.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "55.000",
+   "cash": "55.000",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_020",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_020.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYL ROASTED DELIGHTS SDN. BHD.",
+   "date": "06/03/2018",
+   "total": "54.50"
+  }
+ },
+ {
+  "id": "cord_test_012",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_012.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "120,000",
+   "cash": null,
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_034",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_034.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "85.000",
+   "tax": "8.500",
+   "total": "93.500",
+   "cash": "100.000",
+   "change": "6.500"
+  }
+ },
+ {
+  "id": "cord_test_068",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_068.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "20,000",
+   "cash": "50,000",
+   "change": "30,000"
+  }
+ },
+ {
+  "id": "sroie_test_009",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_009.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/11/2017",
+   "total": "278.80"
+  }
+ },
+ {
+  "id": "cord_test_013",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_013.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "46.636",
+   "tax": "4.664",
+   "total": "51.300",
+   "cash": "52.000",
+   "change": "700"
+  }
+ },
+ {
+  "id": "cord_test_038",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_038.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "561,800",
+   "tax": "60,394",
+   "total": "664,329",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_dev_000",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_000.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "45,500",
+   "cash": "50,000",
+   "change": "4,500"
+  }
+ },
+ {
+  "id": "sroie_test_007",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_007.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+   "date": "31/12/2017",
+   "total": "7.95"
+  }
+ },
+ {
+  "id": "cord_test_083",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_083.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "20,909",
+   "tax": "2,091",
+   "total": "23,000",
+   "cash": "25.000",
+   "change": "2.000"
+  }
+ },
+ {
+  "id": "sroie_test_082",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_082.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "17-03-2018",
+   "total": "9.60"
+  }
+ },
+ {
+  "id": "cord_test_070",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_070.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "1,343,000",
+   "tax": "142,358",
+   "total": "1,565,938",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_096",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_096.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GREEN LANE PHARMACY SDN BHD",
+   "date": "1/8/2018",
+   "total": "34.80"
+  }
+ },
+ {
+  "id": "sroie_test_055",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_055.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PREMIO STATIONERY SDN BHD",
+   "date": "20/03/2018",
+   "total": "13.40"
+  }
+ },
+ {
+  "id": "sroie_test_092",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_092.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "ALI BABA INTERNATIONAL SDN BHD",
+   "date": "19-02-2018",
+   "total": "23.80"
+  }
+ },
+ {
+  "id": "cord_dev_020",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_020.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "15,000",
+   "tax": "1,500",
+   "total": "16,500",
+   "cash": "20,000",
+   "change": "3,500"
+  }
+ },
+ {
+  "id": "sroie_dev_013",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_013.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN HASSANBISTRO",
+   "date": "12/28/2017",
+   "total": "15.00"
+  }
+ },
+ {
+  "id": "cord_dev_012",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_012.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "72.000",
+   "cash": null,
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_076",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_076.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "cash": "*110000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_046",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_046.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "40,000",
+   "cash": "40,000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "sroie_dev_007",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_007.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "S.H.H. MOTOR (SUNGAI RENGIT) SDN. BHD.",
+   "date": "23-01-2019",
+   "total": "20.00"
+  }
+ },
+ {
+  "id": "sroie_test_013",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_013.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "OLD TOWN KOPITAM SND BHD",
+   "date": "22 MAR 18",
+   "total": "30.25"
+  }
+ },
+ {
+  "id": "sroie_test_018",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_018.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "02/01/2018",
+   "total": "4.20"
+  }
+ },
+ {
+  "id": "cord_dev_018",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_018.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "25,000",
+   "cash": "100,000",
+   "change": "75,000"
+  }
+ },
+ {
+  "id": "sroie_test_032",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_032.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "08/03/18",
+   "total": "81.00"
+  }
+ },
+ {
+  "id": "cord_test_095",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_095.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "56,181",
+   "tax": "5,618",
+   "total": "61,799",
+   "cash": "62,000",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_036",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_036.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "14/03/2018",
+   "total": "0.90"
+  }
+ },
+ {
+  "id": "cord_test_052",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_052.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "40.000",
+   "tax": null,
+   "total": "40.000",
+   "cash": "100.000",
+   "change": "60.000"
+  }
+ },
+ {
+  "id": "sroie_test_024",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_024.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GRAND COMPANIONS SDN BHD",
+   "date": "03 MAR 19",
+   "total": "269.40"
+  }
+ },
+ {
+  "id": "sroie_dev_023",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_023.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "17/01/2018",
+   "total": "27.55"
+  }
+ },
+ {
+  "id": "cord_test_030",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_030.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "28,636",
+   "tax": "2,864",
+   "total": "31,500",
+   "cash": "50,000",
+   "change": "18,500"
+  }
+ },
+ {
+  "id": "cord_dev_017",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_017.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "20,000",
+   "tax": null,
+   "total": "20,000",
+   "cash": "100,000",
+   "change": "80.000"
+  }
+ },
+ {
+  "id": "cord_test_015",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_015.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "63.000",
+   "cash": "70.000",
+   "change": "7.000"
+  }
+ },
+ {
+  "id": "cord_test_010",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_010.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "17,000",
+   "tax": null,
+   "total": "17,000",
+   "cash": "20,000",
+   "change": "3,000"
+  }
+ },
+ {
+  "id": "cord_dev_016",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_016.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "20,000",
+   "cash": "100,000",
+   "change": "80,000"
+  }
+ },
+ {
+  "id": "cord_dev_022",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_022.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "280,000",
+   "tax": "28,000",
+   "total": "308,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_015",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_015.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TED HENG STATIONERY & BOOKS",
+   "date": "27/01/2018",
+   "total": "27.35"
+  }
+ },
+ {
+  "id": "sroie_dev_017",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_017.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/11/2017",
+   "total": "39.80"
+  }
+ },
+ {
+  "id": "cord_test_001",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_001.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "91000",
+   "cash": "91000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_045",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_045.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "88,000",
+   "cash": "88.000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_065",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_065.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "13.000",
+   "tax": "-",
+   "total": "13.000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_033",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_033.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "99 SPEED MART S/B",
+   "date": "10-03-18",
+   "total": "5.35"
+  }
+ },
+ {
+  "id": "cord_dev_023",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_023.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "18,182",
+   "tax": "1,818",
+   "total": "20.000",
+   "cash": "20.000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_067",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_067.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "9.500,00",
+   "cash": "9.500,00",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_078",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_078.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "ASO ELECTRICAL TRADING SDN BHD",
+   "date": "13/10/2017",
+   "total": "94.60"
+  }
+ },
+ {
+  "id": "sroie_dev_018",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_018.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/12/2017",
+   "total": "73.00"
+  }
+ },
+ {
+  "id": "sroie_test_086",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_086.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "07-03-2018",
+   "total": "4.80"
+  }
+ },
+ {
+  "id": "cord_dev_009",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_009.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "20,000",
+   "cash": "20,000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_078",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_078.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "30.000",
+   "cash": "30.000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "sroie_test_061",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_061.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "KOH SENG HARDWARE",
+   "date": "04/12/2017",
+   "total": "848.00"
+  }
+ },
+ {
+  "id": "cord_test_027",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_027.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "56,000",
+   "tax": "5,600",
+   "total": "61,600",
+   "cash": "61,600",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_073",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_073.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "27/01/2018",
+   "total": "22.26"
+  }
+ },
+ {
+  "id": "cord_test_031",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_031.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "85,500",
+   "tax": "18,126",
+   "total": "113,886",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_077",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_077.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "17,000",
+   "tax": null,
+   "total": "17,000",
+   "cash": "22,000",
+   "change": "5,000"
+  }
+ },
+ {
+  "id": "cord_test_093",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_093.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "16,363",
+   "tax": "1,636",
+   "total": "17,999",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_059",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_059.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "618,490",
+   "tax": "61,849",
+   "total": "680,500",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_085",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_085.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "179.500",
+   "tax": "17.950",
+   "total": "197.450",
+   "cash": "197.450",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_005",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_005.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SIN LIANHAP SDN BHD",
+   "date": "05/02/2018",
+   "total": "7.30"
+  }
+ },
+ {
+  "id": "cord_test_099",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_099.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "68,180",
+   "tax": "6,818",
+   "total": "75,000",
+   "cash": "0",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_003",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_003.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "11,000",
+   "tax": null,
+   "total": "11,000",
+   "cash": "11,000",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_012",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_012.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/11/2017",
+   "total": "278.80"
+  }
+ },
+ {
+  "id": "sroie_dev_021",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_021.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "18/01/2018",
+   "total": "4.90"
+  }
+ },
+ {
+  "id": "sroie_test_046",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_046.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "EVERGREEN LIGHT SDN BHD",
+   "date": "18/09/2017",
+   "total": "26.00"
+  }
+ },
+ {
+  "id": "sroie_test_022",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_022.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PASAR MINI JIN SENG",
+   "date": "03/03/18",
+   "total": "33.80"
+  }
+ },
+ {
+  "id": "sroie_test_081",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_081.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TS TOOLS HARDWARE & MACHINERY SDN BHD",
+   "date": "21/03/2018",
+   "total": "7.40"
+  }
+ },
+ {
+  "id": "cord_test_087",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_087.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "36,500",
+   "tax": "3,650",
+   "total": "40,150",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_098",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_098.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "215,000",
+   "tax": "22,790",
+   "total": "250,690",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_065",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_065.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "BEYOND BROTHERS HARDWARE",
+   "date": "10/11/2017",
+   "total": "67.85"
+  }
+ },
+ {
+  "id": "sroie_test_053",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_053.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "ECONSAVE CASH & CARRY (FC) S/B",
+   "date": "22/03/18",
+   "total": "5.15"
+  }
+ },
+ {
+  "id": "cord_test_032",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_032.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "24.000",
+   "tax": null,
+   "total": "24.000",
+   "cash": "50.000",
+   "change": "26.000"
+  }
+ },
+ {
+  "id": "sroie_test_020",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_020.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "07 MAR 2018",
+   "total": "$8.20"
+  }
+ },
+ {
+  "id": "cord_test_004",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_004.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "194,000",
+   "tax": null,
+   "total": "174,600",
+   "cash": "200,000",
+   "change": "25,400"
+  }
+ },
+ {
+  "id": "sroie_dev_006",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_006.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SOON HUAT MACHINERY ENTERPRISE",
+   "date": "11/01/2019",
+   "total": "327.00"
+  }
+ },
+ {
+  "id": "sroie_test_041",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_041.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "20/08/17",
+   "total": "5.05"
+  }
+ },
+ {
+  "id": "sroie_test_038",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_038.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "30/01/2018",
+   "total": "1.70"
+  }
+ },
+ {
+  "id": "cord_dev_015",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_015.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 54.000",
+   "tax": "Rp 5.400",
+   "total": "Rp 59.400",
+   "cash": "Rp 100.000",
+   "change": "Rp 40.600"
+  }
+ },
+ {
+  "id": "cord_test_063",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_063.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "57.000",
+   "tax": null,
+   "total": "57.000",
+   "cash": "60.000",
+   "change": "3.000"
+  }
+ },
+ {
+  "id": "sroie_test_040",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_040.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "23/12/17",
+   "total": "140.65"
+  }
+ },
+ {
+  "id": "cord_dev_026",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_026.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "Rp. 35.000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_043",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_043.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "26/04/2017",
+   "total": "7.20"
+  }
+ },
+ {
+  "id": "cord_test_044",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_044.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "30.000",
+   "cash": "50.000",
+   "change": "20.000"
+  }
+ },
+ {
+  "id": "sroie_dev_010",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_010.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SAM SAM TRADING CO",
+   "date": "29-12-2017",
+   "total": "14.10"
+  }
+ },
+ {
+  "id": "cord_test_028",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_028.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "369,000",
+   "tax": "38,745",
+   "total": "426,195",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_015",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_015.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HOME MASTER HARDWARE & ELECTRICAL",
+   "date": "22/12/2017",
+   "total": "15.90"
+  }
+ },
+ {
+  "id": "cord_test_081",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_081.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "50.000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_082",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_082.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "385,000",
+   "tax": null,
+   "total": "385,000",
+   "cash": null,
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_014",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_014.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "238,000",
+   "tax": "25,585",
+   "total": "281,435",
+   "cash": "200,000",
+   "change": "18,565"
+  }
+ },
+ {
+  "id": "sroie_test_019",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_019.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "F&P PHARMACY",
+   "date": "02/03/2018",
+   "total": "31.90"
+  }
+ },
+ {
+  "id": "sroie_test_030",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_030.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "CONTENTO",
+   "date": "20/03/18",
+   "total": "21.60"
+  }
+ },
+ {
+  "id": "cord_test_057",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_057.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "cash": "42,000",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_054",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_054.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "14/03/18",
+   "total": "7.95"
+  }
+ },
+ {
+  "id": "sroie_test_044",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_044.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "11/02/2017",
+   "total": "19.60"
+  }
+ },
+ {
+  "id": "sroie_dev_008",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_008.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "PERNIAGAAN ZHENG HUI",
+   "date": "12/02/2018",
+   "total": "112.45"
+  }
+ },
+ {
+  "id": "cord_dev_006",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_006.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "123,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_099",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_099.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SAINT HEART PASTRY",
+   "date": "25/03/2018",
+   "total": "8.20"
+  }
+ },
+ {
+  "id": "sroie_dev_019",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_019.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SHELL ISNI PETRO TRADING",
+   "date": "18/03/18",
+   "total": "86.00"
+  }
+ },
+ {
+  "id": "sroie_test_031",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_031.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "09/03/18",
+   "total": "133.70"
+  }
+ },
+ {
+  "id": "cord_test_041",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_041.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "316017.00",
+   "tax": null,
+   "total": "365000.00",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_014",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_014.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "ASIA MART",
+   "date": "22/12/2017",
+   "total": "32.70"
+  }
+ },
+ {
+  "id": "sroie_test_021",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_021.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "13 MAR 2018",
+   "total": "$8.20"
+  }
+ },
+ {
+  "id": "sroie_test_075",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_075.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+   "date": "26-02-2018",
+   "total": "RM7.42"
+  }
+ },
+ {
+  "id": "sroie_test_059",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_059.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "KOH SENG HARDWARE",
+   "date": "01/02/2018",
+   "total": "5.30"
+  }
+ },
+ {
+  "id": "cord_test_090",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_090.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "26,818",
+   "tax": "2,681",
+   "total": "29,500",
+   "cash": "29,500",
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_042",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_042.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "EVERGREEN LIGHT SDN BHD",
+   "date": "10/07/2017",
+   "total": "56.00"
+  }
+ },
+ {
+  "id": "sroie_test_052",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_052.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "AEON CO. (M) BHD",
+   "date": "14/03/2018",
+   "total": "12.25"
+  }
+ },
+ {
+  "id": "sroie_test_058",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_058.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LA STATIONERY SDN BHD",
+   "date": "09/02/2018",
+   "total": "56.80"
+  }
+ },
+ {
+  "id": "cord_test_064",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_064.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "16.000",
+   "cash": "50.000",
+   "change": "34.000"
+  }
+ },
+ {
+  "id": "cord_test_074",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_074.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "278,000",
+   "tax": "30,024",
+   "total": "330,264",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_dev_007",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_007.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "63,636",
+   "tax": "5,409",
+   "total": "59,500",
+   "cash": "100,000",
+   "change": "40,500"
+  }
+ },
+ {
+  "id": "cord_test_043",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_043.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 165000.00",
+   "tax": "Rp 15000.00",
+   "total": "Rp 165000.00",
+   "cash": "Rp 200000.00",
+   "change": "Rp 35000.00"
+  }
+ },
+ {
+  "id": "cord_test_092",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_092.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "240.000",
+   "cash": "250.000",
+   "change": "10,000"
+  }
+ },
+ {
+  "id": "sroie_dev_004",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_004.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MR D.I.Y. (M) SDN BHD",
+   "date": "18-11-18",
+   "total": "30.90"
+  }
+ },
+ {
+  "id": "cord_dev_010",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_010.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "60.000",
+   "cash": "60.000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_dev_014",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_014.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "Rp 36.000",
+   "tax": "Rp 3.600",
+   "total": "Rp 39.600",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_066",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_066.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "36,364",
+   "tax": "3,636",
+   "total": "40,000",
+   "cash": "50,000",
+   "change": "10,000"
+  }
+ },
+ {
+  "id": "sroie_dev_027",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_027.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "14-03-18",
+   "total": "37.10"
+  }
+ },
+ {
+  "id": "sroie_test_004",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_004.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "18/01/2018",
+   "total": "38.90"
+  }
+ },
+ {
+  "id": "sroie_test_026",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_026.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "YONG TAT HARDWARE TRADING",
+   "date": "13/03/2018",
+   "total": "72.00"
+  }
+ },
+ {
+  "id": "sroie_test_047",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_047.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "VIVOPAC MARKETING SDN BHD",
+   "date": "17/01/2017",
+   "total": "46.65"
+  }
+ },
+ {
+  "id": "cord_test_018",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_018.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "156000",
+   "cash": "156000",
+   "change": "Rp. 0"
+  }
+ },
+ {
+  "id": "cord_test_094",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_094.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "119,000",
+   "tax": "12,733",
+   "total": "140,063",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_080",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_080.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "25.000",
+   "tax": null,
+   "total": "25.000",
+   "cash": "25.000",
+   "change": "0"
+  }
+ },
+ {
+  "id": "cord_test_040",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_040.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "68,000",
+   "cash": "100,000",
+   "change": "32,000"
+  }
+ },
+ {
+  "id": "sroie_test_089",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_089.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "99 SPEED MART S/B",
+   "date": "26-03-18",
+   "total": "RM 10.60"
+  }
+ },
+ {
+  "id": "cord_test_096",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_096.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "41,000",
+   "tax": null,
+   "total": "41,000",
+   "cash": "50,000",
+   "change": "9,000"
+  }
+ },
+ {
+  "id": "sroie_test_011",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_011.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SECURE PARKING CORPORATION S/B",
+   "date": "23.03.18",
+   "total": "1.00"
+  }
+ },
+ {
+  "id": "sroie_dev_026",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_026.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "TED HENG STATIONERY & BOOKS",
+   "date": "12/02/2018",
+   "total": "153.35"
+  }
+ },
+ {
+  "id": "cord_dev_005",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_005.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "7,273",
+   "tax": "727",
+   "total": "8,000",
+   "cash": "8,000",
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_036",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_036.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "40,000",
+   "tax": null,
+   "total": "40,000",
+   "cash": "100,000",
+   "change": "60,000"
+  }
+ },
+ {
+  "id": "cord_dev_025",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_025.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "180,000",
+   "tax": "18,900",
+   "total": "207,900",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_dev_000",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_000.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "BOOK TA .K (TAMAN DAYA) SDN BHD",
+   "date": "25/12/2018",
+   "total": "9.00"
+  }
+ },
+ {
+  "id": "cord_test_055",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_055.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "54,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_dev_013",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_013.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "41,364",
+   "tax": "4,136",
+   "total": "45,500",
+   "cash": "50,000",
+   "change": "-4,500"
+  }
+ },
+ {
+  "id": "sroie_test_034",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_034.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "STAR GROCER SDN BHD",
+   "date": "25/03/18",
+   "total": "66.15"
+  }
+ },
+ {
+  "id": "sroie_test_057",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_057.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "02/02/2018",
+   "total": "7.00"
+  }
+ },
+ {
+  "id": "cord_dev_002",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_002.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "18,181",
+   "tax": "1,818",
+   "total": "20,000",
+   "cash": "100,000",
+   "change": "80,000"
+  }
+ },
+ {
+  "id": "sroie_dev_022",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_022.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "FUYI MINI MARKET",
+   "date": "25/01/2018",
+   "total": "9.00"
+  }
+ },
+ {
+  "id": "sroie_test_045",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_045.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "05/01/2017",
+   "total": "5.00"
+  }
+ },
+ {
+  "id": "cord_test_086",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_086.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "22,000",
+   "tax": null,
+   "total": "22,000",
+   "cash": "52,000",
+   "change": "30,000"
+  }
+ },
+ {
+  "id": "sroie_test_000",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_000.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "OJC MARKETING SDN BHD",
+   "date": "15/01/2019",
+   "total": "193.00"
+  }
+ },
+ {
+  "id": "sroie_test_070",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_070.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "15/01/2018",
+   "total": "11.13"
+  }
+ },
+ {
+  "id": "sroie_test_084",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_084.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "21-03-2018",
+   "total": "4.80"
+  }
+ },
+ {
+  "id": "cord_test_072",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_072.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "15,909",
+   "tax": "1,591",
+   "total": "17,500",
+   "cash": "20,000",
+   "change": "2,500"
+  }
+ },
+ {
+  "id": "sroie_dev_012",
+  "doc_type": "sroie",
+  "split": "dev",
+  "image": "data/sroie/sroie_dev_012.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "HOME MASTER HARDWARE & ELECTRICAL",
+   "date": "22/12/2017",
+   "total": "15.90"
+  }
+ },
+ {
+  "id": "cord_dev_027",
+  "doc_type": "cord",
+  "split": "dev",
+  "image": "data/cord/cord_dev_027.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "16,363",
+   "tax": "1,636",
+   "total": "17,999",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_058",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_058.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "55,000",
+   "tax": "5,500",
+   "total": "60,500",
+   "cash": "100,000",
+   "change": "39,500"
+  }
+ },
+ {
+  "id": "sroie_test_085",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_085.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "10-03-2018",
+   "total": "7.20"
+  }
+ },
+ {
+  "id": "cord_test_021",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_021.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "Rp 38.000",
+   "cash": "Rp 50.000",
+   "change": "Rp 12.000"
+  }
+ },
+ {
+  "id": "cord_test_062",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_062.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "48.000",
+   "cash": "50.000",
+   "change": "2,000"
+  }
+ },
+ {
+  "id": "cord_test_075",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_075.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "256,363",
+   "tax": "25,637",
+   "total": "282,000",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "cord_test_029",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_029.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": "132,636",
+   "tax": "13,264",
+   "total": "145,900",
+   "cash": null,
+   "change": null
+  }
+ },
+ {
+  "id": "sroie_test_072",
+  "doc_type": "sroie",
+  "split": "test",
+  "image": "data/sroie/sroie_test_072.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "31/01/2018",
+   "total": "101.76"
+  }
+ },
+ {
+  "id": "cord_test_011",
+  "doc_type": "cord",
+  "split": "test",
+  "image": "data/cord/cord_test_011.jpg",
+  "condition": "real scan",
+  "layout": "receipt",
+  "truth": {
+   "subtotal": null,
+   "tax": null,
+   "total": "230,000",
+   "cash": "230,000",
+   "change": "0"
+  }
+ }
+]
