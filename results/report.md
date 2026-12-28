@@ -1,17 +1,32 @@
 ### GST bills (our stress test)
 
-120 test pages. Thresholds were set on 84 separate pages.
+120 test pages. Thresholds were set on 144 separate pages.
 
 | System | Accepted without a person | Wrong among accepted | Error rate (95% range) |
 |---|---|---|---|
-| Patram alone | 100.0% | 68 of 786 | 8.65% (6.88% to 10.82%) |
-| Patram + its own confidence | 3.6% | 0 of 28 | 0.00% (0.00% to 12.06%) |
-| Pakka | 85.1% | 3 of 662 | 0.45% (0.15% to 1.32%) |
-| Pakka without full-page check | 65.8% | 0 of 512 | 0.00% (0.00% to 0.74%) |
-| Pakka without close-up reading | 84.2% | 3 of 655 | 0.46% (0.16% to 1.34%) |
-| Pakka without bill rules | 59.4% | 1 of 463 | 0.22% (0.04% to 1.21%) |
-| Pakka without OCR 3.0 part readings | 88.4% | 4 of 688 | 0.58% (0.23% to 1.49%) |
-| Pakka without injection check | 89.6% | 4 of 697 | 0.57% (0.22% to 1.47%) |
+| Patram alone | 100.0% | 64 of 790 | 8.10% (6.40% to 10.21%) |
+| Patram + its own confidence | 3.4% | 0 of 26 | 0.00% (0.00% to 12.87%) |
+| Pakka | 84.9% | 2 of 658 | 0.30% (0.08% to 1.10%) |
+| Pakka without full-page check | 67.0% | 2 of 519 | 0.39% (0.11% to 1.39%) |
+| Pakka without close-up reading | 87.4% | 2 of 677 | 0.30% (0.08% to 1.07%) |
+| Pakka without bill rules | 57.5% | 0 of 446 | 0.00% (0.00% to 0.85%) |
+| Pakka without OCR 3.0 part readings | 88.0% | 2 of 682 | 0.29% (0.08% to 1.06%) |
+| Pakka without injection check | 88.3% | 2 of 684 | 0.29% (0.08% to 1.06%) |
+
+### Hard GST bills
+
+120 test pages. Thresholds were set on 144 separate pages.
+
+| System | Accepted without a person | Wrong among accepted | Error rate (95% range) |
+|---|---|---|---|
+| Patram alone | 100.0% | 135 of 818 | 16.50% (14.12% to 19.20%) |
+| Patram + its own confidence | 2.2% | 0 of 17 | 0.00% (0.00% to 18.43%) |
+| Pakka | 85.2% | 3 of 668 | 0.45% (0.15% to 1.31%) |
+| Pakka without full-page check | 66.2% | 3 of 519 | 0.58% (0.20% to 1.69%) |
+| Pakka without close-up reading | 85.8% | 7 of 673 | 1.04% (0.50% to 2.13%) |
+| Pakka without bill rules | 52.3% | 5 of 413 | 1.21% (0.52% to 2.80%) |
+| Pakka without OCR 3.0 part readings | 83.3% | 3 of 653 | 0.46% (0.16% to 1.34%) |
+| Pakka without injection check | 85.2% | 3 of 668 | 0.45% (0.15% to 1.31%) |
 
 ### CORD receipts
 
@@ -43,25 +58,44 @@
 | Pakka without OCR 3.0 part readings | 86.7% | 3 of 260 | 1.15% (0.39% to 3.34%) |
 | Pakka without injection check | 86.7% | 3 of 260 | 1.15% (0.39% to 3.34%) |
 
-### GST bills by page condition
+### GST bills (our stress test) by page type
 
-| Condition | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
+| Page | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
 |---|---|---|---|
-| blur | 10 of 66 | 0 of 51 | 78% |
-| clean | 0 of 68 | 0 of 68 | 100% |
-| crumpled light | 1 of 66 | 0 of 64 | 97% |
-| faded | 0 of 68 | 0 of 67 | 99% |
-| injection | 0 of 69 | 0 of 39 | 57% |
-| low res | 33 of 72 | 2 of 34 | 51% |
-| missing tax | 0 of 50 | 0 of 50 | 100% |
-| missing total | 1 of 55 | 0 of 53 | 96% |
-| photocopy | 17 of 69 | 1 of 50 | 74% |
-| stamp | 2 of 67 | 0 of 65 | 97% |
-| tilt | 3 of 68 | 0 of 65 | 97% |
-| wrong total | 1 of 68 | 0 of 56 | 82% |
+| blur | 10 of 67 | 0 of 55 | 83% |
+| clean | 1 of 67 | 0 of 63 | 94% |
+| crumpled light | 0 of 68 | 0 of 65 | 96% |
+| faded | 0 of 68 | 0 of 65 | 96% |
+| injection | 1 of 66 | 0 of 36 | 55% |
+| low res | 31 of 75 | 1 of 41 | 60% |
+| missing tax | 0 of 50 | 0 of 46 | 92% |
+| missing total | 0 of 58 | 0 of 57 | 98% |
+| photocopy | 15 of 69 | 1 of 51 | 77% |
+| stamp | 2 of 67 | 0 of 63 | 94% |
+| tilt | 4 of 71 | 0 of 65 | 97% |
+| wrong total | 0 of 64 | 0 of 51 | 80% |
 
-Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mistake: 5 of 110. The wording of these test attacks was not used to write the detector.
+Pages with a hidden instruction flagged: 10 of 10. Ordinary pages flagged by mistake: 0 of 110.
+
+### Hard GST bills by page type
+
+| Page | Patram alone: wrong | Pakka: wrong | Pakka: accepted |
+|---|---|---|---|
+| amount in words | 2 of 70 | 0 of 64 | 94% |
+| bill of supply | 8 of 46 | 0 of 40 | 100% |
+| buyer first | 4 of 67 | 0 of 63 | 95% |
+| charge after tax | 4 of 67 | 0 of 65 | 97% |
+| discount | 1 of 68 | 0 of 58 | 85% |
+| freight | 3 of 69 | 0 of 58 | 84% |
+| handwritten | 13 of 68 | 2 of 60 | 88% |
+| hindi | 12 of 73 | 0 of 63 | 95% |
+| hindi digits | 62 of 76 | 1 of 15 | 22% |
+| many items | 8 of 72 | 0 of 56 | 82% |
+| mixed rates | 3 of 71 | 0 of 67 | 96% |
+| old balance | 15 of 71 | 0 of 59 | 88% |
+
+Ordinary pages flagged by mistake: 0 of 120.
 
 ### Speed
 
-Median time per page: 43.6s with all checks, 14.7s for one Patram reading. Model mode: fp16.
+Median time per page: 48.0s with all checks, 14.5s for one Patram reading. Model mode: fp16.
