@@ -226,7 +226,7 @@ In the [saved demo](https://ayushsoni3398.github.io/pakka/demo/) you can correct
 ## Data
 
 - **GST bills:** made by `pakka/bills.py`. 12 page conditions, 4 layouts. Names and GSTINs are invented.
-- **Hard GST bills:** made by `pakka/hard_bills.py`. 12 kinds: Hindi, Hindi digits, several GST rates, discount, freight, an old balance, the buyer printed first, the amount in words, handwriting, a bill of supply, many items, and a charge after tax. The Hindi and handwriting fonts are Hind, Tiro Devanagari Hindi and Kalam (SIL Open Font License).
+- **Hard GST bills:** made by `pakka/hard_bills.py`. 12 kinds: Hindi, Hindi digits, several GST rates, discount, freight, an old balance, the buyer printed first, the amount in words, a handwriting font, a bill of supply, many items, and a charge after tax. The Hindi and handwriting fonts are Hind, Tiro Devanagari Hindi and Kalam (SIL Open Font License).
 - **CORD v2** (`naver-clova-ix/cord-v2`, CC BY 4.0): first 100 test pages. Thresholds use the validation split.
 - **SROIE 2019** (`jsdnrs/ICDAR2019-SROIE`, CC BY 4.0): first 100 test pages. Thresholds use the train split.
 
@@ -239,7 +239,6 @@ Fields with no label in CORD or SROIE are left out of the score, because a missi
 - **Dates and invoice numbers have no arithmetic to check them.** If Patram misreads one the same way twice, Pakka can accept it. `results/silent_errors.json` lists every wrong accepted value.
 - **Planted instructions are found, but we cannot show that this prevented an error.** In the final test Patram did not follow any of them. Pages that carry one get extra review.
 - All checks take a median of 48 seconds a page, about three times one reading.
-- The GST bills are our own test set, including the 20 we printed and photographed, so a shop's bills will be harder. The handwriting is a handwriting font, not real handwriting.
 
 ## Tests
 
