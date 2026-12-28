@@ -28,7 +28,7 @@ for name in args.readings:
 report = json.loads(Path(args.results, "report.json").read_text())
 threshold = json.loads(Path(args.results, "thresholds.json").read_text())["gst_bill"]
 pages = sorted((p for p in json.loads(Path(args.data).read_text())
-                if p["doc_type"] == "gst_bill" and p["split"] == "test" and p["id"] in records), key=lambda p: p["id"])
+                if p["doc_type"] == "gst_bill" and p["split"] == "test" and p["id"] in records), key=lambda p: ("hard" in p["id"], p["id"]))
 chosen = {}
 for p in pages:
     raw = first_pass(records[p["id"]])[0] or {}
@@ -58,10 +58,10 @@ for _, p in chosen.values():
                   "counts": f"{accepted} accepted, {waiting} to review",
                   "summary": f"{waiting} of {len(fields)} fields need a person" if waiting else "Nothing needs a person",
                   "injection": verdict["injection"], "fields": fields, "transcript": record["transcript"]["text"]})
-systems = report["gst_bill"]["systems"]
-ours, alone = systems["Pakka"], systems["Patram alone"]
-lead = (f"On {report['gst_bill']['test_pages']} test bills, {ours['wrong_accepted']} of {ours['accepted']} accepted values were wrong. "
-        f"Patram alone: {alone['wrong_accepted']} of {alone['accepted']}.")
+groups = [report[g] for g in ("gst_bill", "gst_hard") if g in report]
+ours, alone = ([sum(g["systems"][name][k] for g in groups) for k in ("wrong_accepted", "accepted")] for name in ("Pakka", "Patram alone"))
+lead = (f"On {sum(g['test_pages'] for g in groups)} test bills, {ours[0]} of {ours[1]:,} accepted values were wrong. "
+        f"Patram alone: {alone[0]} of {alone[1]:,}.")
 ready = [i for i, p in enumerate(shown) if all(f["status"] != "review" for f in p["fields"])]
 listed[ready[1]]["Taxable value"] = round(listed[ready[1]]["Taxable value"] / 10, 2)
 extra = listed[ready[2]] | {"number": "INV90412"}
