@@ -65,6 +65,25 @@ for group in ("gst_bill", "gst_hard"):
     text += ["", (f"Pages with a hidden instruction flagged: {caught} of {len(attacks)}. " if attacks else "")
              + f"Ordinary pages flagged by mistake: {mistaken} of {len(ordinary)}.", ""]
 
+whole = {"bills": 0, "clear": 0, "clear_wrong": 0, "clear_missed": 0, "one": 0}
+for group in ("gst_bill", "gst_hard"):
+    if group not in report:
+        continue
+    limit = report[group]["systems"]["Pakka"]["threshold"]
+    missed_pages = {r["page"] for r in details[group, "Pakka"] if r["truth"] is not None and not r["accepted"]}
+    wrong_pages = {r["page"] for r in details[group, "Pakka"] if r["accepted"] and not r["correct"]}
+    for p in pages:
+        if group_of(p) == group and p["split"] == "test" and p["id"] in records:
+            waiting = sum(v["status"] == "review" for v in judge(records[p["id"]], limit)["fields"].values())
+            whole["bills"] += 1
+            whole["clear"] += waiting == 0
+            whole["one"] += waiting == 1
+            whole["clear_wrong"] += waiting == 0 and p["id"] in wrong_pages
+            whole["clear_missed"] += waiting == 0 and p["id"] in missed_pages
+if whole["bills"]:
+    text += ["### Whole GST bills", "", f"On {whole['clear']} of {whole['bills']} test bills Pakka sent nothing to a person, and "
+             f"{whole['clear_wrong']} of these had a wrong value and {whole['clear_missed']} had a printed value marked as not found. On {whole['one']} more bills it asked for one value.", ""]
+
 timed = [r for r in records.values() if r["doc_type"] == "gst_bill"] or list(records.values())
 times = [r["seconds"] for r in timed]
 single = [r["extract_seconds"] for r in timed]
