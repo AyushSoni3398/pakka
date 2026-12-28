@@ -2,7 +2,7 @@ import re
 
 from .injection import find_injection, noted_by_patram
 from .rules import (amount_in_words, amounts_ok, checked_fields, consistent_choice, gstin_ok, in_buyer_block, items_ok,
-                    one_kind_of_gst, outside_financial_year, printed_labels_only, printed_round_off, seller_gstin_on_page,
+                    one_kind_of_gst, outside_financial_year, printed_labels_only, printed_round_off, same_gstin, seller_gstin_on_page,
                     settle_gstin, tax_fits_rate)
 from .schema import (AMOUNTS, FIELDS, GST, first_json, other_lines, parse_block, parse_fields, parse_items, plain_digits,
                      to_amount, to_date)
@@ -185,6 +185,8 @@ def judge(record, threshold=1.0, checks=ALL_CHECKS):
             proven = gstin_ok(value)
             (evidence if proven else problems).append(
                 "GSTIN check digit is valid" if proven else "GSTIN check digit is wrong")
+            if second[f] and first[f] and not swapped and not same_gstin(first[f], second[f]):
+                problems.append("the two readings are of different GSTINs")
             if in_buyer_block(value, transcript):
                 problems.append("this GSTIN is printed under the buyer")
         if f == "date" and "rules" in checks and outside_financial_year(value, printed_number):

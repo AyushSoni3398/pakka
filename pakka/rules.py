@@ -81,7 +81,7 @@ def printed_round_off(text):
 
 
 TAX_LABELS = {"cgst": r"\bCGST\b|CENTRAL TAX", "sgst": r"\bSGST\b|STATE TAX|\bUTGST\b", "igst": r"\bIGST\b|INTEGRATED TAX"}
-TAXABLE_LABEL = r"TAXABLE|ASSESSABLE|SUB\W?TOTAL|BEFORE TAX|कर\s*योग्य"
+TAXABLE_LABEL = r"TAXABLE(?!\s+(?:PERSON|SUPPL))|ASSESSABLE|SUB\W?TOTAL|BEFORE TAX|कर\s*योग्य"
 
 
 def printed_labels_only(values, text):
@@ -185,6 +185,11 @@ def gstins_on_page(text):
 
 def in_buyer_block(gstin, text):
     return gstins_on_page(text).get(gstin, False)
+
+
+def same_gstin(a, b):
+    """Could these be two readings of one GSTIN? Two different shops share few characters in the same place."""
+    return bool(a and b) and sum(x == y for x, y in zip(a, b)) >= 10
 
 
 def seller_gstin_on_page(text):
