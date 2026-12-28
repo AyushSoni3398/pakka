@@ -1,4 +1,4 @@
-20 of 20 phone photos of printed bills were read. The threshold is the one from the generated tuning pages.
+20 of 20 phone photos of printed bills were read. The threshold is the one from our own tuning pages.
 
 | System | Accepted without a person | Wrong among accepted | Error rate (95% range) |
 |---|---|---|---|
