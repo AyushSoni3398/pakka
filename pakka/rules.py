@@ -167,7 +167,7 @@ def amount_in_words(text):
     return None if whole is None or small is None else round(whole + small / 100, 2)
 
 
-BUYER_WORDS = r"bill(?:ed)?\s*to|ship(?:ped)?\s*to|buyer|customer|consignee|recipient|receiver|ग्राहक|क्रेता|प्राप्तकर्ता"
+BUYER_WORDS = r"bill(?:ed)?\s*to|ship(?:ped)?\s*to|buyer|customer|consignee|recipient|receiver|राहक|क्रेता|प्राप्तकर्ता"
 SELLER_WORDS = r"sold\s*by|seller|supplier|from\b|vendor|विक्रेता|tax invoice|bill of supply"
 
 
